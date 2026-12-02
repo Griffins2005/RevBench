@@ -1,0 +1,35 @@
+Call recording transcript (auto-generated, speaker labels from the dialer)
+Call: Kavya Rao (Brindle) with Dev Malhotra (Corvane Freight Systems)   Wed 2027-02-03, 15:00   Length 21:05
+
+[00:00] KAVYA: Hi Dev, thanks for making the time. I thought I'd walk through three things: how the capture works, the forecast roll-up, and the write-back to Salesforce. Stop me wherever.
+[00:14] DEV: Sounds good. Go ahead.
+[01:40] DEV: Okay, the capture is the part I like. So it reads the calendar and the mail, nobody types anything?
+[01:50] KAVYA: Right, the rep reviews a suggestion in the morning and approves it. Most teams settle at about a minute a day.
+[02:05] DEV: A minute. We're at six hours so that would be a different company. What does it do with a field I've customised, like our forecast category?
+[02:20] KAVYA: It maps to whatever picklist you have and it won't write to a field you've marked read-only. We'd do the mapping with you in the first two weeks.
+[03:10] DEV: Good. Because my one real fear is anybody touching the config. And anything that writes into our Salesforce org has to clear Priyanka Venkat in IT security first. It's about six weeks and she only takes reviews in blocks.
+[04:30] KAVYA: Now the roll-up. This is the view your regional directors would see, and it rolls up to the one Imani would take to Marguerite.
+[04:48] DEV: Right. How does it handle currency? Our European deals are in euro and the plan is in dollars.
+[05:00] KAVYA: Good question, I want to give you the right answer rather than guess. I'll check with product and email you.
+[05:12] DEV: Please. That's one of the things the other vendor was vague about.
+[06:20] KAVYA: Let me ask about the evaluation. Last time you said it was mostly you. Who signs at the end of it?
+[06:30] DEV: Okay, honestly. I own the eval and the recommendation, she signs. Imani Okoro, VP of RevOps. She can sign sales tooling up to seventy-five thousand. Above that it goes to Terrence, our CFO.
+[06:55] KAVYA: Got it, thanks for being straight about it. Would Imani want to see a demo?
+[07:02] DEV: Not yet. She's out until the twenty-second, she's having surgery this week and then recovering, so I don't want to put anything in front of her. And don't loop her in on this yet, okay? The Cadenza rollout was her call two years ago and she's a bit sensitive about it. I'd rather show her something that works. Maybe on a second call once she's back.
+[07:40] KAVYA: Understood. I'll keep it to you for now.
+[08:05] DEV: Thanks.
+[08:20] KAVYA: And on the money side, does the spend go through a business case?
+[08:28] DEV: Anything over forty thousand goes to Finance for a business case review. Odette Marsh, our VP Finance, runs those quarterly, the next one is April fifteenth, then July. Terrence only gets involved above seventy-five. Under forty I can basically sort out with Imani.
+[08:55] KAVYA: Do you have a sense of the range you've set aside?
+[09:02] DEV: There's a line in the FY27 plan for sales tooling, there's no number in it yet. And I'm not going to get into a range at this stage, sorry.
+[09:20] KAVYA: No problem at all. Where's the other vendor in the process?
+[09:28] DEV: Pipewise demo is Tuesday the ninth. I told them the same thing I told you, decision in March. I'd still like March.
+[10:10] KAVYA: Okay. Anything you've heard internally on how people feel about adding another tool?
+[10:18] DEV: I heard from somebody in Finance that Marguerite thinks we've got too many tools already. I don't know if that's true, it was a hallway thing.
+[11:00] KAVYA: Fair enough. Let me show you the write-back mapping.
+[15:20] DEV: That's useful. The mapping screen is the thing I'd want my admins to see.
+[16:40] KAVYA: Let's get you with Nate for the intro call. He works with a lot of RevOps teams. What does next week look like?
+[16:52] DEV: Wednesday or Thursday afternoon. Mornings are forecast reviews. Send the invite to me only for now.
+[17:05] KAVYA: Will do. He's open both afternoons, I'll confirm after I check with him.
+[17:30] DEV: And I'll send you the org export I promised. I'll send the multi-currency question properly tomorrow too.
+[18:00] KAVYA: Perfect. Thanks Dev.

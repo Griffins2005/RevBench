@@ -1,0 +1,28 @@
+opportunity_id,account_id,name,stage,amount_usd,owner,close_date,description
+OPP-9001,ACC-003,"Brightwave AI - Packs A, C, E",S1 Discovery,120000,Luis Ortega,2027-12-21,
+OPP-9002,ACC-004,"Marlowe AI - Packs A, B, C, D, E",S5 Contracting,1250000,Tess Calloway,2027-12-24,
+OPP-9003,ACC-006,"Halloran AI - Packs A, B, C, D, E",S1 Discovery,150000,Kay Brandt,2027-12-28,
+OPP-9004,ACC-007,"Dunmore Research - Packs A, B, C, D, E",S1 Discovery,90000,Owen Pryce,2027-12-09,
+OPP-9005,ACC-008,Underhill Cognition - Packs C,S3 Proposal,650000,Mina Sato,2027-12-27,
+OPP-9006,ACC-009,"Larkfield Labs - Packs C, D, F",S4 Negotiation,900000,Owen Pryce,2027-12-21,
+OPP-9007,ACC-013,"Orchard Intelligence - Packs B, C, F",S3 Proposal,620000,Luis Ortega,2027-12-13,
+OPP-9008,ACC-015,"Thornbury AI - Packs A, C, D",S3 Proposal,600000,Luis Ortega,2027-12-23,
+OPP-9009,ACC-018,Yarrow AI - Packs D,S3 Proposal,520000,Kay Brandt,2027-12-25,
+OPP-9010,ACC-019,"Northgate Intelligence - Packs A, B, C, D",S2 Evaluation,250000,Kay Brandt,2027-12-28,
+OPP-9011,ACC-020,"Vantage Minds - Packs B, E",S3 Proposal,580000,Owen Pryce,2027-12-23,
+OPP-9012,ACC-021,Ardent Models - Annual renewal of Packs A and B for the ,S5 Contracting,700000,Owen Pryce,2027-12-12,Annual renewal of Packs A and B for the second year. Order form is with procurement.
+OPP-9013,ACC-022,Northwind AI - Pack D proposal went in last week,S4 Negotiation,620000,Dev Rao,2027-12-13,"Pack D proposal went in last week. CTO review on Thursday, she is bringing the Lumen Labs and Sable Robotics research leads since both groups report to her."
+OPP-9014,ACC-023,"Nettle Systems - Packs C, D, E",S3 Proposal,550000,Kay Brandt,2027-12-16,
+OPP-9015,ACC-024,"Ivybridge Cognition - Packs A, B, C, D, F",S5 Contracting,1400000,Kay Brandt,2027-12-08,
+OPP-9016,ACC-025,Quillon Group - Renewal plus Pack E,S3 Proposal,350000,Imani Cole,2027-12-11,Renewal plus Pack E. The Research and Applied groups share the order form.
+OPP-9017,ACC-026,Halvard Systems - Packs C and D pilot,S2 Evaluation,480000,Imani Cole,2027-12-12,Packs C and D pilot. Legal is reading the pilot terms; the Foundry team joins the technical review.
+OPP-9018,ACC-027,"Juniper Neural - Packs B, C, D, E",S4 Negotiation,1100000,Luis Ortega,2027-12-21,
+OPP-9019,ACC-029,"Keystone Learning - Renewal of Pack C and Edition 4, redline",S4 Negotiation,640000,Tess Calloway,2027-12-20,"Renewal of Pack C and Edition 4, redlines on the term only."
+OPP-9020,ACC-030,"Wexford Labs - Packs A, C, E",S3 Proposal,500000,Tess Calloway,2027-12-11,
+OPP-9021,ACC-031,"Sable Machines - Packs B, D",S2 Evaluation,300000,Kay Brandt,2027-12-28,
+OPP-9022,ACC-032,"Pennant Labs - Packs A, D, E",S3 Proposal,480000,Mina Sato,2027-12-13,
+OPP-9023,ACC-033,"Kestrel Learning - Packs A, B, C, E",S5 Contracting,1600000,Mina Sato,2027-12-14,
+OPP-9024,ACC-034,"Quarry AI - Packs C, D",S2 Evaluation,350000,Owen Pryce,2027-12-24,
+OPP-9025,ACC-035,"Garnet Systems - Packs A, B, C, F",S2 Evaluation,200000,gtm-integration,2027-12-09,
+OPP-9026,ACC-036,"Elmstead AI - Packs B, D, F",S2 Evaluation,300000,Tess Calloway,2027-12-14,
+OPP-9027,ACC-038,"Rosemont Research - Packs A, B, E",S2 Evaluation,400000,Tess Calloway,2027-12-26,

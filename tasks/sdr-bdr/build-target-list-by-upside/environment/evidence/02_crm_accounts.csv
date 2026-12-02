@@ -1,0 +1,39 @@
+account_id,account_name,type,owner,region
+ACC-001,Tidewater Intelligence,Prospect,Kay Brandt,APAC
+ACC-002,Sable Robotics (fka Northwind Robotics),Prospect,gtm-integration,EMEA
+ACC-003,Brightwave AI,Customer,Luis Ortega,NA
+ACC-004,Marlowe AI,Customer,Tess Calloway,EMEA
+ACC-005,Lumen Labs,Prospect,gtm-integration,NA
+ACC-006,Halloran AI,Customer,Kay Brandt,NA
+ACC-007,Dunmore Research,Customer,Owen Pryce,APAC
+ACC-008,Underhill Cognition,Prospect,Mina Sato,EMEA
+ACC-009,Larkfield Labs,Customer,Owen Pryce,NA
+ACC-010,Quillon Research,Prospect,gtm-integration,NA
+ACC-011,Halvard Foundry,Prospect,,APAC
+ACC-012,Fenwick Labs,Customer,Luis Ortega,EMEA
+ACC-013,Orchard Intelligence,Customer,Luis Ortega,NA
+ACC-014,Cobalt Minds,Prospect,gtm-integration,EMEA
+ACC-015,Thornbury AI,Customer,Luis Ortega,NA
+ACC-016,Corbel Analytics,Prospect,Mina Sato,NA
+ACC-017,Quillon Applied,Prospect,,NA
+ACC-018,Yarrow AI,Prospect,Kay Brandt,NA
+ACC-019,Northgate Intelligence,Customer,Kay Brandt,NA
+ACC-020,Vantage Minds,Customer,Owen Pryce,APAC
+ACC-021,Ardent Models,Customer,Owen Pryce,NA
+ACC-022,Northwind AI,Customer,Dev Rao,EMEA
+ACC-023,Nettle Systems,Customer,Kay Brandt,APAC
+ACC-024,Ivybridge Cognition,Customer,Kay Brandt,EMEA
+ACC-025,Quillon Group,Customer,Imani Cole,NA
+ACC-026,Halvard Systems,Customer,Imani Cole,APAC
+ACC-027,Juniper Neural,Customer,Luis Ortega,APAC
+ACC-028,Harbor Cognition,Prospect,Tess Calloway,EMEA
+ACC-029,Keystone Learning,Customer,Tess Calloway,NA
+ACC-030,Wexford Labs,Customer,Tess Calloway,NA
+ACC-031,Sable Machines,Customer,Kay Brandt,NA
+ACC-032,Pennant Labs,Customer,Mina Sato,NA
+ACC-033,Kestrel Learning,Customer,Mina Sato,NA
+ACC-034,Quarry AI,Prospect,Owen Pryce,EMEA
+ACC-035,Garnet Systems,Customer,gtm-integration,APAC
+ACC-036,Elmstead AI,Customer,Tess Calloway,NA
+ACC-037,Brightwater AI,Prospect,Luis Ortega,NA
+ACC-038,Rosemont Research,Customer,Tess Calloway,APAC

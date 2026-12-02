@@ -1,0 +1,112 @@
+account,name,title_scraped,email,source,last_seen
+Sable Robotics,Talia Gallo,"Director, ML Data",talia.gallo@northwindai.example,enrichment vendor,2027-06-21
+Corbel Analytics,Darius Eriksen,VP Research,darius.eriksen@corbelanalytics.example,enrichment vendor,2027-09-15
+Orchard Intelligence,Aiden Ulrich,Director of Research Operations,aiden.ulrich@orchardintelligence.example,enrichment vendor,2027-07-03
+Sable Machines,Quinn Fontaine,Software Engineer,quinn.fontaine@sablemachines.example,enrichment vendor,2027-06-25
+Juniper Neural,Xia Gallo,VP Research,xia.gallo@juniperneural.example,enrichment vendor,2027-06-26
+Dunmore Research,Noor Halden,Head of Data,noor.halden@dunmoreresearch.example,enrichment vendor,2027-08-30
+Kestrel Learning,Vera Moreau,Head of Data,vera.moreau@kestrellearning.example,enrichment vendor,2027-09-19
+Yarrow AI,Hiro Ivanova,Software Engineer,hiro.ivanova@yarrowai.example,enrichment vendor,2027-06-18
+Larkfield Labs,Pavel Salinas,Director of Research Operations,pavel.salinas@larkfieldlabs.example,enrichment vendor,2027-07-27
+Nettle Systems,Aiden Petrov,"Director, ML Data",aiden.petrov@nettlesystems.example,enrichment vendor,2027-07-24
+Ivybridge Cognition,Umar Halden,Research Engineer,umar.halden@ivybridgecognition.example,enrichment vendor,2027-08-13
+Northgate Intelligence,Soren Gallo,Talent Partner,soren.gallo@northgateintelligence.example,enrichment vendor,2027-07-19
+Larkfield Labs,Nuno Ulrich,Head of Data,nuno.ulrich@larkfieldlabs.example,enrichment vendor,2027-08-09
+Quarry AI,Carys Varga,Head of Evaluation,carys.varga@quarryai.example,enrichment vendor,2027-08-11
+Garnet Systems,Yosef Dovrak,Talent Partner,yosef.dovrak@garnetsystems.example,enrichment vendor,2027-09-15
+Tidewater Intelligence,Aiden Moreau,Head of Evaluation,aiden.moreau@tidewaterintelligence.example,enrichment vendor,2027-06-07
+Lumen Labs,Wyatt Castellan,VP Research,wyatt.castellan@lumenlabs.example,enrichment vendor,2027-08-01
+Corbel Analytics,Ines Moreau,Procurement Manager,ines.moreau@corbelanalytics.example,enrichment vendor,2027-08-21
+Halvard Systems,Greta Halden,Head of Evaluation,greta.halden@halvardsystems.example,enrichment vendor,2027-09-14
+Juniper Neural,Pavel Tanaka,VP Research,pavel.tanaka@juniperneural.example,enrichment vendor,2027-07-04
+Yarrow AI,Yosef Petrov,"VP Engineering, Model Quality",yosef.petrov@yarrowai.example,enrichment vendor,2027-09-26
+Rosemont Research,Yosef Ulrich,Director of Research Operations,yosef.ulrich@rosemontresearch.example,enrichment vendor,2027-09-21
+Rosemont Research,Pavel Abara,Marketing Manager,pavel.abara@rosemontresearch.example,enrichment vendor,2027-06-13
+Lumen Labs,Xia Rasmussen,VP Research,xia.rasmussen@lumenlabs.example,enrichment vendor,2027-08-22
+Lumen Labs,Vera Eriksen,Head of Data,vera.eriksen@lumenlabs.example,enrichment vendor,2027-08-18
+Thornbury AI,Hiro Tanaka,Software Engineer,hiro.tanaka@thornburyai.example,enrichment vendor,2027-06-24
+Underhill Cognition,Ines Fontaine,Head of Evaluation,ines.fontaine@underhillcognition.example,enrichment vendor,2027-09-13
+Garnet Systems,Carys Jovanovic,"Director, ML Data",carys.jovanovic@garnetsystems.example,enrichment vendor,2027-06-11
+Quillon Research,Ines Halden,Head of Data,ines.halden@quillongroup.example,enrichment vendor,2027-07-14
+Larkfield Labs,Farid Zielinski,Procurement Manager,farid.zielinski@larkfieldlabs.example,enrichment vendor,2027-06-24
+Northgate Intelligence,Umar Ulrich,VP Research,umar.ulrich@northgateintelligence.example,enrichment vendor,2027-08-27
+Kestrel Learning,Nuno Brandt,Procurement Manager,nuno.brandt@kestrellearning.example,enrichment vendor,2027-07-17
+Corbel Analytics,Rhea Yilmaz,VP Research,rhea.yilmaz@corbelanalytics.example,enrichment vendor,2027-09-12
+Ardent Models,Darius Moreau,Head of Data,darius.moreau@ardentmodels.example,enrichment vendor,2027-08-01
+Halloran AI,Jonas Moreau,Head of Evaluation,jonas.moreau@halloranai.example,enrichment vendor,2027-07-10
+Thornbury AI,Elif Petrov,"Director, ML Data",elif.petrov@thornburyai.example,enrichment vendor,2027-07-09
+Tidewater Intelligence,Rhea Gallo,Director of Research Operations,rhea.gallo@tidewaterintelligence.example,enrichment vendor,2027-06-12
+Sable Robotics,Rhea Jovanovic,Director of Research Operations,rhea.jovanovic@northwindai.example,enrichment vendor,2027-06-25
+Harbor Cognition,Kavya Zielinski,Software Engineer,kavya.zielinski@harborcognition.example,enrichment vendor,2027-07-20
+Quillon Applied,Kavya Nakamura,Head of Data,kavya.nakamura@quillongroup.example,enrichment vendor,2027-09-09
+Pennant Labs,Talia Whitlock,Head of Data,talia.whitlock@pennantlabs.example,enrichment vendor,2027-08-22
+Cobalt Minds,Bela Gallo,VP Research,bela.gallo@cobaltminds.example,enrichment vendor,2027-06-16
+Brightwave AI,Talia Abara,"VP Engineering, Model Quality",talia.abara@brightwaveai.example,enrichment vendor,2027-07-26
+Ivybridge Cognition,Carys Castellan,Head of Evaluation,carys.castellan@ivybridgecognition.example,enrichment vendor,2027-08-24
+Ardent Models,Greta Zielinski,Talent Partner,greta.zielinski@ardentmodels.example,enrichment vendor,2027-07-20
+Brightwater AI,Elif Halden,Software Engineer,elif.halden@brightwaterai.example,enrichment vendor,2027-08-15
+Pennant Labs,Leif Castellan,Director of Research Operations,leif.castellan@pennantlabs.example,enrichment vendor,2027-06-12
+Marlowe AI,Ines Gallo,VP Research,ines.gallo@marloweai.example,enrichment vendor,2027-09-05
+Marlowe AI,Bela Fontaine,"Director, ML Data",bela.fontaine@marloweai.example,enrichment vendor,2027-08-25
+Pennant Labs,Nuno Abara,VP Research,nuno.abara@pennantlabs.example,enrichment vendor,2027-06-08
+Yarrow AI,Quinn Ulrich,VP Research,quinn.ulrich@yarrowai.example,enrichment vendor,2027-06-13
+Brightwave AI,Talia Moreau,VP Research,talia.moreau@brightwaveai.example,enrichment vendor,2027-08-17
+Quillon Research,Wyatt Fontaine,Procurement Manager,wyatt.fontaine@quillongroup.example,enrichment vendor,2027-08-03
+Vantage Minds,Odalys Gallo,Head of Evaluation,odalys.gallo@vantageminds.example,enrichment vendor,2027-08-09
+Ardent Models,Vera Salinas,VP Research,vera.salinas@ardentmodels.example,enrichment vendor,2027-08-14
+Northwind AI,Soren Varga,"VP Engineering, Model Quality",soren.varga@northwindai.example,enrichment vendor,2027-09-18
+Fenwick Labs,Umar Gallo,Director of Research Operations,umar.gallo@fenwicklabs.example,enrichment vendor,2027-09-03
+Quillon Research,Rhea Tanaka,Head of Evaluation,rhea.tanaka@quillongroup.example,enrichment vendor,2027-09-02
+Quillon Group,Greta Castellan,Head of Data,greta.castellan@quillongroup.example,enrichment vendor,2027-08-16
+Halvard Foundry,Soren Petrov,VP Research,soren.petrov@halvardsystems.example,enrichment vendor,2027-07-14
+Juniper Neural,Umar Eriksen,Office Manager,umar.eriksen@juniperneural.example,enrichment vendor,2027-06-11
+Northgate Intelligence,Odalys Salinas,Head of Data,odalys.salinas@northgateintelligence.example,enrichment vendor,2027-06-04
+Orchard Intelligence,Carys Zielinski,Office Manager,carys.zielinski@orchardintelligence.example,enrichment vendor,2027-08-10
+Wexford Labs,Greta Petrov,"Director, ML Data",greta.petrov@wexfordlabs.example,enrichment vendor,2027-06-21
+Tidewater Intelligence,Ines Yilmaz,VP Research,ines.yilmaz@tidewaterintelligence.example,enrichment vendor,2027-09-15
+Keystone Learning,Farid Moreau,Procurement Manager,farid.moreau@keystonelearning.example,enrichment vendor,2027-07-06
+Elmstead AI,Carys Tanaka,Head of Evaluation,carys.tanaka@elmsteadai.example,enrichment vendor,2027-07-27
+Quarry AI,Odalys Okoye,"VP Engineering, Model Quality",odalys.okoye@quarryai.example,enrichment vendor,2027-09-19
+Wexford Labs,Yosef Eriksen,Head of Evaluation,yosef.eriksen@wexfordlabs.example,enrichment vendor,2027-08-18
+Vantage Minds,Vera Yilmaz,"Director, ML Data",vera.yilmaz@vantageminds.example,enrichment vendor,2027-09-01
+Kestrel Learning,Quinn Ivanova,VP Research,quinn.ivanova@kestrellearning.example,enrichment vendor,2027-08-26
+Vantage Minds,Jonas Varga,Research Engineer,jonas.varga@vantageminds.example,enrichment vendor,2027-06-09
+Brightwater AI,Quinn Gallo,"VP Engineering, Model Quality",quinn.gallo@brightwaterai.example,enrichment vendor,2027-07-04
+Northwind AI,Greta Varga,Research Engineer,greta.varga@northwindai.example,enrichment vendor,2027-09-06
+Keystone Learning,Ines Tanaka,"Director, ML Data",ines.tanaka@keystonelearning.example,enrichment vendor,2027-06-28
+Wexford Labs,Darius Varga,Software Engineer,darius.varga@wexfordlabs.example,enrichment vendor,2027-09-17
+Halvard Systems,Kavya Varga,VP Research,kavya.varga@halvardsystems.example,enrichment vendor,2027-06-14
+Halvard Foundry,Darius Rasmussen,Research Engineer,darius.rasmussen@halvardsystems.example,enrichment vendor,2027-09-02
+Dunmore Research,Yosef Halden,Research Engineer,yosef.halden@dunmoreresearch.example,enrichment vendor,2027-10-19
+Rosemont Research,Yosef Rasmussen,Head of Evaluation,yosef.rasmussen@rosemontresearch.example,enrichment vendor,2027-07-18
+Thornbury AI,Umar Nakamura,VP Research,umar.nakamura@thornburyai.example,enrichment vendor,2027-06-04
+Quillon Applied,Ines Eriksen,Director of Research Operations,ines.eriksen@quillongroup.example,enrichment vendor,2027-06-26
+Marlowe AI,Ines Nakamura,VP Research,ines.nakamura@marloweai.example,enrichment vendor,2027-08-18
+Halvard Foundry,Aiden Salinas,Head of Evaluation,aiden.salinas@halvardsystems.example,enrichment vendor,2027-08-24
+Quillon Group,Rhea Nakamura,Office Manager,rhea.nakamura@quillongroup.example,enrichment vendor,2027-08-12
+Keystone Learning,Greta Okoye,"Director, ML Data",greta.okoye@keystonelearning.example,enrichment vendor,2027-09-15
+Nettle Systems,Odalys Kerrigan,Talent Partner,odalys.kerrigan@nettlesystems.example,enrichment vendor,2027-07-13
+Halvard Systems,Rhea Kerrigan,"Director, ML Data",rhea.kerrigan@halvardsystems.example,enrichment vendor,2027-08-17
+Nettle Systems,Soren Eriksen,Head of Evaluation,soren.eriksen@nettlesystems.example,enrichment vendor,2027-09-25
+Sable Machines,Hiro Kerrigan,Head of Data,hiro.kerrigan@sablemachines.example,enrichment vendor,2027-09-19
+Dunmore Research,Nuno Salinas,"Director, ML Data",nuno.salinas@dunmoreresearch.example,enrichment vendor,2027-10-19
+Cobalt Minds,Yosef Okoye,Software Engineer,yosef.okoye@cobaltminds.example,enrichment vendor,2027-06-01
+Halloran AI,Wyatt Moreau,Head of Data,wyatt.moreau@halloranai.example,enrichment vendor,2027-06-05
+Quillon Applied,Darius Gallo,Head of Evaluation,darius.gallo@quillongroup.example,enrichment vendor,2027-07-02
+Cobalt Minds,Greta Rasmussen,VP Research,greta.rasmussen@cobaltminds.example,enrichment vendor,2027-06-25
+Northwind AI,Carys Nakamura,Director of Research Operations,carys.nakamura@northwindai.example,enrichment vendor,2027-07-13
+Garnet Systems,Aiden Brandt,Head of Data,aiden.brandt@garnetsystems.example,enrichment vendor,2027-09-17
+Ivybridge Cognition,Leif Ulrich,Head of Data,leif.ulrich@ivybridgecognition.example,enrichment vendor,2027-07-20
+Brightwater AI,Talia Kerrigan,VP Research,talia.kerrigan@brightwaterai.example,enrichment vendor,2027-07-22
+Sable Robotics,Quinn Rasmussen,Office Manager,quinn.rasmussen@northwindai.example,enrichment vendor,2027-07-19
+Sable Machines,Aiden Lindqvist,"Director, ML Data",aiden.lindqvist@sablemachines.example,enrichment vendor,2027-07-23
+Harbor Cognition,Darius Petrov,Director of Research Operations,darius.petrov@harborcognition.example,enrichment vendor,2027-06-02
+Underhill Cognition,Nuno Moreau,VP Research,nuno.moreau@underhillcognition.example,enrichment vendor,2027-06-25
+Fenwick Labs,Umar Gallo,Head of Data,umar.gallo@fenwick-labs.example,enrichment vendor (refreshed),2027-11-04
+Brightwave AI,Jonas Eriksen,VP Research,jonas.eriksen@brightwaveai.example,enrichment vendor (refreshed),2027-11-04
+Quarry AI,Xia Kerrigan,Head of Evaluation,xia.kerrigan@quarryai.example,enrichment vendor,2027-07-22
+Underhill Cognition,Kavya Castellan,Head of Evaluation,kavya.castellan@underhillcognition.example,enrichment vendor,2027-07-21
+Halloran AI,Greta Gallo,Research Engineer,greta.gallo@halloranai.example,enrichment vendor,2027-06-19
+Orchard Intelligence,Leif Zielinski,Head of Evaluation,leif.zielinski@orchardintelligence.example,enrichment vendor,2027-09-04
+Quillon Group,Quinn Castellan,Head of Evaluation,quinn.castellan@quillongroup.example,enrichment vendor,2027-09-20
+Harbor Cognition,Greta Eriksen,VP Research,greta.eriksen@harborcognition.example,enrichment vendor,2027-09-05

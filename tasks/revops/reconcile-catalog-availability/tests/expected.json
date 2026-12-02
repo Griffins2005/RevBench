@@ -1,0 +1,49 @@
+{
+ "labels": {
+  "firm_now": "Tessera 4 tasks free to quote today",
+  "hard_now": "Of those, hard-split tasks free to quote today",
+  "from_review": "Tasks expected to clear review by Jan 31",
+  "by_jan": "Realistic total available by Jan 31",
+  "hard_by_jan": "Of that total, hard-split tasks available by Jan 31",
+  "short": "Shortfall against the 3,000 requested"
+ },
+ "firm_now": [
+  432,
+  472
+ ],
+ "hard_now": [
+  4,
+  20
+ ],
+ "from_review": [
+  615,
+  665
+ ],
+ "by_jan": [
+  1076,
+  1106
+ ],
+ "hard_by_jan": [
+  217,
+  257
+ ],
+ "short": [
+  1894,
+  1924
+ ],
+ "other_customers": [
+  "Calder",
+  "Ostrava",
+  "Brisk",
+  "Veda",
+  "Corvane",
+  "Halcyon",
+  "Lumen"
+ ],
+ "internal_names": [
+  "Edition",
+  "Batch E",
+  "Batch D",
+  "Batch C"
+ ]
+}

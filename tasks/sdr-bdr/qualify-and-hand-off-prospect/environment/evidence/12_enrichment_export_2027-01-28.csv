@@ -1,0 +1,57 @@
+company,domain,hq,employees,sales_team_size,industry,tech_stack,contact,contact_title,title_as_of
+Meridian Analytics,meridiananalytics.example,"Seattle, WA",120,13,Media,Gong; Salesforce; Looker; Workday,Orla Hakimi,Director of Inside Sales,2025-06
+Nettle Staffing,nettlestaffing.example,"Austin, TX",2600,317,Software,Outreach,Maribel Lowry,VP Revenue,2025-06
+Meridian Cloud,meridiancloud.example,"Chicago, IL",2600,251,Energy,HubSpot; Gong,Rhea Pruitt,Head of Revenue Operations,2026-08
+Nettle Mobility,nettlemobility.example,"Austin, TX",120,25,Retail,Outreach; Salesforce; HubSpot,Leona Delacroix,Sales Operations Manager,2025-10
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Dev Malhotra,Sales Operations Manager,2026-11
+Tamarack Industries,tamarackindustries.example,"Seattle, WA",1500,158,Logistics,HubSpot; Salesforce; Cadenza,Silas Abara,Director of Inside Sales,2025-05
+Nettle Marine,nettlemarine.example,"Phoenix, AZ",2600,520,Logistics,HubSpot; Workday,Delia Varga,"Director, Sales Systems",2025-03
+Nettle Analytics,nettleanalytics.example,"Newark, NJ",120,11,Logistics,HubSpot,Bridget Lindqvist,Chief Revenue Officer,2025-08
+Redwater Analytics,redwateranalytics.example,"Seattle, WA",120,31,Financial services,Snowflake; Outreach; Salesforce; Looker,Gideon Quist,CRM Administrator,2025-12
+Cobalt Industries,cobaltindustries.example,"Phoenix, AZ",120,27,Financial services,Workday,Pavel Bianchi,Director of Inside Sales,2026-02
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Terrence Bloom,Chief Financial Officer,2026-09
+Westmere Labs,westmerelabs.example,"Boston, MA",340,76,Energy,Cadenza,Diego Bianchi,Director of Sales Operations,2026-04
+Yarrow Capital,yarrowcapital.example,"Newark, NJ",900,133,Energy,Looker; HubSpot; Workday; Salesforce,Maribel Zielinski,Chief Operating Officer,2026-06
+Westmere Mobility,westmeremobility.example,"Atlanta, GA",210,36,Media,Outreach,Tomas Espinoza,"Director, Sales Systems",2025-01
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Priyanka Venkat,"Director, IT Security",2026-08
+Harbor Aerospace,harboraerospace.example,"Newark, NJ",2600,429,Software,Gong; HubSpot,Kwame Varga,Chief Operating Officer,2025-04
+Marlowe Staffing,marlowestaffing.example,"Memphis, TN",45,12,Media,HubSpot; Workday; Snowflake,Wesley Haddad,"Director, Sales Systems",2025-12
+Oakridge Packaging,oakridgepackaging.example,"Austin, TX",80,13,Media,HubSpot,Rohan Yoon,VP Revenue,2026-03
+Orrin Media,orrinmedia.example,"Austin, TX",80,23,Software,Snowflake; Workday,Lucia Wren,Revenue Operations Analyst,2025-12
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Marguerite Aldous,Chief Revenue Officer,2026-06
+Yarrow Industries,yarrowindustries.example,"Memphis, TN",45,8,Energy,Cadenza; Gong; Looker,Nadia Kowalski,Director of Sales Operations,2026-09
+Silverton Insurance,silvertoninsurance.example,"Memphis, TN",340,72,Financial services,Outreach; Gong,Farah Tsukada,CRM Administrator,2026-06
+Tamarack Foods,tamarackfoods.example,"Boston, MA",480,68,Health services,HubSpot; Looker; Gong,Pavel Whitcombe,Sales Operations Manager,2026-08
+Redwater Staffing,redwaterstaffing.example,"Memphis, TN",900,124,Software,Salesforce; Gong,Janelle Abara,VP Customer Success,2026-02
+Bluestem Industries,bluestemindustries.example,"Atlanta, GA",1500,140,Financial services,Gong; Salesforce; Workday,Farah Xu,Revenue Operations Analyst,2026-08
+Zephyr Packaging,zephyrpackaging.example,"Memphis, TN",2600,567,Media,Cadenza; Looker; Snowflake,Eero Eriksen,Head of Revenue Operations,2025-05
+Yarrow Analytics,yarrowanalytics.example,"Newark, NJ",1500,263,Media,Salesforce,Gideon Castellano,Sales Manager,2025-08
+Larkspur Robotics,larkspurrobotics.example,"Denver, CO",340,75,Media,Outreach,Mei Goldberg,VP Sales,2025-03
+Quarry Systems,quarrysystems.example,"Memphis, TN",120,14,Health services,Snowflake; HubSpot; Salesforce,Anders Boyle,Chief Revenue Officer,2025-03
+Copperfield Biotech,copperfieldbiotech.example,"Atlanta, GA",340,44,Financial services,Salesforce; Looker,Anders Lindqvist,Head of Revenue Operations,2025-08
+Thistle Networks,thistlenetworks.example,"Chicago, IL",210,34,Health services,Gong,Samir Hakimi,VP Sales,2025-05
+Cobalt Supply,cobaltsupply.example,"Denver, CO",210,20,Health services,Snowflake,Quentin Delacroix,Chief Operating Officer,2026-06
+Brightline Software,brightlinesoftware.example,"Chicago, IL",900,163,Software,Salesforce; Gong,Gwen Novak,VP Sales,2025-07
+Nettle Biotech,nettlebiotech.example,"Newark, NJ",340,57,Media,Outreach; Looker; Gong; Snowflake,Mikael Ashworth,Chief Revenue Officer,2025-08
+Juniper Systems,junipersystems.example,"Newark, NJ",45,10,Health services,Workday; Outreach; Gong,Leona Oyelaran,Sales Operations Manager,2025-03
+Umber Robotics,umberrobotics.example,"Newark, NJ",120,29,Financial services,Outreach,Vera Ostrowski,VP Customer Success,2025-07
+Bluestem Staffing,bluestemstaffing.example,"Austin, TX",340,98,Energy,Workday; Looker,Orla Eriksen,Chief Revenue Officer,2026-11
+Pinecrest Packaging,pinecrestpackaging.example,"Memphis, TN",900,99,Retail,Workday; Outreach; HubSpot,Eero Wren,VP Revenue,2026-01
+Pembroke Foods,pembrokefoods.example,"Seattle, WA",45,12,Retail,Looker; Snowflake; Cadenza,Rafael Yoon,Chief Operating Officer,2026-01
+Nettle Aerospace,nettleaerospace.example,"Phoenix, AZ",1500,321,Health services,Outreach; Looker,Camille Rosales,Head of Revenue Operations,2026-12
+Foxglove Marine,foxglovemarine.example,"Austin, TX",2600,252,Retail,HubSpot; Cadenza,Ximena Hakimi,"Director, Sales Systems",2025-07
+Driftwood Software,driftwoodsoftware.example,"Austin, TX",1500,449,Software,HubSpot,Kwame Yoon,Revenue Operations Analyst,2026-06
+Larkspur Marine,larkspurmarine.example,"Newark, NJ",480,94,Retail,Gong; Workday; Salesforce; HubSpot,Wesley Ashworth,Sales Enablement Manager,2025-01
+Pembroke Cloud,pembrokecloud.example,"Austin, TX",45,8,Manufacturing,Snowflake; Looker; Outreach; Salesforce,Sofia Ostrowski,Director of Sales Operations,2025-02
+Alder Telecom,aldertelecom.example,"Atlanta, GA",2600,751,Energy,Snowflake; Looker; Outreach,Yuki Shapiro,VP Customer Success,2025-05
+Sable Robotics,sablerobotics.example,"Chicago, IL",340,42,Retail,Snowflake; HubSpot; Workday; Cadenza,Beatrix Pruitt,Sales Manager,2025-03
+Brightline Media,brightlinemedia.example,"Austin, TX",2600,419,Energy,Workday,Ulrich Sandoval,Regional Sales Director,2026-10
+Oakridge Marine,oakridgemarine.example,"Denver, CO",80,9,Media,Gong; Outreach,Ximena Kellerman,"Director, Sales Systems",2025-10
+Tamarack Cloud,tamarackcloud.example,"Denver, CO",2600,513,Software,Gong; Snowflake; Workday; HubSpot,Rohan Carrow,"Director, Sales Systems",2026-07
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Odette Marsh,VP Finance,2026-10
+Yarrow Insurance,yarrowinsurance.example,"Austin, TX",340,67,Health services,Gong; Outreach; Cadenza,Wesley Cheung,Revenue Operations Analyst,2025-02
+Meridian Health,meridianhealth.example,"Phoenix, AZ",120,32,Financial services,Outreach; HubSpot; Salesforce; Snowflake,Talia Shapiro,Sales Operations Manager,2026-01
+Pinecrest Staffing,pinecreststaffing.example,"Denver, CO",45,13,Logistics,HubSpot,Alejandro Rahman,Director of Sales Operations,2026-01
+Corvane Freight Systems,corvane.example,"Columbus, OH",620,188,Logistics software,Salesforce; Cadenza; Looker; Workday,Imani Okoro,"VP, Revenue Operations",2027-01
+Driftwood Systems,driftwoodsystems.example,"Seattle, WA",900,124,Media,HubSpot,Darius Quigley,Head of Revenue Operations,2026-03
+Orrin Packaging,orrinpackaging.example,"Memphis, TN",340,52,Media,Gong; Outreach,Marcus Abara,VP Customer Success,2026-12

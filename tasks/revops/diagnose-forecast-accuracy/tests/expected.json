@@ -1,0 +1,35 @@
+{
+  "min_words": 150,
+  "min_recall": 2,
+  "min_paragraph_words": 12,
+  "max_reps_per_paragraph": 3,
+  "names": {
+    "rep:Priya": [
+      "Priya Raman",
+      "Priya"
+    ],
+    "rep:Marcus": [
+      "Marcus Webb",
+      "Marcus"
+    ],
+    "rep:Elena": [
+      "Elena Sorokina",
+      "Elena"
+    ],
+    "rep:Jordan": [
+      "Jordan Pike",
+      "Jordan"
+    ],
+    "rep:Amira": [
+      "Amira Haddad",
+      "Amira"
+    ],
+    "gate": [
+      "governance"
+    ],
+    "priya_deal": [
+      "Brindle Media",
+      "D-0079"
+    ]
+  }
+}

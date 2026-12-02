@@ -1,0 +1,10 @@
+user_id,name,role,active,deactivated_on
+U-01,Lena Ortiz,SDR manager,yes,
+U-02,Wes Calder,Account executive,yes,
+U-03,Priya Nair,Account executive,yes,
+U-04,Marcus Obi,Account executive,yes,
+U-05,Tomas Bell,Account executive,no,2027-02-26
+U-06,Rina Patel,Customer success manager,yes,
+U-07,Dev Raman,SDR,yes,
+U-08,Jo Martins,Sales operations,yes,
+U-09,Kai Sutherland,Account executive,no,2026-10-30

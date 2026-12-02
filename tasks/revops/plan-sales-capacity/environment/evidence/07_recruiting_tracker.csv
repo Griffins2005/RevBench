@@ -1,0 +1,24 @@
+candidate_id,name,segment,region,offer_status,available_start_date
+C501,Umberto Mukherjee,Mid-Market,NA,Accepted,2027-12-06
+C502,Vince Ueda,Mid-Market,NA,Accepted,2028-01-17
+C503,Felix Iyer,Mid-Market,NA,Accepted,2028-03-01
+C504,Dmitri Eriksen,Enterprise,NA,Accepted,2028-01-03
+C505,Noor Okafor,Enterprise,NA,Accepted,2028-01-24
+C506,Quinn Jorgensen,Enterprise,NA,Accepted,2028-03-06
+C507,Abel Halvorsen,Mid-Market,EMEA,Accepted,2028-02-01
+C508,Dina Halvorsen,Mid-Market,EMEA,Accepted,2028-02-21
+C509,Vida Ashworth,Enterprise,EMEA,Accepted,2028-01-10
+C510,Paloma Jorgensen,Enterprise,EMEA,Accepted,2028-02-01
+C511,Farah Rosales,Enterprise,APAC,Accepted,2028-02-14
+C512,Gideon Fairbanks,Enterprise,APAC,Accepted,2028-03-20
+C513,Lucia Moreau,Strategic,NA,Accepted,2028-01-03
+C514,Umberto Carvalho,Strategic,NA,Accepted,2028-01-17
+C515,Jonah Cordero,Strategic,NA,Accepted,2028-03-01
+C516,Yael Holloway,Mid-Market,NA,Declined,2028-02-01
+C517,Nico Novak,Enterprise,NA,Declined,2028-03-06
+C518,Xavi Lombardi,Strategic,NA,Rescinded,2028-02-01
+C519,Jules Janssen,Mid-Market,EMEA,Pending,2028-05-01
+C520,Basil Ibarra,Enterprise,EMEA,Pending,2028-05-01
+C521,Mira Kowalski,Mid-Market,NA,Pending,2028-03-06
+C522,Viktor Ingram,Enterprise,APAC,Declined,2028-06-01
+C523,Lucia Moreau,Strategic,NA,Accepted,2028-01-03

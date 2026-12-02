@@ -1,0 +1,153 @@
+account_id,name,domain,industry,employees,hq_city,hq_state,owner,tier,created
+A-30228,Elmstead Utilities,elmsteadutilities.example,Energy,2204,Denver,CO,Matthias Brandl,1,2025-08-04
+A-31038,Highgate Software,highgatesoftware.example,Software,196,Nashville,TN,Matthias Brandl,3,2024-12-29
+A-30894,Bluestem Insurance Group,bluesteminsurancegroup.example,Insurance,1417,Charlotte,NC,Dev Malhotra,2,2024-04-16
+A-30533,Highgate Retail Group,highgateretailgroup.example,Retail,190,Richmond,VA,Priyanka Nandakumar,2,2026-01-30
+A-30858,Cinder Logistics,cinderlogistics.example,Logistics,286,Albany,NY,Tobias Lindgren,1,2026-02-15
+A-30978,Copperline Foods,copperlinefoods.example,Food and beverage,2210,Boston,MA,Tobias Lindgren,3,2024-03-23
+A-31007,Highgate Telecom,highgatetelecom.example,Telecommunications,177,Nashville,TN,Dev Malhotra,2,2025-10-10
+A-30734,Yarrow Financial Services,yarrowfinancialservices.example,Financial services,81,Oakland,CA,Hollis Pike,3,2025-03-06
+A-30888,Glenmoor Marine Services,glenmoormarineservices.example,Logistics,5901,Boston,MA,Matthias Brandl,3,2025-04-10
+A-30803,Dovetail Logistics,dovetaillogistics.example,Logistics,911,Chicago,IL,Priyanka Nandakumar,2,2024-06-23
+A-30090,Alder Software,aldersoftware.example,Software,215,Hartford,CT,Matthias Brandl,3,2024-09-29
+A-30790,Millbrook Marine Services,millbrookmarineservices.example,Logistics,60,Denver,CO,Owen Park,2,2026-05-30
+A-30205,Glenmoor Freight Lines,glenmoorfreightlines.example,Logistics,162,Seattle,WA,Tobias Lindgren,3,2026-01-25
+A-30178,Millbrook Capital,millbrookcapital.example,Financial services,120,Boston,MA,Priyanka Nandakumar,2,2025-10-28
+A-30982,Elmstead Freight Lines,elmsteadfreightlines.example,Logistics,755,Albany,NY,Dev Malhotra,1,2024-01-31
+A-30849,Foxglove Financial Services,foxglovefinancialservices.example,Financial services,5745,Minneapolis,MN,Naomi Brandt,3,2026-05-19
+A-30830,Yarrow Utilities,yarrowutilities.example,Energy,135,Oakland,CA,Naomi Brandt,3,2025-10-02
+A-30705,Keystone Freight Lines,keystonefreightlines.example,Logistics,258,Seattle,WA,Matthias Brandl,1,2025-07-03
+A-30689,Yarrow Capital,yarrowcapital.example,Financial services,367,Phoenix,AZ,Irene Castellano,2,2024-03-01
+A-30272,Copperline Software,copperlinesoftware.example,Software,159,Atlanta,GA,Naomi Brandt,3,2024-01-05
+A-30157,Upland Construction,uplandconstruction.example,Construction,628,Pittsburgh,PA,Matthias Brandl,3,2024-05-07
+A-30095,Glenmoor Analytics,glenmooranalytics.example,Software,385,Seattle,WA,Naomi Brandt,3,2025-12-15
+A-30310,Nightjar Marine Services,nightjarmarineservices.example,Logistics,751,Albany,NY,Naomi Brandt,3,2026-01-17
+A-30918,Birchwood Packaging,birchwoodpackaging.example,Packaging,65,Oakland,CA,Dev Malhotra,2,2026-02-03
+A-30813,Cinder Distribution,cinderdistribution.example,Distribution,185,Phoenix,AZ,Hollis Pike,2,2024-11-07
+A-30055,Granite Utilities,graniteutilities.example,Energy,405,Hartford,CT,Matthias Brandl,3,2025-04-05
+A-30193,Ashgrove Telecom,ashgrovetelecom.example,Telecommunications,513,Tampa,FL,Hollis Pike,3,2025-12-21
+A-30809,Highgate Analytics,highgateanalytics.example,Software,1190,Oakland,CA,Dev Malhotra,2,2025-10-01
+A-30542,Westmere Distribution,westmeredistribution.example,Distribution,132,Phoenix,AZ,Priyanka Nandakumar,3,2024-05-28
+A-30232,Highgate Distribution,highgatedistribution.example,Distribution,1059,Seattle,WA,Irene Castellano,3,2025-04-25
+A-30719,Redfern Industries,redfernindustries.example,Manufacturing,540,Columbus,OH,Hollis Pike,2,2024-10-09
+A-30197,Lantern Analytics,lanternanalytics.example,Software,3455,Phoenix,AZ,Naomi Brandt,3,2024-01-27
+A-29417,Calder & Voss Insurance Brokers,cvbrokers.example,Insurance,1840,Hartford,CT,Irene Castellano,1,2019-03-11
+A-30862,Keystone Industries,keystoneindustries.example,Manufacturing,362,Denver,CO,Priyanka Nandakumar,2,2024-12-31
+A-30415,Elmstead Logistics,elmsteadlogistics.example,Logistics,410,Nashville,TN,Dev Malhotra,3,2025-09-13
+A-30380,Ashgrove Staffing,ashgrovestaffing.example,Staffing,370,Dallas,TX,Irene Castellano,3,2025-11-27
+A-30472,Meridian Marine Services,meridianmarineservices.example,Logistics,89,Charlotte,NC,Matthias Brandl,2,2024-07-16
+A-30502,Foxglove Construction,foxgloveconstruction.example,Construction,83,Oakland,CA,Priyanka Nandakumar,3,2025-03-02
+A-30124,Stonebridge Distribution,stonebridgedistribution.example,Distribution,2870,Atlanta,GA,Irene Castellano,2,2025-02-24
+A-30708,Highgate Health Partners,highgatehealthpartners.example,Healthcare,709,Columbus,OH,Dev Malhotra,3,2024-02-08
+A-30750,Juniper Manufacturing,junipermanufacturing.example,Manufacturing,131,Phoenix,AZ,Irene Castellano,2,2026-06-11
+A-30635,Evergreen Energy Services,evergreenenergyservices.example,Energy,117,Boston,MA,Dev Malhotra,3,2024-07-06
+A-30774,Pinecrest Components,pinecrestcomponents.example,Manufacturing,3518,Atlanta,GA,Tobias Lindgren,1,2024-08-26
+A-30337,Nightjar Industries,nightjarindustries.example,Manufacturing,2901,Boston,MA,Hollis Pike,3,2026-03-03
+A-30494,Granite Software,granitesoftware.example,Software,2461,Hartford,CT,Tobias Lindgren,1,2025-01-05
+A-30768,Millbrook Staffing,millbrookstaffing.example,Staffing,764,Dallas,TX,Irene Castellano,2,2025-04-28
+A-30761,Yarrow Energy Services,yarrowenergyservices.example,Energy,574,Seattle,WA,Matthias Brandl,3,2025-08-11
+A-30489,Brightwater Utilities,brightwaterutilities.example,Energy,127,Albany,NY,Dev Malhotra,2,2024-08-25
+A-30331,Birchwood Real Estate Partners,birchwoodrealestatepartners.example,Real estate,1780,Denver,CO,Naomi Brandt,3,2024-02-01
+A-30292,Upland Real Estate Partners,uplandrealestatepartners.example,Real estate,127,Charlotte,NC,Irene Castellano,1,2026-02-02
+A-30443,Vantage Construction,vantageconstruction.example,Construction,459,Nashville,TN,Irene Castellano,1,2024-04-19
+A-30671,Upland Telecom,uplandtelecom.example,Telecommunications,5609,Atlanta,GA,Dev Malhotra,3,2024-11-22
+A-30033,Meridian Telecom,meridiantelecom.example,Telecommunications,3502,Oakland,CA,Priyanka Nandakumar,2,2026-05-01
+A-31028,Nightjar Insurance Group,nightjarinsurancegroup.example,Insurance,60,Hartford,CT,Priyanka Nandakumar,1,2025-04-10
+A-30251,Bluestem Logistics,bluestemlogistics.example,Logistics,1964,Richmond,VA,Dev Malhotra,2,2025-02-25
+A-30506,Birchwood Freight Lines,birchwoodfreightlines.example,Logistics,124,Nashville,TN,Matthias Brandl,1,2025-01-10
+A-30389,Cinder Freight Lines,cinderfreightlines.example,Logistics,91,Seattle,WA,Dev Malhotra,2,2024-04-17
+A-30044,Birchwood Telecom,birchwoodtelecom.example,Telecommunications,5882,Charlotte,NC,Matthias Brandl,3,2024-11-12
+A-31031,Harbor Medical Supply,harbormedicalsupply.example,Healthcare,104,Richmond,VA,Hollis Pike,2,2024-01-24
+A-30436,Driftwood Telecom,driftwoodtelecom.example,Telecommunications,1306,Albany,NY,Naomi Brandt,3,2026-01-01
+A-30999,Pinecrest Energy Services,pinecrestenergyservices.example,Energy,223,Hartford,CT,Hollis Pike,1,2025-01-28
+A-30060,Upland Packaging,uplandpackaging.example,Packaging,3253,Columbus,OH,Irene Castellano,2,2025-04-30
+A-30325,Zephyr Education Group,zephyreducationgroup.example,Education,141,Columbus,OH,Irene Castellano,3,2024-06-02
+A-31045,Stonebridge Energy Services,stonebridgeenergyservices.example,Energy,3628,Boston,MA,Tobias Lindgren,1,2025-06-06
+A-30556,Granite Real Estate Partners,graniterealestatepartners.example,Real estate,95,Denver,CO,Priyanka Nandakumar,3,2024-05-29
+A-30285,Dovetail Packaging,dovetailpackaging.example,Packaging,242,Tampa,FL,Owen Park,3,2025-09-30
+A-30317,Driftwood Industries,driftwoodindustries.example,Manufacturing,132,Hartford,CT,Dev Malhotra,2,2024-04-20
+A-30514,Meridian Capital,meridiancapital.example,Financial services,90,Albany,NY,Irene Castellano,1,2024-10-26
+A-30185,Pinecrest Health Partners,pinecresthealthpartners.example,Healthcare,1141,Tampa,FL,Dev Malhotra,2,2024-08-02
+A-30724,Thistle Logistics,thistlelogistics.example,Logistics,319,Seattle,WA,Matthias Brandl,2,2026-02-21
+A-30083,Redfern Telecom,redferntelecom.example,Telecommunications,65,Columbus,OH,Dev Malhotra,2,2025-06-25
+A-30610,Thistle Construction,thistleconstruction.example,Construction,157,Chicago,IL,Dev Malhotra,1,2024-09-05
+A-31011,Ashgrove Freight Lines,ashgrovefreightlines.example,Logistics,3114,Atlanta,GA,Dev Malhotra,1,2025-02-10
+A-30008,Elmstead Marine Services,elmsteadmarineservices.example,Logistics,347,Chicago,IL,Owen Park,1,2025-11-25
+A-30992,Cobalt Software,cobaltsoftware.example,Software,901,Boston,MA,Hollis Pike,3,2024-04-18
+A-30821,Meridian Energy Services,meridianenergyservices.example,Energy,972,Seattle,WA,Naomi Brandt,2,2025-10-17
+A-30550,Alder Foods,alderfoods.example,Food and beverage,53,Detroit,MI,Hollis Pike,3,2026-05-03
+A-30146,Westmere Construction,westmereconstruction.example,Construction,3158,Phoenix,AZ,Dev Malhotra,2,2026-04-11
+A-30915,Glenmoor Components,glenmoorcomponents.example,Manufacturing,219,Charlotte,NC,Matthias Brandl,3,2025-12-20
+A-30172,Juniper Staffing,juniperstaffing.example,Staffing,1809,Detroit,MI,Dev Malhotra,1,2025-09-19
+A-30279,Kestrel Retail Group,kestrelretailgroup.example,Retail,54,Tampa,FL,Matthias Brandl,2,2025-01-10
+A-30796,Hollis Manufacturing,hollismanufacturing.example,Manufacturing,635,Seattle,WA,Owen Park,1,2024-02-17
+A-31018,Glenmoor Distribution,glenmoordistribution.example,Distribution,165,Boston,MA,Tobias Lindgren,1,2026-02-21
+A-30104,Fairhaven Financial Services,fairhavenfinancialservices.example,Financial services,230,Atlanta,GA,Hollis Pike,2,2026-05-10
+A-30132,Driftwood Staffing,driftwoodstaffing.example,Staffing,3211,Atlanta,GA,Priyanka Nandakumar,2,2025-03-24
+A-30118,Stonebridge Insurance Group,stonebridgeinsurancegroup.example,Insurance,217,Chicago,IL,Matthias Brandl,1,2026-03-21
+A-30353,Upland Freight Lines,uplandfreightlines.example,Logistics,415,Chicago,IL,Priyanka Nandakumar,2,2024-06-07
+A-30345,Kestrel Packaging,kestrelpackaging.example,Packaging,724,Nashville,TN,Owen Park,2,2026-05-23
+A-30109,Cinder Analytics,cinderanalytics.example,Software,188,Albany,NY,Hollis Pike,3,2025-12-08
+A-30066,Yarrow Telecom,yarrowtelecom.example,Telecommunications,951,Atlanta,GA,Matthias Brandl,2,2024-11-19
+A-30240,Kestrel Logistics,kestrellogistics.example,Logistics,146,Dallas,TX,Naomi Brandt,1,2025-12-21
+A-30428,Nightjar Foods,nightjarfoods.example,Food and beverage,166,Seattle,WA,Priyanka Nandakumar,3,2025-03-30
+A-30583,Juniper Foods,juniperfoods.example,Food and beverage,497,Oakland,CA,Matthias Brandl,3,2024-02-24
+A-30375,Redfern Energy Services,redfernenergyservices.example,Energy,2931,Richmond,VA,Dev Malhotra,2,2025-03-16
+A-30167,Harbor Energy Services,harborenergyservices.example,Energy,280,Nashville,TN,Priyanka Nandakumar,3,2025-01-26
+A-30681,Oakhurst Analytics,oakhurstanalytics.example,Software,6210,Richmond,VA,Naomi Brandt,3,2024-01-23
+A-30520,Alder Insurance Group,alderinsurancegroup.example,Insurance,207,Seattle,WA,Hollis Pike,1,2025-11-16
+A-30659,Lantern Financial Services,lanternfinancialservices.example,Financial services,3989,Phoenix,AZ,Naomi Brandt,2,2025-03-26
+A-30954,Larchmont Distribution,larchmontdistribution.example,Distribution,4864,Seattle,WA,Naomi Brandt,2,2025-10-27
+A-30365,Harbor Manufacturing,harbormanufacturing.example,Manufacturing,1176,Seattle,WA,Owen Park,1,2025-03-11
+A-30604,Oakhurst Foods,oakhurstfoods.example,Food and beverage,3415,Chicago,IL,Irene Castellano,1,2026-03-13
+A-30961,Dovetail Real Estate Partners,dovetailrealestatepartners.example,Real estate,5306,Seattle,WA,Irene Castellano,3,2025-05-06
+A-30695,Quarry Energy Services,quarryenergyservices.example,Energy,741,Oakland,CA,Naomi Brandt,2,2025-11-01
+A-30254,Highgate Manufacturing,highgatemanufacturing.example,Manufacturing,506,Atlanta,GA,Matthias Brandl,3,2026-05-14
+A-30530,Zephyr Staffing,zephyrstaffing.example,Staffing,4647,Oakland,CA,Tobias Lindgren,3,2025-06-09
+A-30674,Cinder Insurance Group,cinderinsurancegroup.example,Insurance,72,Atlanta,GA,Priyanka Nandakumar,1,2026-03-25
+A-30566,Yarrow Real Estate Partners,yarrowrealestatepartners.example,Real estate,3423,Chicago,IL,Naomi Brandt,2,2025-12-29
+A-30425,Harbor Education Group,harboreducationgroup.example,Education,1053,Atlanta,GA,Naomi Brandt,2,2024-03-15
+A-30881,Foxglove Staffing,foxglovestaffing.example,Staffing,983,Seattle,WA,Dev Malhotra,3,2024-10-25
+A-30947,Glenmoor Staffing,glenmoorstaffing.example,Staffing,4511,Oakland,CA,Tobias Lindgren,1,2025-07-15
+A-30214,Dovetail Components,dovetailcomponents.example,Manufacturing,58,Hartford,CT,Naomi Brandt,2,2024-01-10
+A-30571,Millbrook Telecom,millbrooktelecom.example,Telecommunications,3159,Denver,CO,Priyanka Nandakumar,1,2024-02-01
+A-30039,Foxglove Logistics,foxglovelogistics.example,Logistics,130,Nashville,TN,Irene Castellano,2,2025-05-09
+A-30655,Copperline Energy Services,copperlineenergyservices.example,Energy,678,Hartford,CT,Dev Malhotra,3,2024-11-08
+A-30302,Upland Utilities,uplandutilities.example,Energy,1058,Denver,CO,Dev Malhotra,2,2024-05-09
+A-30001,Fairhaven Software,fairhavensoftware.example,Software,515,Boston,MA,Irene Castellano,2,2024-09-30
+A-30482,Dovetail Freight Lines,dovetailfreightlines.example,Logistics,1396,Detroit,MI,Hollis Pike,1,2025-09-07
+A-30738,Driftwood Components,driftwoodcomponents.example,Manufacturing,250,Charlotte,NC,Owen Park,3,2024-01-31
+A-30449,Ironwood Financial Services,ironwoodfinancialservices.example,Financial services,574,Seattle,WA,Owen Park,3,2025-08-12
+A-30466,Pinecrest Manufacturing,pinecrestmanufacturing.example,Manufacturing,112,Detroit,MI,Naomi Brandt,3,2025-11-12
+A-30778,Bluestem Distribution,bluestemdistribution.example,Distribution,96,Phoenix,AZ,Owen Park,2,2025-02-26
+A-30396,Westmere Energy Services,westmereenergyservices.example,Energy,3910,Tampa,FL,Naomi Brandt,1,2026-02-12
+A-30459,Evergreen Logistics,evergreenlogistics.example,Logistics,1139,Oakland,CA,Irene Castellano,3,2024-10-18
+A-30136,Zephyr Manufacturing,zephyrmanufacturing.example,Manufacturing,115,Charlotte,NC,Owen Park,3,2024-02-10
+A-30295,Cinder Foods,cinderfoods.example,Food and beverage,3045,Denver,CO,Priyanka Nandakumar,1,2025-08-05
+A-30020,Evergreen Telecom,evergreentelecom.example,Telecommunications,550,Tampa,FL,Hollis Pike,1,2025-04-11
+A-30400,Larchmont Retail Group,larchmontretailgroup.example,Retail,99,Detroit,MI,Priyanka Nandakumar,3,2025-01-10
+A-30591,Zephyr Analytics,zephyranalytics.example,Software,64,Charlotte,NC,Priyanka Nandakumar,2,2025-02-24
+A-30744,Ironwood Construction,ironwoodconstruction.example,Construction,61,Oakland,CA,Dev Malhotra,3,2025-07-10
+A-30873,Redfern Distribution,redferndistribution.example,Distribution,92,Detroit,MI,Hollis Pike,2,2024-10-04
+A-30362,Highgate Real Estate Partners,highgaterealestatepartners.example,Real estate,120,Richmond,VA,Irene Castellano,2,2024-12-23
+A-30620,Upland Foods,uplandfoods.example,Food and beverage,1074,Boston,MA,Owen Park,3,2026-01-16
+A-30410,Hollis Capital,holliscapital.example,Financial services,913,Nashville,TN,Hollis Pike,1,2024-08-23
+A-30906,Ridgeway Real Estate Partners,ridgewayrealestatepartners.example,Real estate,5107,Columbus,OH,Irene Castellano,3,2026-04-11
+A-30901,Cinder Health Partners,cinderhealthpartners.example,Healthcare,397,Nashville,TN,Irene Castellano,2,2026-02-15
+A-30218,Fairhaven Freight Lines,fairhavenfreightlines.example,Logistics,1108,Richmond,VA,Priyanka Nandakumar,3,2024-07-15
+A-30150,Millbrook Utilities,millbrookutilities.example,Energy,2037,Dallas,TX,Priyanka Nandakumar,3,2026-01-28
+A-30650,Juniper Packaging,juniperpackaging.example,Packaging,221,Tampa,FL,Owen Park,1,2025-10-20
+A-30601,Vantage Insurance Group,vantageinsurancegroup.example,Insurance,122,Columbus,OH,Dev Malhotra,3,2025-12-06
+A-30260,Larchmont Staffing,larchmontstaffing.example,Staffing,724,Dallas,TX,Priyanka Nandakumar,2,2024-06-12
+A-30074,Redfern Medical Supply,redfernmedicalsupply.example,Healthcare,1542,Boston,MA,Naomi Brandt,2,2024-07-19
+A-30841,Hollis Financial Services,hollisfinancialservices.example,Financial services,1814,Dallas,TX,Naomi Brandt,2,2025-05-17
+A-30836,Ashgrove Software,ashgrovesoftware.example,Software,756,Boston,MA,Priyanka Nandakumar,1,2024-02-17
+A-30933,Dovetail Foods,dovetailfoods.example,Food and beverage,4001,Hartford,CT,Dev Malhotra,1,2025-12-06
+A-30641,Yarrow Insurance Group,yarrowinsurancegroup.example,Insurance,1700,Pittsburgh,PA,Priyanka Nandakumar,3,2026-02-03
+A-30968,Elmstead Medical Supply,elmsteadmedicalsupply.example,Healthcare,1498,Tampa,FL,Priyanka Nandakumar,3,2024-09-04
+A-29622,Northhaven Logistics,northhavenlogistics.example,Logistics,460,Chicago,IL,Owen Park,2,2026-10-21
+A-30025,Bluestem Industries,bluestemindustries.example,Manufacturing,105,Atlanta,GA,Matthias Brandl,3,2025-12-31
+A-30939,Birchwood Utilities,birchwoodutilities.example,Energy,524,Denver,CO,Owen Park,1,2026-06-04
+A-30628,Hollis Freight Lines,hollisfreightlines.example,Logistics,307,Richmond,VA,Dev Malhotra,3,2024-04-28
+A-30930,Nightjar Energy Services,nightjarenergyservices.example,Energy,246,Oakland,CA,Dev Malhotra,3,2026-01-10
+A-30577,Meridian Industries,meridianindustries.example,Manufacturing,75,Minneapolis,MN,Hollis Pike,2,2025-03-27

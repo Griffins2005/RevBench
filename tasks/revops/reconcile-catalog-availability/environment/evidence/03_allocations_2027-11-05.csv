@@ -1,0 +1,8 @@
+customer,batch,status,tasks,of_which_hard,order_ref
+Brisk Labs,E,delivered,180,60,OF-2190
+Halcyon Systems,E,delivered,240,90,OF-2301
+Calder AI,E,delivered,400,150,OF-2231
+Ostrava Systems,E,reserved,700,300,OF-2268
+Veda Research,E,proposal,500,,pencilled
+Corvane Labs,C,delivered,1500,,OF-1902
+Brisk Labs,B,delivered,2100,,OF-1744

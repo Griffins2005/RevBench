@@ -1,0 +1,23 @@
+{
+  "form": "Request a demo",
+  "lead_id": "L-2290",
+  "submitted_at": "2027-02-01T09:12:47-05:00",
+  "page": "/demo",
+  "utm": {
+    "source": "g2",
+    "medium": "listing",
+    "campaign": "forecasting-category"
+  },
+  "fields": {
+    "first_name": "Dev",
+    "last_name": "Malhotra",
+    "work_email": "dev.malhotra@corvane.example",
+    "phone": "+1 614 555 0187",
+    "company": "Corvane Freight Systems",
+    "job_title": "Director, Revenue Operations",
+    "sellers": "51-200",
+    "interest": "Forecasting",
+    "message": "We're comparing a few AI forecasting and CRM tools for the sales team. Would like to see a demo of Brindle this week or next."
+  },
+  "consent_marketing": true
+}

@@ -1,0 +1,325 @@
+account_id,name,domain,type,owner,segment,hq_country,employees,sellers_est
+ACC-3191,Pike Labs,pikelabs.com,Prospect,,Mid-market,US,2400,284
+ACC-3072,Onyx Bank,onyxbank.net,Prospect,,Enterprise,US,700,27
+ACC-3040,Glen Devices,glendevices.net,Churned,,Mid-market,US,9800,1013
+ACC-3038,Dover Retail,doverretail.net,Prospect,,Mid-market,US,1200,106
+ACC-3131,Talon Bank,talonbank.io,Churned,,Mid-market,US,2400,134
+ACC-3219,Raven Labs,ravenlabs.io,Prospect,,Enterprise,US,1200,126
+ACC-3279,Vale Analytics,valeanalytics.io,Prospect,Marcus Obi,Mid-market,US,700,55
+ACC-3275,Aspen Materials,aspenmaterials.io,Prospect,,Enterprise,US,700,22
+ACC-3047,Gale Capital,galecapital.io,Customer,Priya Nair,Enterprise,US,340,36
+ACC-3263,Tidal Partners,tidalpartners.com,Churned,,Enterprise,US,700,56
+ACC-2211,Kestrel Aerospace,kestrelaero.com,Prospect,Priya Nair,Enterprise,US,7400,190
+ACC-2207,Garnet Analytics,garnetanalytics.com,Prospect,,Mid-market,US,700,85
+ACC-3084,Fable Retail,fableretail.io,Prospect,,Enterprise,US,180,11
+ACC-3027,Quince Insurance,quinceinsurance.io,Prospect,Rina Patel,Mid-market,US,5200,426
+ACC-3201,Vale Networks,valenetworks.net,Prospect,,Enterprise,US,1200,62
+ACC-3289,Dover Foods,doverfoods.com,Prospect,Rina Patel,Mid-market,US,180,19
+ACC-3030,Quartz Logistics,quartzlogistics.io,Prospect,,Mid-market,US,5200,278
+ACC-3220,Quince Analytics,quinceanalytics.net,Prospect,Priya Nair,Mid-market,US,700,59
+ACC-3258,Fable Media,fablemedia.io,Prospect,,Mid-market,US,9800,718
+ACC-3249,Harbor Software,harborsoftware.io,Prospect,,Enterprise,US,700,65
+ACC-3130,Wren Hospitality,wrenhospitality.com,Prospect,Marcus Obi,Mid-market,US,1200,92
+ACC-3237,Vertex Software,vertexsoftware.net,Prospect,Rina Patel,Mid-market,US,340,39
+ACC-3139,Vista Materials,vistamaterials.net,Prospect,,Enterprise,US,5200,262
+ACC-3298,Nimbus Industries,nimbusindustries.com,Prospect,,Enterprise,US,2400,102
+ACC-3246,Willow Health,willowhealth.com,Prospect,,Mid-market,US,340,33
+ACC-3127,Coral Materials,coralmaterials.com,Prospect,,Mid-market,US,5200,609
+ACC-2210,Juniper Health Network,juniperhealth.org,Prospect,Wes Calder,Enterprise,US,9100,150
+ACC-3121,Ivory Industries,ivoryindustries.io,Churned,,Enterprise,US,180,21
+ACC-3010,Reed Retail,reedretail.io,Prospect,Priya Nair,Mid-market,US,9800,757
+ACC-3238,Ridge Systems,ridgesystems.com,Prospect,,Enterprise,US,9800,650
+ACC-3129,Knoll Systems,knollsystems.com,Prospect,Wes Calder,Mid-market,US,9800,784
+ACC-3123,Wren Industries,wrenindustries.com,Prospect,,Enterprise,US,2400,264
+ACC-3274,Basil Analytics,basilanalytics.net,Prospect,Rina Patel,Enterprise,US,180,21
+ACC-3280,Pike Networks,pikenetworks.io,Prospect,,Enterprise,US,1200,81
+ACC-3265,Linden Software,lindensoftware.com,Prospect,,Mid-market,US,180,17
+ACC-3101,Opal Hospitality,opalhospitality.net,Prospect,,Mid-market,US,9800,982
+ACC-3048,Prairie Analytics,prairieanalytics.com,Churned,Priya Nair,Enterprise,US,180,17
+ACC-3141,Dune Systems,dunesystems.com,Customer,Rina Patel,Enterprise,US,1200,143
+ACC-3025,Prairie Capital,prairiecapital.com,Churned,,Mid-market,US,5200,280
+ACC-3231,Vertex Hospitality,vertexhospitality.com,Customer,Marcus Obi,Enterprise,US,180,18
+ACC-3290,Lark Networks,larknetworks.com,Prospect,,Enterprise,US,340,29
+ACC-3196,Zephyr Labs,zephyrlabs.io,Prospect,Wes Calder,Enterprise,US,180,8
+ACC-2204,Dunmore Energy Cooperative,dunmoreenergy.coop,Prospect,,Mid-market,US,1300,45
+ACC-3053,Wren Health,wrenhealth.io,Customer,Wes Calder,Mid-market,US,1200,82
+ACC-3153,Lotus Software,lotussoftware.com,Churned,Priya Nair,Mid-market,US,340,34
+ACC-3020,Birch Networks,birchnetworks.io,Customer,Wes Calder,Mid-market,US,1200,121
+ACC-3052,Basil Networks,basilnetworks.io,Churned,Wes Calder,Enterprise,US,700,62
+ACC-3193,Jade Energy,jadeenergy.com,Prospect,,Mid-market,US,2400,271
+ACC-2215,Oakmont Staffing,oakmontstaffing.com,Prospect,,Enterprise,US,2800,340
+ACC-3241,Slate Capital,slatecapital.io,Churned,,Mid-market,US,700,78
+ACC-2219,Kingsley Rail,kingsleyrail.com,Prospect,,Mid-market,US,2100,140
+ACC-3186,Grove Software,grovesoftware.com,Prospect,,Enterprise,US,2400,278
+ACC-3086,Drift Materials,driftmaterials.net,Prospect,Rina Patel,Mid-market,US,1200,132
+ACC-3282,Vale Labs,valelabs.net,Customer,Rina Patel,Mid-market,US,5200,245
+ACC-3161,Sage Systems,sagesystems.com,Prospect,Marcus Obi,Enterprise,US,2400,272
+ACC-3164,Summit Capital,summitcapital.com,Prospect,,Enterprise,US,340,27
+ACC-3098,Moss Labs,mosslabs.com,Churned,Marcus Obi,Enterprise,US,9800,342
+ACC-3118,Raven Industries,ravenindustries.io,Customer,Marcus Obi,Enterprise,US,180,17
+ACC-3065,Orchid Devices,orchiddevices.io,Prospect,,Mid-market,US,180,14
+ACC-3091,Dover Materials,dovermaterials.net,Prospect,,Enterprise,US,2400,240
+ACC-3178,Lotus Capital,lotuscapital.net,Customer,Wes Calder,Mid-market,US,180,8
+ACC-3148,Ember Media,embermedia.com,Prospect,,Mid-market,US,5200,412
+ACC-3067,Nettle Foods,nettlefoods.net,Prospect,,Mid-market,US,2400,119
+ACC-3151,Drift Hospitality,drifthospitality.com,Partner,Marcus Obi,Mid-market,US,1200,83
+ACC-3228,Quill Health,quillhealth.io,Prospect,,Mid-market,US,180,8
+ACC-3194,Summit Energy,summitenergy.io,Prospect,Rina Patel,Enterprise,US,2400,285
+ACC-3287,Kite Software,kitesoftware.io,Prospect,Priya Nair,Enterprise,US,180,20
+ACC-3197,Nimbus Media,nimbusmedia.net,Prospect,,Enterprise,US,1200,49
+ACC-3216,Zephyr Systems,zephyrsystems.io,Prospect,,Enterprise,US,340,25
+ACC-3163,Umber Devices,umberdevices.com,Prospect,,Mid-market,US,340,14
+ACC-3255,Onyx Software,onyxsoftware.net,Customer,Priya Nair,Mid-market,US,1200,115
+ACC-3006,Jade Systems,jadesystems.io,Prospect,Rina Patel,Mid-market,US,5200,381
+ACC-3090,Harbor Media,harbormedia.com,Prospect,Priya Nair,Enterprise,US,700,30
+ACC-3283,Thorn Health,thornhealth.net,Prospect,,Mid-market,US,9800,507
+ACC-3212,Coral Industries,coralindustries.com,Prospect,,Mid-market,US,340,18
+ACC-3042,Dune Energy,duneenergy.net,Prospect,Rina Patel,Mid-market,US,180,18
+ACC-3291,Sage Logistics,sagelogistics.com,Prospect,,Enterprise,US,180,20
+ACC-3142,Maple Systems,maplesystems.io,Prospect,Marcus Obi,Mid-market,US,180,8
+ACC-3214,Drift Media,driftmedia.io,Customer,Marcus Obi,Mid-market,US,5200,549
+ACC-3154,Vista Media,vistamedia.com,Prospect,,Enterprise,US,180,8
+ACC-3297,Coral Analytics,coralanalytics.io,Partner,,Enterprise,US,1200,66
+ACC-2220,Lindqvist Foods,lindqvistfoods.com,Prospect,,Enterprise,US,5000,220
+ACC-2224,Hollis Digital Group,hollisdigital.com,Prospect,,Mid-market,US,420,40
+ACC-3093,Heron Analytics,heronanalytics.net,Churned,,Mid-market,US,700,72
+ACC-3017,Dover Capital,dovercapital.com,Prospect,,Mid-market,US,340,25
+ACC-3143,Pike Partners,pikepartners.com,Customer,Marcus Obi,Enterprise,US,1200,42
+ACC-3068,Orchid Analytics,orchidanalytics.com,Prospect,,Enterprise,US,5200,614
+ACC-3207,Orchid Labs,orchidlabs.com,Prospect,,Enterprise,US,9800,548
+ACC-3071,Coral Energy,coralenergy.com,Customer,Marcus Obi,Enterprise,US,9800,959
+ACC-3046,Knoll Software,knollsoftware.com,Churned,,Enterprise,US,700,61
+ACC-3299,Talon Systems,talonsystems.net,Prospect,Wes Calder,Enterprise,US,2400,124
+ACC-3138,Maple Media,maplemedia.com,Partner,,Mid-market,US,5200,547
+ACC-3192,Zephyr Health,zephyrhealth.com,Partner,,Mid-market,US,180,8
+ACC-3152,Harbor Foods,harborfoods.net,Prospect,,Enterprise,US,340,21
+ACC-3176,Moss Materials,mossmaterials.net,Prospect,,Enterprise,US,2400,95
+ACC-3234,Indigo Retail,indigoretail.com,Prospect,Rina Patel,Mid-market,US,2400,118
+ACC-3103,Juno Systems,junosystems.net,Prospect,,Mid-market,US,9800,407
+ACC-3092,Kelp Software,kelpsoftware.com,Prospect,Marcus Obi,Mid-market,US,1200,123
+ACC-3158,Knoll Insurance,knollinsurance.com,Customer,Wes Calder,Mid-market,US,5200,451
+ACC-2216,Quarry Mutual,quarrymutual.com,Prospect,,Enterprise,US,3700,200
+ACC-3112,Birch Materials,birchmaterials.com,Prospect,,Mid-market,US,700,49
+ACC-3079,Basil Systems,basilsystems.net,Customer,Priya Nair,Mid-market,US,5200,499
+ACC-3277,Prairie Bank,prairiebank.io,Prospect,Priya Nair,Enterprise,US,1200,89
+ACC-3039,Grove Health,grovehealth.com,Partner,,Mid-market,US,340,40
+ACC-3200,Flint Analytics,flintanalytics.io,Prospect,,Enterprise,US,2400,240
+ACC-2206,Fairhaven Software,fairhaven.io,Prospect,,Mid-market,US,900,110
+ACC-3105,Indigo Foods,indigofoods.com,Prospect,,Enterprise,US,1200,89
+ACC-2202,Brisk Freight,briskfreight.com,Prospect,,Mid-market,US,1900,130
+ACC-3180,Umber Systems,umbersystems.net,Prospect,,Enterprise,US,700,46
+ACC-3013,Hazel Materials,hazelmaterials.com,Prospect,,Mid-market,US,5200,296
+ACC-3061,Umber Analytics,umberanalytics.io,Customer,Wes Calder,Mid-market,US,1200,129
+ACC-3278,Harbor Retail,harborretail.io,Customer,Priya Nair,Enterprise,US,340,24
+ACC-3140,Umber Capital,umbercapital.io,Prospect,,Enterprise,US,9800,356
+ACC-3217,Lark Materials,larkmaterials.io,Churned,,Enterprise,US,2400,143
+ACC-3073,Opal Partners,opalpartners.com,Prospect,,Mid-market,US,700,49
+ACC-2222,Nantucket Marine Supply,nantucketmarine.com,Prospect,,Mid-market,US,800,55
+ACC-3075,Glen Health,glenhealth.net,Prospect,,Mid-market,US,5200,158
+ACC-3003,Willow Systems,willowsystems.com,Prospect,Marcus Obi,Enterprise,US,180,14
+ACC-3218,Umber Partners,umberpartners.net,Prospect,Priya Nair,Enterprise,US,2400,205
+ACC-3074,Wren Logistics,wrenlogistics.io,Prospect,Priya Nair,Mid-market,US,1200,121
+ACC-3009,Jasper Hospitality,jasperhospitality.com,Customer,Rina Patel,Enterprise,US,5200,525
+ACC-3124,Quill Retail,quillretail.com,Prospect,,Enterprise,US,9800,453
+ACC-3245,Gale Systems,galesystems.com,Prospect,Marcus Obi,Mid-market,US,180,17
+ACC-3001,Yarrow Software,yarrowsoftware.io,Prospect,Wes Calder,Mid-market,US,340,11
+ACC-3260,Alder Logistics,alderlogistics.com,Prospect,,Enterprise,US,340,10
+ACC-3029,Flint Materials,flintmaterials.com,Prospect,,Mid-market,US,180,10
+ACC-3175,Vista Foods,vistafoods.com,Churned,,Enterprise,US,1200,46
+ACC-3016,Moss Devices,mossdevices.com,Prospect,,Mid-market,US,2400,115
+ACC-3125,Willow Industries,willowindustries.io,Prospect,,Enterprise,US,9800,815
+ACC-3273,Ridge Partners,ridgepartners.net,Prospect,Wes Calder,Enterprise,US,700,49
+ACC-3264,Summit Hospitality,summithospitality.net,Prospect,,Enterprise,US,1200,60
+ACC-3024,Orchid Software,orchidsoftware.net,Prospect,Priya Nair,Enterprise,US,700,68
+ACC-3256,Vertex Retail,vertexretail.io,Customer,Marcus Obi,Mid-market,US,5200,304
+ACC-3100,Drift Logistics,driftlogistics.com,Prospect,,Enterprise,US,2400,212
+ACC-3033,Reed Health,reedhealth.io,Partner,,Enterprise,US,700,80
+ACC-3267,Lark Devices,larkdevices.com,Prospect,,Enterprise,US,340,27
+ACC-3019,Heron Industries,heronindustries.io,Churned,,Enterprise,US,1200,50
+ACC-3055,Coral Retail,coralretail.com,Prospect,,Enterprise,US,700,55
+ACC-3199,Knoll Devices,knolldevices.com,Prospect,,Mid-market,US,340,14
+ACC-3189,Maple Labs,maplelabs.io,Prospect,,Enterprise,US,5200,398
+ACC-3206,Amber Foods,amberfoods.net,Customer,Marcus Obi,Mid-market,US,2400,86
+ACC-3281,Ember Analytics,emberanalytics.com,Prospect,,Enterprise,US,180,17
+ACC-3190,Vale Media,valemedia.io,Prospect,Priya Nair,Mid-market,US,1200,84
+ACC-3056,Waverly Capital,waverlycapital.io,Prospect,,Mid-market,US,340,17
+ACC-3232,Ivory Partners,ivorypartners.com,Prospect,,Enterprise,US,1200,69
+ACC-3223,Onyx Logistics,onyxlogistics.net,Prospect,,Mid-market,US,2400,166
+ACC-3198,Aspen Bank,aspenbank.com,Prospect,,Enterprise,US,2400,97
+ACC-3251,Heron Insurance,heroninsurance.net,Prospect,,Enterprise,US,700,57
+ACC-3005,Tidal Software,tidalsoftware.net,Partner,Rina Patel,Mid-market,US,340,13
+ACC-3057,Linden Bank,lindenbank.com,Prospect,,Enterprise,US,9800,333
+ACC-3031,Prairie Insurance,prairieinsurance.net,Prospect,Rina Patel,Enterprise,US,2400,248
+ACC-3174,Cobalt Insurance,cobaltinsurance.net,Prospect,,Enterprise,US,1200,116
+ACC-3144,Vertex Manufacturing,vertexmanufacturing.net,Prospect,,Enterprise,US,2400,92
+ACC-3182,Reed Industries,reedindustries.com,Prospect,,Enterprise,US,1200,93
+ACC-3155,Prairie Hospitality,prairiehospitality.io,Customer,Rina Patel,Enterprise,US,9800,917
+ACC-3242,Ridge Networks,ridgenetworks.com,Prospect,,Enterprise,US,5200,368
+ACC-3248,Cedar Foods,cedarfoods.com,Churned,Rina Patel,Enterprise,US,2400,158
+ACC-3150,Quince Foods,quincefoods.io,Prospect,Marcus Obi,Mid-market,US,180,8
+ACC-3137,Amber Analytics,amberanalytics.com,Prospect,Wes Calder,Enterprise,US,180,15
+ACC-3045,Zephyr Materials,zephyrmaterials.com,Prospect,,Mid-market,US,5200,422
+ACC-3247,Elm Labs,elmlabs.com,Prospect,,Mid-market,US,5200,427
+ACC-3294,Basil Energy,basilenergy.com,Customer,Priya Nair,Enterprise,US,2400,85
+ACC-3236,Prairie Industries,prairieindustries.io,Prospect,,Enterprise,US,340,30
+ACC-3187,Pearl Manufacturing,pearlmanufacturing.com,Prospect,,Enterprise,US,340,28
+ACC-3102,Fable Manufacturing,fablemanufacturing.com,Prospect,,Enterprise,US,180,14
+ACC-3113,Jasper Systems,jaspersystems.io,Partner,,Mid-market,US,700,51
+ACC-3239,Alder Insurance,alderinsurance.com,Prospect,,Mid-market,US,5200,469
+ACC-3233,Willow Analytics,willowanalytics.net,Prospect,,Enterprise,US,5200,213
+ACC-3021,Juno Labs,junolabs.com,Prospect,,Mid-market,US,2400,136
+ACC-2223,Oriel Bank,orielbank.com,Prospect,,Enterprise,US,7000,300
+ACC-3215,Summit Software,summitsoftware.com,Customer,Rina Patel,Enterprise,US,5200,304
+ACC-3204,Nettle Bank,nettlebank.io,Prospect,,Mid-market,US,5200,611
+ACC-3085,Hazel Capital,hazelcapital.com,Prospect,,Enterprise,US,180,21
+ACC-3145,Mesa Health,mesahealth.com,Prospect,,Mid-market,US,180,16
+ACC-3221,Kelp Logistics,kelplogistics.net,Partner,,Mid-market,US,340,24
+ACC-3051,Vertex Energy,vertexenergy.com,Customer,Wes Calder,Mid-market,US,340,24
+ACC-3117,Iris Labs,irislabs.net,Churned,,Mid-market,US,2400,166
+ACC-3288,Dune Manufacturing,dunemanufacturing.com,Prospect,Priya Nair,Mid-market,US,5200,404
+ACC-3028,Yarrow Capital,yarrowcapital.net,Prospect,,Enterprise,US,9800,1075
+ACC-3147,Slate Devices,slatedevices.com,Prospect,,Enterprise,US,1200,53
+ACC-3109,Nova Materials,novamaterials.net,Prospect,,Mid-market,US,700,65
+ACC-3136,Maple Capital,maplecapital.com,Churned,,Mid-market,US,340,19
+ACC-3157,Opal Materials,opalmaterials.com,Prospect,,Mid-market,US,2400,120
+ACC-2208,Halberd Medical Devices,halberdmed.com,Prospect,,Enterprise,US,5200,240
+ACC-3266,Harbor Capital,harborcapital.com,Prospect,Rina Patel,Enterprise,US,700,73
+ACC-3080,Vista Retail,vistaretail.com,Prospect,,Mid-market,US,340,33
+ACC-3244,Zephyr Devices,zephyrdevices.com,Prospect,,Enterprise,US,1200,109
+ACC-3087,Elm Hospitality,elmhospitality.net,Prospect,Wes Calder,Mid-market,US,9800,600
+ACC-3083,Opal Labs,opallabs.io,Customer,Marcus Obi,Enterprise,US,700,52
+ACC-3135,Gale Energy,galeenergy.com,Prospect,,Mid-market,US,180,18
+ACC-3162,Nimbus Health,nimbushealth.net,Prospect,,Enterprise,US,9800,507
+ACC-3099,Vale Devices,valedevices.io,Prospect,Priya Nair,Mid-market,US,2400,139
+ACC-2209,Ironbridge Advisory,ironbridgeadvisory.com,Prospect,,Mid-market,US,340,30
+ACC-3022,Willow Devices,willowdevices.net,Churned,Marcus Obi,Mid-market,US,5200,514
+ACC-3094,Maple Manufacturing,maplemanufacturing.com,Prospect,,Enterprise,US,1200,45
+ACC-3259,Iris Hospitality,irishospitality.com,Prospect,Marcus Obi,Enterprise,US,700,83
+ACC-3208,Vista Insurance,vistainsurance.net,Prospect,Marcus Obi,Mid-market,US,340,35
+ACC-3060,Fable Foods,fablefoods.net,Prospect,,Mid-market,US,9800,916
+ACC-3043,Zephyr Networks,zephyrnetworks.com,Prospect,Wes Calder,Mid-market,US,180,9
+ACC-3253,Sage Foods,sagefoods.com,Customer,Marcus Obi,Mid-market,US,1200,100
+ACC-3300,Iris Manufacturing,irismanufacturing.io,Customer,Rina Patel,Enterprise,US,9800,1121
+ACC-3271,Ember Capital,embercapital.io,Prospect,Marcus Obi,Enterprise,US,1200,44
+ACC-3126,Quill Labs,quilllabs.net,Prospect,,Mid-market,US,700,29
+ACC-3261,Quince Partners,quincepartners.io,Prospect,,Mid-market,US,700,61
+ACC-3034,Cobalt Devices,cobaltdevices.io,Prospect,,Enterprise,US,1200,126
+ACC-3026,Reed Foods,reedfoods.com,Prospect,Marcus Obi,Enterprise,US,9800,631
+ACC-3058,Onyx Manufacturing,onyxmanufacturing.net,Prospect,,Mid-market,US,1200,95
+ACC-2201,Ardmore Pharma Services,ardmorepharma.com,Prospect,,Enterprise,US,4200,180
+ACC-3050,Summit Industries,summitindustries.net,Customer,Rina Patel,Enterprise,US,1200,119
+ACC-3015,Pearl Insurance,pearlinsurance.net,Prospect,,Mid-market,US,9800,574
+ACC-3205,Talon Health,talonhealth.com,Prospect,Wes Calder,Mid-market,US,340,17
+ACC-3089,Vista Health,vistahealth.io,Customer,Priya Nair,Enterprise,US,340,15
+ACC-3032,Juno Hospitality,junohospitality.io,Prospect,,Mid-market,US,9800,602
+ACC-3097,Dover Health,doverhealth.com,Prospect,,Enterprise,US,1200,96
+ACC-3070,Quill Energy,quillenergy.io,Prospect,Priya Nair,Enterprise,US,1200,96
+ACC-3115,Ember Devices,emberdevices.com,Prospect,,Enterprise,US,2400,172
+ACC-3292,Iris Bank,irisbank.com,Churned,,Enterprise,US,5200,185
+ACC-3286,Summit Networks,summitnetworks.io,Prospect,Marcus Obi,Mid-market,US,1200,84
+ACC-3122,Pike Devices,pikedevices.net,Prospect,Wes Calder,Mid-market,US,2400,170
+ACC-3054,Nimbus Labs,nimbuslabs.com,Prospect,,Mid-market,US,2400,160
+ACC-3195,Ivory Devices,ivorydevices.com,Prospect,Rina Patel,Enterprise,US,180,14
+ACC-3044,Umber Manufacturing,umbermanufacturing.com,Prospect,,Mid-market,US,9800,442
+ACC-3011,Nettle Capital,nettlecapital.io,Prospect,,Enterprise,US,340,40
+ACC-3076,Knoll Materials,knollmaterials.com,Prospect,,Enterprise,US,700,63
+ACC-3167,Jasper Manufacturing,jaspermanufacturing.net,Prospect,Rina Patel,Mid-market,US,700,73
+ACC-3168,Onyx Networks,onyxnetworks.net,Customer,Priya Nair,Mid-market,US,9800,762
+ACC-3107,Indigo Labs,indigolabs.io,Prospect,Rina Patel,Mid-market,US,180,9
+ACC-2221,Mercer Utilities,mercerutilities.com,Prospect,,Enterprise,US,3900,175
+ACC-3230,Alder Retail,alderretail.com,Prospect,,Mid-market,US,180,14
+ACC-3203,Heron Software,heronsoftware.com,Prospect,Wes Calder,Enterprise,US,700,42
+ACC-3114,Talon Foods,talonfoods.io,Prospect,Priya Nair,Enterprise,US,5200,349
+ACC-3064,Cedar Partners,cedarpartners.com,Prospect,Rina Patel,Enterprise,US,700,27
+ACC-3023,Cobalt Media,cobaltmedia.io,Prospect,Rina Patel,Enterprise,US,5200,423
+ACC-3106,Raven Capital,ravencapital.io,Customer,Rina Patel,Mid-market,US,1200,67
+ACC-3078,Cedar Media,cedarmedia.com,Prospect,,Enterprise,US,1200,40
+ACC-3165,Coral Manufacturing,coralmanufacturing.com,Prospect,,Enterprise,US,5200,450
+ACC-3159,Alder Hospitality,alderhospitality.com,Prospect,,Enterprise,US,340,40
+ACC-3120,Glen Retail,glenretail.com,Prospect,,Enterprise,US,1200,111
+ACC-3240,Dune Health,dunehealth.io,Customer,Priya Nair,Mid-market,US,9800,721
+ACC-2214,Northfield Credit Union,northfieldcu.org,Prospect,,Mid-market,US,1100,60
+ACC-3296,Lark Labs,larklabs.net,Prospect,,Mid-market,US,2400,197
+ACC-3116,Wren Media,wrenmedia.net,Prospect,,Mid-market,US,2400,151
+ACC-3156,Lark Insurance,larkinsurance.com,Prospect,Marcus Obi,Mid-market,US,1200,79
+ACC-3181,Linden Industries,lindenindustries.com,Churned,Priya Nair,Mid-market,US,1200,70
+ACC-3049,Moss Analytics,mossanalytics.net,Prospect,,Enterprise,US,1200,91
+ACC-3235,Nettle Retail,nettleretail.io,Prospect,,Enterprise,US,1200,104
+ACC-3096,Umber Materials,umbermaterials.io,Prospect,,Mid-market,US,2400,105
+ACC-2218,Jasper Medical Group,jaspermedical.com,Prospect,,Enterprise,US,6000,210
+ACC-3213,Flint Capital,flintcapital.net,Customer,Wes Calder,Enterprise,US,2400,264
+ACC-3128,Nova Industries,novaindustries.net,Prospect,,Enterprise,US,2400,216
+ACC-3188,Dover Hospitality,doverhospitality.io,Customer,Marcus Obi,Mid-market,US,2400,150
+ACC-3210,Quill Manufacturing,quillmanufacturing.com,Prospect,,Enterprise,US,5200,549
+ACC-3276,Birch Partners,birchpartners.net,Prospect,,Enterprise,US,180,17
+ACC-3133,Talon Media,talonmedia.com,Prospect,,Mid-market,US,9800,905
+ACC-3184,Vista Industries,vistaindustries.com,Prospect,,Enterprise,US,9800,867
+ACC-3069,Yarrow Bank,yarrowbank.com,Prospect,,Mid-market,US,2400,251
+ACC-3226,Grove Analytics,groveanalytics.net,Prospect,,Mid-market,US,700,55
+ACC-3222,Alder Bank,alderbank.com,Prospect,,Enterprise,US,700,63
+ACC-3063,Fox Bank,foxbank.io,Prospect,Priya Nair,Mid-market,US,340,28
+ACC-3170,Ember Partners,emberpartners.com,Customer,Rina Patel,Enterprise,US,5200,397
+ACC-3268,Bramble Foods,bramblefoods.com,Prospect,,Mid-market,US,180,8
+ACC-2212,Larkspur Retail,larkspurretail.com,Prospect,Tomas Bell,Enterprise,US,12000,280
+ACC-3211,Reed Capital,reedcapital.com,Prospect,,Mid-market,US,5200,449
+ACC-3036,Cobalt Foods,cobaltfoods.com,Prospect,,Mid-market,US,700,32
+ACC-3134,Bramble Industries,brambleindustries.io,Customer,Marcus Obi,Enterprise,US,1200,47
+ACC-3243,Jasper Capital,jaspercapital.net,Prospect,,Mid-market,US,1200,88
+ACC-3270,Bramble Partners,bramblepartners.io,Prospect,,Enterprise,US,180,14
+ACC-3173,Pike Health,pikehealth.com,Prospect,,Enterprise,US,340,19
+ACC-3119,Fox Foods,foxfoods.com,Partner,Marcus Obi,Mid-market,US,180,15
+ACC-3059,Maple Logistics,maplelogistics.io,Prospect,,Mid-market,US,700,21
+ACC-3225,Opal Bank,opalbank.com,Prospect,Wes Calder,Enterprise,US,2400,88
+ACC-3262,Ridge Logistics,ridgelogistics.com,Prospect,,Enterprise,US,1200,129
+ACC-3088,Fable Networks,fablenetworks.io,Customer,Wes Calder,Enterprise,US,180,8
+ACC-3202,Vale Health,valehealth.com,Prospect,,Mid-market,US,9800,1148
+ACC-3254,Yarrow Partners,yarrowpartners.com,Prospect,,Enterprise,US,5200,159
+ACC-3257,Amber Energy,amberenergy.com,Prospect,,Mid-market,US,5200,473
+ACC-3066,Vertex Foods,vertexfoods.io,Prospect,,Enterprise,US,180,12
+ACC-3004,Dune Capital,dunecapital.com,Customer,Priya Nair,Enterprise,US,1200,103
+ACC-2213,Marlow Logistics,marlowlogistics.com,Prospect,,Enterprise,US,5600,420
+ACC-3179,Kite Media,kitemedia.io,Prospect,,Mid-market,US,5200,311
+ACC-3077,Sage Labs,sagelabs.com,Prospect,,Mid-market,US,1200,110
+ACC-3081,Ridge Foods,ridgefoods.net,Prospect,Rina Patel,Mid-market,US,1200,132
+ACC-3082,Jasper Analytics,jasperanalytics.com,Prospect,Marcus Obi,Mid-market,US,180,8
+ACC-3185,Fox Devices,foxdevices.com,Prospect,,Mid-market,US,180,8
+ACC-3224,Ivory Labs,ivorylabs.com,Prospect,,Mid-market,US,180,16
+ACC-3108,Juno Networks,junonetworks.net,Customer,Marcus Obi,Enterprise,US,340,18
+ACC-3250,Nova Capital,novacapital.com,Prospect,,Enterprise,US,5200,306
+ACC-3041,Indigo Bank,indigobank.com,Churned,Marcus Obi,Mid-market,US,1200,142
+ACC-3095,Pearl Labs,pearllabs.net,Prospect,,Enterprise,US,9800,1121
+ACC-3035,Vertex Media,vertexmedia.io,Prospect,,Enterprise,US,340,10
+ACC-3171,Nova Labs,novalabs.com,Prospect,,Enterprise,US,5200,498
+ACC-3002,Reed Partners,reedpartners.io,Prospect,Rina Patel,Enterprise,US,1200,105
+ACC-3252,Talon Devices,talondevices.net,Prospect,,Enterprise,US,340,33
+ACC-3166,Grove Partners,grovepartners.com,Partner,,Enterprise,US,9800,1050
+ACC-3104,Tidal Networks,tidalnetworks.com,Prospect,,Enterprise,US,2400,185
+ACC-3209,Tidal Media,tidalmedia.com,Prospect,,Mid-market,US,5200,617
+ACC-3169,Iris Health,irishealth.io,Prospect,,Mid-market,US,340,10
+ACC-3110,Kite Health,kitehealth.net,Prospect,Priya Nair,Enterprise,US,340,16
+ACC-3293,Gale Materials,galematerials.com,Customer,Wes Calder,Enterprise,US,9800,829
+ACC-3062,Aspen Networks,aspennetworks.io,Partner,,Mid-market,US,180,15
+ACC-3183,Kelp Materials,kelpmaterials.io,Prospect,Priya Nair,Enterprise,US,2400,75
+ACC-2205,Evergreen Builders Supply,evergreenbuilders.com,Prospect,,Enterprise,US,6800,310
+ACC-2203,Calloway Insurance Group,calloway-ins.com,Prospect,,Enterprise,US,3100,260
+ACC-3160,Harbor Systems,harborsystems.net,Customer,Wes Calder,Enterprise,US,180,11
+ACC-3007,Tidal Analytics,tidalanalytics.io,Customer,Marcus Obi,Mid-market,US,5200,497
+ACC-3111,Elm Systems,elmsystems.com,Prospect,Wes Calder,Mid-market,US,5200,171
+ACC-3284,Cobalt Energy,cobaltenergy.io,Prospect,,Mid-market,US,9800,727
+ACC-3149,Lark Logistics,larklogistics.net,Prospect,,Mid-market,US,2400,208
+ACC-3272,Vale Foods,valefoods.net,Customer,Wes Calder,Enterprise,US,9800,777
+ACC-3269,Grove Logistics,grovelogistics.com,Prospect,,Enterprise,US,2400,280
+ACC-3229,Coral Foods,coralfoods.io,Churned,,Mid-market,US,340,32
+ACC-3018,Jade Logistics,jadelogistics.com,Prospect,,Enterprise,US,180,9
+ACC-3146,Quince Retail,quinceretail.com,Prospect,Rina Patel,Mid-market,US,340,15
+ACC-3285,Knoll Networks,knollnetworks.com,Prospect,Priya Nair,Enterprise,US,1200,81
+ACC-3177,Pearl Analytics,pearlanalytics.com,Prospect,,Enterprise,US,5200,572
+ACC-3295,Bramble Hospitality,bramblehospitality.com,Prospect,,Mid-market,US,9800,922
+ACC-3037,Indigo Industries,indigoindustries.com,Churned,,Enterprise,US,9800,1154
+ACC-3227,Coral Media,coralmedia.com,Prospect,Wes Calder,Mid-market,US,5200,266
+ACC-3012,Jade Analytics,jadeanalytics.com,Prospect,,Mid-market,US,9800,725
+ACC-2217,Indigo Systems,indigosystems.io,Prospect,,Mid-market,US,1400,150
+ACC-3172,Onyx Industries,onyxindustries.com,Customer,Wes Calder,Enterprise,US,2400,144
+ACC-3008,Reed Bank,reedbank.io,Prospect,Rina Patel,Enterprise,US,700,42
+ACC-3014,Summit Media,summitmedia.com,Prospect,,Mid-market,US,180,8
+ACC-3132,Birch Capital,birchcapital.com,Partner,,Mid-market,US,1200,90

@@ -1,0 +1,532 @@
+signal_id,account_id,type,event_date,detected_date,summary,source
+SIG-439,ACC-3273,intent,2026-11-29,2027-02-03,"Intent score 81, topic: forecasting software",vendor feed
+SIG-342,ACC-3209,news,2027-02-25,2027-03-03,Tidal Media completes acquisition,intent vendor
+SIG-271,ACC-3168,intent,2027-02-22,2027-03-10,"Intent score 78, topic: sales analytics",job board
+SIG-372,ACC-3227,intent,2026-12-10,2027-02-17,"Intent score 58, topic: CRM migration",news wire
+SIG-3,ACC-3002,intent,2027-02-26,2027-03-12,"Intent score 84, topic: sales analytics",job board
+SIG-254,ACC-3160,news,2027-01-09,2027-02-23,Harbor Systems announces partnership,news wire
+SIG-385,ACC-3237,intent,2027-01-15,2027-04-08,"Intent score 95, topic: forecasting software",intent vendor
+SIG-370,ACC-3226,news,2026-10-23,2026-12-31,Grove Analytics names new chief revenue officer,intent vendor
+SIG-183,ACC-3122,exec_change,2026-12-17,2027-01-01,VP Sales departs,job board
+SIG-27,ACC-3021,exec_change,2026-10-13,2027-03-16,New CFO appointed,news wire
+SIG-465,ACC-3290,news,2027-02-27,2027-03-17,Lark Networks posts new sales roles,press release
+SIG-101,ACC-3067,news,2027-02-12,2027-03-22,Nettle Foods releases annual report,press release
+SIG-33,ACC-3025,news,2027-02-26,2027-04-01,Prairie Capital reports quarterly results,job board
+SIG-114,ACC-3073,funding,2027-01-24,2027-01-31,Series B $20M,news wire
+SIG-436,ACC-3272,hiring,2027-04-07,2027-04-08,21 open sales roles,news wire
+SIG-83,ACC-3055,news,2026-12-05,2026-12-18,Coral Retail posts new sales roles,vendor feed
+SIG-245,ACC-3154,hiring,2027-01-15,2027-02-07,16 open sales roles,job board
+SIG-68,ACC-3045,hiring,2027-03-16,2027-03-20,20 open sales roles,news wire
+SIG-115,ACC-3073,news,2026-10-28,2026-12-18,Opal Partners completes acquisition,intent vendor
+SIG-65,ACC-3044,funding,2026-11-09,2027-01-15,Series C $20M,vendor feed
+SIG-201,ACC-3133,funding,2027-03-01,2027-03-28,Series B $120M,news wire
+SIG-448,ACC-3279,exec_change,2026-10-26,2026-10-27,New CRO appointed,vendor feed
+SIG-107,ACC-3069,intent,2026-12-31,2027-02-08,"Intent score 92, topic: sales analytics",intent vendor
+SIG-286,ACC-3177,intent,2027-02-11,2027-02-26,"Intent score 54, topic: sales automation",vendor feed
+SIG-153,ACC-3104,funding,2027-01-22,2027-02-01,debt facility $120M,vendor feed
+SIG-234,ACC-3149,exec_change,2026-12-27,2027-04-07,VP Sales departs,job board
+SIG-56,ACC-3040,exec_change,2027-02-26,2027-03-17,New CFO appointed,press release
+SIG-260,ACC-3162,intent,2027-03-22,2027-03-31,"Intent score 49, topic: forecasting software",press release
+SIG-269,ACC-3167,intent,2027-01-12,2027-02-28,"Intent score 90, topic: sales analytics",intent vendor
+SIG-157,ACC-3106,news,2026-12-28,2027-03-11,Raven Capital announces partnership,job board
+SIG-306,ACC-3188,news,2027-03-06,2027-03-11,Dover Hospitality announces partnership,news wire
+SIG-324,ACC-3198,funding,2026-12-25,2027-03-15,Series B $35M,vendor feed
+SIG-259,ACC-3161,funding,2026-10-19,2026-12-27,Series C $60M,job board
+SIG-171,ACC-3117,intent,2027-01-01,2027-03-05,"Intent score 79, topic: forecasting software",vendor feed
+SIG-196,ACC-3129,funding,2026-11-06,2026-11-08,Series B $120M,press release
+SIG-164,ACC-3112,funding,2027-03-30,2027-04-07,Series B $35M,vendor feed
+SIG-389,ACC-3238,news,2026-11-26,2026-12-22,Ridge Systems announces partnership,intent vendor
+SIG-217,ACC-3140,exec_change,2027-01-09,2027-04-05,New CFO appointed,intent vendor
+SIG-21,ACC-3016,intent,2026-11-13,2026-12-31,"Intent score 41, topic: CRM migration",press release
+SIG-76,ACC-3050,funding,2027-03-11,2027-03-17,Series B $35M,intent vendor
+SIG-353,ACC-3215,intent,2026-10-04,2026-10-30,"Intent score 69, topic: sales analytics",press release
+SIG-89,ACC-3061,news,2026-12-08,2027-02-04,Umber Analytics releases annual report,vendor feed
+SIG-206,ACC-3134,funding,2027-03-15,2027-03-30,Series C $35M,intent vendor
+SIG-78,ACC-3051,exec_change,2027-03-22,2027-04-08,New CFO appointed,intent vendor
+SIG-262,ACC-3162,intent,2027-03-31,2027-04-02,"Intent score 79, topic: sales analytics",news wire
+SIG-247,ACC-3155,funding,2027-03-01,2027-03-22,debt facility $35M,job board
+SIG-338,ACC-3207,news,2026-10-07,2027-01-30,Orchid Labs expands product line,press release
+SIG-160,ACC-3110,intent,2026-11-11,2026-11-16,"Intent score 90, topic: CRM migration",news wire
+SIG-365,ACC-3223,intent,2027-02-08,2027-03-31,"Intent score 81, topic: CRM migration",intent vendor
+SIG-255,ACC-3160,intent,2026-12-09,2026-12-15,"Intent score 52, topic: sales automation",vendor feed
+SIG-358,ACC-3217,exec_change,2027-02-27,2027-03-17,New CFO appointed,news wire
+SIG-309,ACC-3189,exec_change,2027-01-18,2027-03-01,New CRO appointed,news wire
+SIG-214,ACC-3137,news,2026-12-15,2027-02-19,Amber Analytics reports quarterly results,job board
+SIG-194,ACC-3128,intent,2026-11-27,2027-02-17,"Intent score 55, topic: forecasting software",press release
+SIG-18,ACC-3011,intent,2027-04-06,2027-04-10,"Intent score 51, topic: sales automation",job board
+SIG-138,ACC-3093,news,2026-11-27,2026-12-31,Heron Analytics posts new sales roles,news wire
+SIG-345,ACC-3210,news,2027-01-04,2027-03-12,Quill Manufacturing posts new sales roles,intent vendor
+SIG-2,ACC-3002,hiring,2026-12-17,2027-02-21,16 open sales roles,intent vendor
+SIG-12,ACC-3009,intent,2026-11-14,2026-12-26,"Intent score 62, topic: sales analytics",news wire
+SIG-396,ACC-3245,news,2027-03-19,2027-04-02,Gale Systems announces partnership,intent vendor
+SIG-173,ACC-3118,news,2026-11-05,2026-12-13,Raven Industries posts new sales roles,news wire
+SIG-147,ACC-3100,exec_change,2026-12-02,2026-12-12,New CFO appointed,news wire
+SIG-401,ACC-3250,intent,2026-11-26,2027-03-12,"Intent score 93, topic: CRM migration",press release
+SIG-106,ACC-3069,news,2027-03-08,2027-03-28,Yarrow Bank opens regional office,job board
+SIG-328,ACC-3200,news,2027-02-22,2027-03-06,Flint Analytics hires VP of sales,press release
+SIG-346,ACC-3210,hiring,2026-10-29,2026-10-29,4 open sales roles,press release
+SIG-383,ACC-3236,exec_change,2026-12-09,2027-02-27,VP Sales departs,intent vendor
+SIG-272,ACC-3169,exec_change,2026-12-28,2027-01-17,New CRO appointed,intent vendor
+SIG-413,ACC-3259,news,2026-12-28,2027-02-02,Iris Hospitality expands product line,news wire
+SIG-119,ACC-3075,exec_change,2026-10-07,2026-11-23,New CRO appointed,intent vendor
+SIG-482,ACC-3299,funding,2026-11-08,2026-11-29,Series C $60M,intent vendor
+SIG-340,ACC-3208,funding,2026-12-26,2027-01-13,Series B $20M,news wire
+SIG-58,ACC-3040,hiring,2027-03-22,2027-04-06,28 open sales roles,intent vendor
+SIG-108,ACC-3069,hiring,2027-01-29,2027-03-18,16 open sales roles,press release
+SIG-388,ACC-3238,intent,2027-02-08,2027-03-25,"Intent score 56, topic: forecasting software",press release
+SIG-154,ACC-3105,intent,2026-11-05,2027-03-20,"Intent score 79, topic: sales analytics",job board
+SIG-15,ACC-3010,hiring,2027-04-07,2027-04-08,9 open sales roles,intent vendor
+SIG-294,ACC-3182,funding,2027-04-01,2027-04-01,Series C $120M,press release
+SIG-468,ACC-3291,funding,2027-01-03,2027-04-07,Series B $35M,intent vendor
+SIG-438,ACC-3273,hiring,2026-10-28,2027-02-04,6 open sales roles,vendor feed
+SIG-476,ACC-3296,news,2027-01-28,2027-02-23,Lark Labs names new chief revenue officer,intent vendor
+SIG-42,ACC-3030,intent,2027-03-18,2027-04-06,"Intent score 40, topic: CRM migration",press release
+SIG-374,ACC-3229,exec_change,2027-03-06,2027-03-13,New CFO appointed,news wire
+SIG-459,ACC-3288,exec_change,2027-04-07,2027-04-07,New CRO appointed,job board
+SIG-47,ACC-3035,hiring,2026-12-04,2027-01-27,10 open sales roles,vendor feed
+SIG-475,ACC-3294,intent,2027-01-04,2027-01-14,"Intent score 81, topic: sales analytics",news wire
+SIG-368,ACC-3225,news,2026-11-12,2027-01-19,Opal Bank expands product line,job board
+SIG-347,ACC-3212,news,2027-03-14,2027-03-31,Coral Industries hires VP of sales,job board
+SIG-45,ACC-3034,exec_change,2026-12-16,2027-01-28,New CRO appointed,press release
+SIG-453,ACC-3284,exec_change,2027-03-03,2027-03-12,New CFO appointed,job board
+SIG-112,ACC-3071,intent,2026-12-25,2027-02-18,"Intent score 41, topic: sales automation",vendor feed
+SIG-316,ACC-3193,hiring,2026-10-02,2026-10-25,5 open sales roles,intent vendor
+SIG-290,ACC-3179,news,2026-11-28,2026-12-03,Kite Media hires VP of sales,intent vendor
+SIG-6,ACC-3004,funding,2026-10-31,2026-11-04,debt facility $120M,intent vendor
+SIG-79,ACC-3051,intent,2026-11-16,2027-03-25,"Intent score 45, topic: CRM migration",vendor feed
+SIG-329,ACC-3200,funding,2026-10-14,2026-12-15,Series B $35M,press release
+SIG-77,ACC-3051,funding,2027-01-19,2027-03-21,debt facility $120M,intent vendor
+SIG-472,ACC-3293,news,2026-11-02,2027-04-02,Gale Materials expands product line,vendor feed
+SIG-218,ACC-3140,funding,2027-03-21,2027-03-26,Series B $35M,news wire
+SIG-98,ACC-3066,funding,2027-03-09,2027-03-20,Series C $120M,intent vendor
+SIG-95,ACC-3064,exec_change,2026-11-03,2027-03-04,New CFO appointed,news wire
+SIG-13,ACC-3009,intent,2027-01-04,2027-03-02,"Intent score 92, topic: sales automation",job board
+SIG-136,ACC-3088,news,2026-11-04,2027-03-24,Fable Networks announces partnership,job board
+SIG-188,ACC-3124,news,2026-12-23,2026-12-27,Quill Retail opens regional office,press release
+SIG-362,ACC-3219,intent,2027-02-19,2027-03-23,"Intent score 56, topic: sales automation",intent vendor
+SIG-366,ACC-3223,news,2026-11-10,2027-02-07,Onyx Logistics names new chief revenue officer,intent vendor
+SIG-71,ACC-3046,news,2027-03-27,2027-03-27,Knoll Software announces partnership,vendor feed
+SIG-474,ACC-3294,hiring,2026-12-28,2027-04-06,17 open sales roles,vendor feed
+SIG-125,ACC-3079,exec_change,2027-04-06,2027-04-06,New CRO appointed,intent vendor
+SIG-110,ACC-3070,funding,2027-02-05,2027-03-10,Series C $60M,vendor feed
+SIG-222,ACC-3142,news,2026-11-02,2027-01-25,Maple Systems names new chief revenue officer,intent vendor
+SIG-390,ACC-3239,news,2027-01-29,2027-03-29,Alder Insurance releases annual report,job board
+SIG-209,ACC-3135,funding,2027-03-30,2027-04-06,Series B $20M,vendor feed
+SIG-300,ACC-3185,news,2027-02-25,2027-04-07,Fox Devices posts new sales roles,press release
+SIG-122,ACC-3076,exec_change,2027-02-08,2027-03-27,New CRO appointed,job board
+SIG-285,ACC-3177,news,2027-02-25,2027-03-08,Pearl Analytics announces partnership,vendor feed
+SIG-87,ACC-3057,intent,2027-03-11,2027-03-12,"Intent score 47, topic: forecasting software",intent vendor
+SIG-133,ACC-3085,hiring,2026-10-19,2027-03-21,28 open sales roles,press release
+SIG-156,ACC-3106,news,2026-11-06,2027-03-04,Raven Capital releases annual report,intent vendor
+SIG-243,ACC-3154,hiring,2026-11-03,2027-02-15,14 open sales roles,job board
+SIG-405,ACC-3252,intent,2027-01-11,2027-01-21,"Intent score 40, topic: sales automation",news wire
+SIG-132,ACC-3084,news,2027-02-03,2027-03-18,Fable Retail posts new sales roles,intent vendor
+SIG-349,ACC-3213,news,2027-01-16,2027-02-18,Flint Capital posts new sales roles,intent vendor
+SIG-451,ACC-3283,intent,2027-03-26,2027-03-31,"Intent score 49, topic: sales analytics",press release
+SIG-427,ACC-3266,intent,2027-01-18,2027-02-14,"Intent score 69, topic: sales analytics",news wire
+SIG-174,ACC-3118,news,2026-10-06,2026-12-25,Raven Industries closes funding round,press release
+SIG-267,ACC-3165,news,2026-12-17,2027-03-14,Coral Manufacturing hires VP of sales,intent vendor
+SIG-283,ACC-3176,exec_change,2026-11-17,2027-03-28,VP Sales departs,job board
+SIG-220,ACC-3141,funding,2027-02-09,2027-02-28,Series B $35M,news wire
+SIG-249,ACC-3156,exec_change,2027-04-04,2027-04-10,New CRO appointed,press release
+SIG-85,ACC-3056,news,2027-03-06,2027-03-25,Waverly Capital announces partnership,press release
+SIG-14,ACC-3009,hiring,2027-01-21,2027-02-04,4 open sales roles,intent vendor
+SIG-185,ACC-3123,news,2026-10-29,2026-11-11,Wren Industries announces partnership,press release
+SIG-411,ACC-3258,exec_change,2026-11-11,2027-02-15,New CFO appointed,news wire
+SIG-455,ACC-3284,news,2027-02-21,2027-03-10,Cobalt Energy names new chief revenue officer,vendor feed
+SIG-282,ACC-3176,news,2027-04-01,2027-04-01,Moss Materials names new chief revenue officer,job board
+SIG-100,ACC-3066,funding,2026-10-27,2027-01-27,Series B $20M,intent vendor
+SIG-149,ACC-3103,news,2026-11-17,2026-12-13,Juno Systems hires VP of sales,news wire
+SIG-419,ACC-3263,exec_change,2027-01-16,2027-02-10,New CRO appointed,press release
+SIG-417,ACC-3261,exec_change,2026-12-26,2027-01-11,VP Sales departs,press release
+SIG-457,ACC-3286,news,2026-12-13,2027-03-12,Summit Networks reports quarterly results,press release
+SIG-431,ACC-3269,news,2027-03-22,2027-04-09,Grove Logistics announces partnership,job board
+SIG-146,ACC-3100,exec_change,2026-10-19,2027-03-03,VP Sales departs,press release
+SIG-393,ACC-3243,funding,2027-02-09,2027-03-26,debt facility $120M,vendor feed
+SIG-145,ACC-3099,funding,2027-03-13,2027-03-15,Series C $35M,press release
+SIG-387,ACC-3237,news,2026-10-04,2026-11-09,Vertex Software releases annual report,press release
+SIG-456,ACC-3285,news,2026-10-17,2027-03-22,Knoll Networks posts new sales roles,vendor feed
+SIG-57,ACC-3040,news,2026-12-05,2027-03-14,Glen Devices names new chief revenue officer,press release
+SIG-30,ACC-3023,intent,2027-03-05,2027-03-26,"Intent score 61, topic: sales automation",vendor feed
+SIG-293,ACC-3181,news,2027-02-25,2027-03-19,Linden Industries opens regional office,news wire
+SIG-90,ACC-3061,hiring,2026-12-20,2027-02-13,5 open sales roles,intent vendor
+SIG-60,ACC-3041,funding,2026-11-25,2027-01-03,debt facility $35M,news wire
+SIG-187,ACC-3123,news,2026-11-20,2027-03-11,Wren Industries posts new sales roles,vendor feed
+SIG-29,ACC-3021,intent,2027-01-22,2027-03-26,"Intent score 46, topic: sales analytics",job board
+SIG-208,ACC-3135,funding,2027-01-01,2027-04-04,Series C $35M,press release
+SIG-172,ACC-3117,funding,2027-01-28,2027-02-16,debt facility $35M,news wire
+SIG-165,ACC-3112,exec_change,2027-02-09,2027-03-01,New CRO appointed,press release
+SIG-166,ACC-3113,intent,2027-03-06,2027-04-09,"Intent score 93, topic: CRM migration",press release
+SIG-275,ACC-3171,intent,2026-11-29,2027-04-06,"Intent score 86, topic: CRM migration",press release
+SIG-186,ACC-3123,hiring,2026-10-31,2027-02-18,14 open sales roles,job board
+SIG-380,ACC-3232,funding,2027-03-19,2027-04-09,Series C $120M,intent vendor
+SIG-301,ACC-3185,intent,2026-12-21,2027-01-14,"Intent score 54, topic: sales analytics",press release
+SIG-384,ACC-3236,intent,2026-12-01,2027-02-26,"Intent score 72, topic: sales automation",intent vendor
+SIG-407,ACC-3253,intent,2026-10-13,2027-01-03,"Intent score 60, topic: CRM migration",press release
+SIG-297,ACC-3184,intent,2027-04-01,2027-04-08,"Intent score 85, topic: sales analytics",job board
+SIG-320,ACC-3197,news,2026-12-10,2027-04-06,Nimbus Media completes acquisition,news wire
+SIG-116,ACC-3073,hiring,2027-01-09,2027-01-19,7 open sales roles,news wire
+SIG-351,ACC-3214,exec_change,2026-11-20,2026-12-23,New CRO appointed,intent vendor
+SIG-377,ACC-3231,exec_change,2027-01-22,2027-02-04,New CFO appointed,vendor feed
+SIG-155,ACC-3105,news,2027-03-26,2027-04-02,Indigo Foods posts new sales roles,intent vendor
+SIG-484,ACC-3300,news,2026-10-29,2027-03-31,Iris Manufacturing releases annual report,news wire
+SIG-454,ACC-3284,funding,2026-10-03,2027-03-10,debt facility $35M,vendor feed
+SIG-274,ACC-3171,funding,2026-11-26,2027-03-15,debt facility $35M,news wire
+SIG-67,ACC-3045,news,2027-02-17,2027-02-20,Zephyr Materials names new chief revenue officer,press release
+SIG-463,ACC-3290,news,2027-03-04,2027-04-07,Lark Networks expands product line,job board
+SIG-250,ACC-3158,hiring,2027-03-11,2027-03-14,14 open sales roles,intent vendor
+SIG-452,ACC-3283,hiring,2026-11-03,2027-01-14,14 open sales roles,news wire
+SIG-23,ACC-3017,hiring,2026-11-30,2027-03-11,28 open sales roles,job board
+SIG-443,ACC-3277,funding,2027-01-17,2027-02-19,debt facility $35M,intent vendor
+SIG-11,ACC-3006,intent,2027-01-02,2027-02-09,"Intent score 77, topic: sales automation",news wire
+SIG-81,ACC-3054,exec_change,2027-01-03,2027-02-27,New CFO appointed,intent vendor
+SIG-178,ACC-3120,news,2026-10-08,2027-01-07,Glen Retail expands product line,intent vendor
+SIG-391,ACC-3241,funding,2027-01-29,2027-03-29,Series C $120M,vendor feed
+SIG-343,ACC-3209,funding,2027-01-12,2027-02-08,Series C $120M,job board
+SIG-225,ACC-3143,exec_change,2026-11-03,2027-02-01,New CFO appointed,news wire
+SIG-66,ACC-3045,news,2026-11-01,2026-11-07,Zephyr Materials hires VP of sales,job board
+SIG-296,ACC-3184,hiring,2026-12-09,2027-02-06,10 open sales roles,job board
+SIG-425,ACC-3265,funding,2026-11-28,2027-03-21,Series B $35M,vendor feed
+SIG-118,ACC-3075,intent,2027-01-04,2027-02-12,"Intent score 58, topic: sales analytics",vendor feed
+SIG-251,ACC-3159,intent,2027-01-09,2027-03-10,"Intent score 63, topic: sales analytics",news wire
+SIG-134,ACC-3085,news,2027-01-08,2027-03-16,Hazel Capital releases annual report,vendor feed
+SIG-46,ACC-3035,funding,2026-12-09,2027-02-14,Series B $35M,news wire
+SIG-311,ACC-3191,news,2027-02-10,2027-02-19,Pike Labs names new chief revenue officer,press release
+SIG-400,ACC-3249,intent,2026-10-06,2027-02-27,"Intent score 42, topic: CRM migration",press release
+SIG-471,ACC-3292,exec_change,2026-10-24,2027-02-20,New CRO appointed,intent vendor
+SIG-181,ACC-3121,funding,2026-12-23,2027-03-12,Series C $35M,job board
+SIG-469,ACC-3292,funding,2027-03-28,2027-03-30,Series B $35M,news wire
+SIG-258,ACC-3161,news,2027-03-17,2027-03-20,Sage Systems releases annual report,press release
+SIG-461,ACC-3289,intent,2027-01-11,2027-01-15,"Intent score 68, topic: sales automation",press release
+SIG-38,ACC-3027,hiring,2026-10-20,2026-12-16,13 open sales roles,news wire
+SIG-462,ACC-3289,intent,2026-10-22,2027-03-01,"Intent score 76, topic: forecasting software",press release
+SIG-394,ACC-3244,funding,2027-03-22,2027-03-23,Series C $120M,news wire
+SIG-72,ACC-3047,news,2026-11-02,2027-03-10,Gale Capital opens regional office,vendor feed
+SIG-92,ACC-3062,news,2027-01-27,2027-02-03,Aspen Networks closes funding round,press release
+SIG-416,ACC-3261,news,2026-12-20,2027-01-03,Quince Partners hires VP of sales,vendor feed
+SIG-189,ACC-3124,exec_change,2026-11-24,2027-03-11,New CRO appointed,news wire
+SIG-375,ACC-3229,news,2027-03-19,2027-04-09,Coral Foods reports quarterly results,job board
+SIG-336,ACC-3206,hiring,2026-11-11,2027-04-08,23 open sales roles,intent vendor
+SIG-141,ACC-3097,news,2026-11-18,2027-04-03,Dover Health hires VP of sales,vendor feed
+SIG-168,ACC-3116,exec_change,2027-03-12,2027-03-19,New CRO appointed,news wire
+SIG-239,ACC-3152,news,2027-01-15,2027-02-07,Harbor Foods completes acquisition,news wire
+SIG-199,ACC-3131,funding,2026-10-19,2027-02-07,debt facility $60M,news wire
+SIG-327,ACC-3199,funding,2026-10-21,2026-10-21,Series C $120M,intent vendor
+SIG-408,ACC-3255,funding,2027-03-29,2027-03-30,Series B $60M,intent vendor
+SIG-16,ACC-3010,funding,2027-03-11,2027-03-13,Series B $35M,intent vendor
+SIG-51,ACC-3038,funding,2026-11-10,2027-03-31,Series C $20M,news wire
+SIG-378,ACC-3231,funding,2026-10-04,2026-10-09,debt facility $20M,press release
+SIG-184,ACC-3122,exec_change,2027-01-25,2027-03-05,VP Sales departs,job board
+SIG-248,ACC-3156,news,2027-02-01,2027-03-03,Lark Insurance releases annual report,press release
+SIG-232,ACC-3148,hiring,2027-02-19,2027-03-17,17 open sales roles,intent vendor
+SIG-310,ACC-3190,news,2027-02-26,2027-04-05,Vale Media opens regional office,job board
+SIG-289,ACC-3179,news,2026-12-27,2027-01-02,Kite Media reports quarterly results,press release
+SIG-371,ACC-3227,news,2026-10-27,2026-12-10,Coral Media completes acquisition,job board
+SIG-212,ACC-3136,news,2026-12-07,2027-02-05,Maple Capital announces partnership,news wire
+SIG-162,ACC-3110,news,2026-12-12,2026-12-17,Kite Health releases annual report,intent vendor
+SIG-253,ACC-3159,funding,2026-11-19,2027-02-06,debt facility $60M,vendor feed
+SIG-379,ACC-3231,exec_change,2027-03-31,2027-04-07,New CRO appointed,news wire
+SIG-102,ACC-3067,news,2026-12-20,2027-01-22,Nettle Foods closes funding round,news wire
+SIG-304,ACC-3187,news,2027-03-12,2027-03-15,Pearl Manufacturing announces partnership,vendor feed
+SIG-356,ACC-3216,news,2026-11-12,2027-03-02,Zephyr Systems reports quarterly results,intent vendor
+SIG-361,ACC-3218,news,2027-01-05,2027-01-21,Umber Partners completes acquisition,vendor feed
+SIG-109,ACC-3070,hiring,2027-02-18,2027-03-01,8 open sales roles,press release
+SIG-410,ACC-3257,exec_change,2026-10-21,2026-11-10,New CRO appointed,vendor feed
+SIG-281,ACC-3175,funding,2026-12-03,2027-03-25,Series B $35M,news wire
+SIG-124,ACC-3079,news,2026-10-31,2026-11-07,Basil Systems names new chief revenue officer,news wire
+SIG-421,ACC-3264,exec_change,2027-03-12,2027-03-16,New CRO appointed,job board
+SIG-386,ACC-3237,news,2027-01-12,2027-04-10,Vertex Software completes acquisition,press release
+SIG-415,ACC-3261,news,2027-01-14,2027-02-22,Quince Partners completes acquisition,news wire
+SIG-317,ACC-3194,exec_change,2027-01-29,2027-02-13,New CRO appointed,intent vendor
+SIG-334,ACC-3205,intent,2026-12-13,2027-03-29,"Intent score 43, topic: forecasting software",press release
+SIG-298,ACC-3184,news,2026-10-13,2027-01-07,Vista Industries names new chief revenue officer,news wire
+SIG-261,ACC-3162,funding,2026-12-20,2027-04-08,debt facility $20M,press release
+SIG-61,ACC-3041,funding,2026-12-17,2026-12-19,Series C $20M,intent vendor
+SIG-167,ACC-3116,news,2027-01-06,2027-03-19,Wren Media announces partnership,vendor feed
+SIG-423,ACC-3265,exec_change,2027-02-15,2027-03-01,New CRO appointed,press release
+SIG-144,ACC-3099,hiring,2026-11-01,2027-01-05,14 open sales roles,job board
+SIG-223,ACC-3142,exec_change,2027-04-08,2027-04-08,New CRO appointed,press release
+SIG-308,ACC-3189,funding,2026-12-24,2026-12-31,Series B $35M,news wire
+SIG-450,ACC-3281,news,2026-12-22,2027-01-18,Ember Analytics announces partnership,intent vendor
+SIG-195,ACC-3129,intent,2027-02-26,2027-03-22,"Intent score 42, topic: CRM migration",vendor feed
+SIG-278,ACC-3173,news,2027-02-07,2027-03-06,Pike Health completes acquisition,news wire
+SIG-240,ACC-3153,exec_change,2027-03-01,2027-04-10,VP Sales departs,intent vendor
+SIG-43,ACC-3031,news,2026-11-18,2026-11-21,Prairie Insurance reports quarterly results,news wire
+SIG-445,ACC-3278,news,2026-11-26,2026-12-28,Harbor Retail posts new sales roles,vendor feed
+SIG-348,ACC-3212,hiring,2026-12-11,2027-02-03,4 open sales roles,press release
+SIG-228,ACC-3145,intent,2026-10-04,2027-04-04,"Intent score 71, topic: sales analytics",press release
+SIG-444,ACC-3277,funding,2027-02-28,2027-03-29,Series B $60M,press release
+SIG-403,ACC-3252,hiring,2026-10-24,2027-01-16,30 open sales roles,intent vendor
+SIG-233,ACC-3149,funding,2026-12-09,2026-12-19,Series B $120M,job board
+SIG-179,ACC-3120,news,2026-12-10,2026-12-25,Glen Retail posts new sales roles,vendor feed
+SIG-28,ACC-3021,news,2027-02-17,2027-02-25,Juno Labs reports quarterly results,press release
+SIG-406,ACC-3253,exec_change,2027-04-08,2027-04-10,VP Sales departs,vendor feed
+SIG-113,ACC-3071,hiring,2026-10-03,2026-11-27,29 open sales roles,vendor feed
+SIG-142,ACC-3097,news,2027-03-01,2027-03-25,Dover Health hires VP of sales,news wire
+SIG-19,ACC-3011,hiring,2027-03-22,2027-04-07,26 open sales roles,vendor feed
+SIG-478,ACC-3297,news,2027-02-19,2027-04-09,Coral Analytics releases annual report,press release
+SIG-104,ACC-3068,news,2026-12-14,2027-01-27,Orchid Analytics completes acquisition,intent vendor
+SIG-315,ACC-3193,news,2026-10-16,2027-02-18,Jade Energy releases annual report,job board
+SIG-17,ACC-3011,exec_change,2026-11-22,2026-12-21,VP Sales departs,news wire
+SIG-237,ACC-3152,news,2027-03-25,2027-03-27,Harbor Foods names new chief revenue officer,vendor feed
+SIG-193,ACC-3125,hiring,2027-03-20,2027-04-02,8 open sales roles,news wire
+SIG-161,ACC-3110,news,2026-10-27,2027-02-03,Kite Health releases annual report,press release
+SIG-211,ACC-3136,exec_change,2027-01-25,2027-03-24,VP Sales departs,news wire
+SIG-204,ACC-3134,funding,2027-03-01,2027-03-22,Series C $60M,job board
+SIG-477,ACC-3297,exec_change,2026-10-20,2026-12-21,New CFO appointed,job board
+SIG-446,ACC-3279,news,2027-01-23,2027-02-11,Vale Analytics names new chief revenue officer,vendor feed
+SIG-137,ACC-3090,news,2026-12-05,2026-12-15,Harbor Media announces partnership,news wire
+SIG-381,ACC-3234,intent,2026-11-30,2026-12-15,"Intent score 63, topic: CRM migration",vendor feed
+SIG-235,ACC-3150,news,2026-10-10,2026-10-12,Quince Foods closes funding round,job board
+SIG-97,ACC-3065,intent,2026-10-05,2026-10-28,"Intent score 80, topic: CRM migration",news wire
+SIG-460,ACC-3289,exec_change,2026-12-18,2026-12-30,New CRO appointed,vendor feed
+SIG-302,ACC-3187,intent,2026-10-26,2027-01-17,"Intent score 54, topic: CRM migration",news wire
+SIG-128,ACC-3081,intent,2027-01-07,2027-03-05,"Intent score 57, topic: sales analytics",vendor feed
+SIG-326,ACC-3199,funding,2026-11-24,2027-02-15,Series C $120M,job board
+SIG-337,ACC-3207,news,2026-11-13,2027-01-08,Orchid Labs announces partnership,news wire
+SIG-241,ACC-3153,hiring,2027-04-07,2027-04-08,26 open sales roles,vendor feed
+SIG-265,ACC-3165,news,2026-11-25,2027-02-01,Coral Manufacturing hires VP of sales,job board
+SIG-219,ACC-3140,exec_change,2027-02-06,2027-03-22,VP Sales departs,vendor feed
+SIG-74,ACC-3048,news,2027-01-16,2027-03-23,Prairie Analytics closes funding round,press release
+SIG-441,ACC-3276,intent,2026-12-30,2027-02-08,"Intent score 44, topic: sales automation",news wire
+SIG-176,ACC-3119,news,2027-01-23,2027-04-02,Fox Foods releases annual report,news wire
+SIG-180,ACC-3121,hiring,2026-10-27,2026-11-14,8 open sales roles,intent vendor
+SIG-226,ACC-3143,hiring,2026-10-03,2026-10-27,4 open sales roles,intent vendor
+SIG-53,ACC-3038,funding,2026-11-23,2027-01-21,Series C $20M,job board
+SIG-376,ACC-3229,exec_change,2027-02-17,2027-03-28,New CRO appointed,news wire
+SIG-37,ACC-3027,intent,2026-11-24,2026-12-29,"Intent score 87, topic: CRM migration",vendor feed
+SIG-93,ACC-3062,funding,2027-01-01,2027-03-25,debt facility $60M,vendor feed
+SIG-341,ACC-3209,intent,2026-11-18,2027-02-23,"Intent score 52, topic: forecasting software",press release
+SIG-397,ACC-3245,exec_change,2027-02-16,2027-03-01,New CRO appointed,intent vendor
+SIG-25,ACC-3018,exec_change,2026-11-30,2027-01-24,VP Sales departs,job board
+SIG-333,ACC-3204,news,2027-03-12,2027-03-16,Nettle Bank opens regional office,vendor feed
+SIG-420,ACC-3264,hiring,2027-03-16,2027-04-09,23 open sales roles,news wire
+SIG-231,ACC-3147,news,2026-11-15,2026-12-15,Slate Devices expands product line,job board
+SIG-313,ACC-3191,hiring,2027-02-03,2027-03-29,15 open sales roles,vendor feed
+SIG-330,ACC-3201,exec_change,2026-10-05,2027-03-01,VP Sales departs,news wire
+SIG-50,ACC-3037,hiring,2027-01-20,2027-02-16,28 open sales roles,press release
+SIG-264,ACC-3164,hiring,2026-10-01,2026-10-22,23 open sales roles,vendor feed
+SIG-354,ACC-3215,news,2026-10-14,2026-12-10,Summit Software names new chief revenue officer,press release
+SIG-363,ACC-3219,news,2026-12-10,2027-01-31,Raven Labs closes funding round,press release
+SIG-266,ACC-3165,news,2026-12-06,2027-01-15,Coral Manufacturing hires VP of sales,press release
+SIG-256,ACC-3160,funding,2026-10-06,2026-10-15,Series C $120M,press release
+SIG-399,ACC-3248,exec_change,2027-03-27,2027-04-03,VP Sales departs,job board
+SIG-323,ACC-3198,news,2027-03-23,2027-04-05,Aspen Bank opens regional office,job board
+SIG-355,ACC-3216,intent,2026-11-23,2027-03-11,"Intent score 89, topic: sales automation",job board
+SIG-221,ACC-3141,funding,2027-02-12,2027-02-24,Series B $60M,news wire
+SIG-270,ACC-3167,intent,2027-02-27,2027-03-04,"Intent score 86, topic: sales analytics",intent vendor
+SIG-151,ACC-3104,news,2027-01-03,2027-04-03,Tidal Networks reports quarterly results,news wire
+SIG-292,ACC-3181,funding,2026-10-17,2027-02-01,Series C $120M,vendor feed
+SIG-5,ACC-3004,news,2026-12-28,2027-02-28,Dune Capital expands product line,news wire
+SIG-55,ACC-3039,hiring,2026-11-05,2027-01-12,4 open sales roles,vendor feed
+SIG-213,ACC-3137,intent,2026-12-19,2027-03-14,"Intent score 58, topic: forecasting software",job board
+SIG-279,ACC-3173,news,2026-10-25,2026-11-23,Pike Health closes funding round,news wire
+SIG-129,ACC-3081,news,2026-12-10,2027-02-20,Ridge Foods closes funding round,job board
+SIG-35,ACC-3026,intent,2026-12-18,2027-03-04,"Intent score 44, topic: sales automation",intent vendor
+SIG-121,ACC-3076,news,2026-10-19,2027-03-04,Knoll Materials posts new sales roles,job board
+SIG-26,ACC-3020,news,2026-12-30,2027-02-21,Birch Networks names new chief revenue officer,press release
+SIG-276,ACC-3171,hiring,2027-03-28,2027-04-07,3 open sales roles,job board
+SIG-9,ACC-3006,news,2027-01-20,2027-01-31,Jade Systems reports quarterly results,intent vendor
+SIG-252,ACC-3159,hiring,2026-12-29,2027-02-26,4 open sales roles,intent vendor
+SIG-80,ACC-3054,funding,2026-12-20,2026-12-26,Series B $120M,job board
+SIG-244,ACC-3154,news,2026-10-02,2027-03-27,Vista Media names new chief revenue officer,intent vendor
+SIG-120,ACC-3075,exec_change,2027-01-14,2027-03-30,New CRO appointed,news wire
+SIG-227,ACC-3143,news,2027-02-18,2027-04-09,Pike Partners closes funding round,vendor feed
+SIG-364,ACC-3222,hiring,2027-01-21,2027-04-09,15 open sales roles,job board
+SIG-170,ACC-3117,hiring,2027-02-09,2027-04-07,16 open sales roles,press release
+SIG-159,ACC-3107,intent,2027-02-10,2027-03-22,"Intent score 70, topic: CRM migration",vendor feed
+SIG-191,ACC-3125,news,2027-01-06,2027-01-11,Willow Industries reports quarterly results,job board
+SIG-288,ACC-3178,news,2027-02-16,2027-03-08,Lotus Capital expands product line,press release
+SIG-429,ACC-3269,news,2027-03-05,2027-03-10,Grove Logistics hires VP of sales,press release
+SIG-442,ACC-3277,hiring,2027-03-19,2027-04-10,28 open sales roles,job board
+SIG-143,ACC-3097,hiring,2027-02-26,2027-03-16,28 open sales roles,job board
+SIG-88,ACC-3061,news,2026-11-08,2027-03-23,Umber Analytics releases annual report,press release
+SIG-357,ACC-3216,news,2026-11-18,2027-01-25,Zephyr Systems names new chief revenue officer,press release
+SIG-367,ACC-3224,intent,2027-02-25,2027-03-31,"Intent score 83, topic: CRM migration",news wire
+SIG-103,ACC-3068,exec_change,2027-02-25,2027-03-27,New CFO appointed,news wire
+SIG-44,ACC-3033,intent,2027-02-24,2027-03-23,"Intent score 48, topic: CRM migration",job board
+SIG-312,ACC-3191,news,2027-03-08,2027-03-28,Pike Labs expands product line,job board
+SIG-163,ACC-3111,news,2026-12-02,2027-02-08,Elm Systems hires VP of sales,vendor feed
+SIG-434,ACC-3271,news,2027-03-24,2027-04-08,Ember Capital hires VP of sales,news wire
+SIG-73,ACC-3047,intent,2027-01-05,2027-01-10,"Intent score 89, topic: sales analytics",press release
+SIG-414,ACC-3260,news,2027-02-22,2027-02-23,Alder Logistics completes acquisition,news wire
+SIG-200,ACC-3132,intent,2027-01-31,2027-02-01,"Intent score 62, topic: sales analytics",intent vendor
+SIG-350,ACC-3213,exec_change,2027-02-09,2027-03-12,New CFO appointed,job board
+SIG-424,ACC-3265,funding,2027-03-22,2027-03-24,Series B $20M,intent vendor
+SIG-305,ACC-3188,funding,2026-11-25,2026-12-20,debt facility $35M,job board
+SIG-205,ACC-3134,hiring,2026-12-12,2027-02-04,16 open sales roles,press release
+SIG-470,ACC-3292,news,2027-01-20,2027-03-14,Iris Bank completes acquisition,vendor feed
+SIG-64,ACC-3043,hiring,2027-03-12,2027-03-21,9 open sales roles,press release
+SIG-150,ACC-3103,hiring,2027-04-04,2027-04-10,17 open sales roles,job board
+SIG-467,ACC-3291,exec_change,2026-12-29,2027-02-01,New CRO appointed,vendor feed
+SIG-473,ACC-3294,funding,2026-11-17,2027-03-22,debt facility $120M,news wire
+SIG-246,ACC-3155,hiring,2027-02-19,2027-03-25,25 open sales roles,news wire
+SIG-277,ACC-3173,intent,2027-02-19,2027-03-01,"Intent score 47, topic: forecasting software",job board
+SIG-412,ACC-3258,exec_change,2026-11-27,2027-03-16,VP Sales departs,job board
+SIG-331,ACC-3203,news,2027-01-23,2027-03-22,Heron Software names new chief revenue officer,press release
+SIG-197,ACC-3129,intent,2026-12-16,2027-03-08,"Intent score 42, topic: sales analytics",job board
+SIG-75,ACC-3048,exec_change,2026-11-04,2027-04-04,VP Sales departs,intent vendor
+SIG-303,ACC-3187,intent,2027-01-03,2027-03-27,"Intent score 72, topic: forecasting software",vendor feed
+SIG-24,ACC-3018,news,2026-12-23,2027-03-11,Jade Logistics posts new sales roles,press release
+SIG-263,ACC-3164,news,2026-12-27,2027-02-11,Summit Capital closes funding round,vendor feed
+SIG-322,ACC-3198,intent,2027-03-29,2027-04-10,"Intent score 48, topic: CRM migration",vendor feed
+SIG-216,ACC-3139,exec_change,2026-10-19,2027-02-01,VP Sales departs,press release
+SIG-177,ACC-3119,news,2027-03-02,2027-03-04,Fox Foods hires VP of sales,vendor feed
+SIG-428,ACC-3268,exec_change,2027-02-15,2027-03-01,New CRO appointed,press release
+SIG-117,ACC-3074,exec_change,2026-11-28,2027-02-02,New CRO appointed,intent vendor
+SIG-41,ACC-3030,funding,2027-03-09,2027-03-24,debt facility $20M,news wire
+SIG-20,ACC-3015,intent,2027-03-17,2027-03-23,"Intent score 92, topic: sales analytics",press release
+SIG-479,ACC-3298,funding,2027-01-14,2027-03-20,Series B $60M,press release
+SIG-48,ACC-3036,hiring,2027-01-09,2027-01-10,19 open sales roles,news wire
+SIG-202,ACC-3133,funding,2027-03-29,2027-04-10,Series B $120M,news wire
+SIG-40,ACC-3030,news,2026-12-20,2027-02-02,Quartz Logistics announces partnership,press release
+SIG-198,ACC-3131,exec_change,2027-02-02,2027-02-23,VP Sales departs,press release
+SIG-82,ACC-3054,funding,2027-02-27,2027-03-06,Series C $60M,intent vendor
+SIG-91,ACC-3062,hiring,2026-10-01,2026-11-21,29 open sales roles,vendor feed
+SIG-8,ACC-3005,news,2026-11-23,2027-04-05,Tidal Software announces partnership,news wire
+SIG-36,ACC-3026,intent,2027-02-08,2027-02-21,"Intent score 47, topic: forecasting software",job board
+SIG-483,ACC-3300,news,2026-10-06,2027-01-24,Iris Manufacturing closes funding round,intent vendor
+SIG-352,ACC-3215,funding,2027-04-06,2027-04-09,Series B $120M,intent vendor
+SIG-437,ACC-3272,news,2026-12-29,2027-02-03,Vale Foods posts new sales roles,press release
+SIG-238,ACC-3152,news,2027-01-19,2027-04-04,Harbor Foods hires VP of sales,vendor feed
+SIG-398,ACC-3246,exec_change,2026-12-06,2027-03-29,New CRO appointed,job board
+SIG-130,ACC-3082,news,2027-02-15,2027-03-23,Jasper Analytics posts new sales roles,press release
+SIG-190,ACC-3124,funding,2027-01-18,2027-03-22,Series B $35M,news wire
+SIG-319,ACC-3197,hiring,2027-03-11,2027-03-27,9 open sales roles,press release
+SIG-96,ACC-3065,hiring,2026-11-07,2027-01-16,18 open sales roles,press release
+SIG-69,ACC-3046,intent,2026-10-05,2026-10-15,"Intent score 54, topic: sales automation",press release
+SIG-215,ACC-3138,news,2026-12-30,2027-02-28,Maple Media announces partnership,job board
+SIG-382,ACC-3236,hiring,2027-03-18,2027-04-05,3 open sales roles,vendor feed
+SIG-449,ACC-3281,exec_change,2027-03-03,2027-03-30,New CFO appointed,intent vendor
+SIG-359,ACC-3217,exec_change,2026-12-31,2027-03-04,VP Sales departs,press release
+SIG-268,ACC-3167,hiring,2027-02-28,2027-03-09,10 open sales roles,vendor feed
+SIG-418,ACC-3263,news,2027-02-02,2027-02-17,Tidal Partners closes funding round,press release
+SIG-32,ACC-3025,funding,2027-02-12,2027-03-17,debt facility $20M,press release
+SIG-318,ACC-3195,news,2026-10-20,2027-03-28,Ivory Devices expands product line,intent vendor
+SIG-230,ACC-3147,funding,2026-10-20,2026-12-27,debt facility $20M,vendor feed
+SIG-59,ACC-3041,news,2027-01-31,2027-03-02,Indigo Bank closes funding round,job board
+SIG-344,ACC-3210,news,2027-02-12,2027-03-09,Quill Manufacturing names new chief revenue officer,press release
+SIG-99,ACC-3066,intent,2026-10-23,2026-12-08,"Intent score 94, topic: sales analytics",press release
+SIG-182,ACC-3121,funding,2027-03-29,2027-04-10,Series C $20M,vendor feed
+SIG-94,ACC-3064,exec_change,2026-10-10,2027-01-10,New CRO appointed,job board
+SIG-433,ACC-3271,news,2027-03-09,2027-03-29,Ember Capital reports quarterly results,vendor feed
+SIG-22,ACC-3016,hiring,2027-04-03,2027-04-09,15 open sales roles,job board
+SIG-404,ACC-3252,hiring,2026-10-06,2026-12-15,4 open sales roles,job board
+SIG-86,ACC-3057,exec_change,2027-03-20,2027-03-23,New CRO appointed,press release
+SIG-49,ACC-3036,hiring,2027-02-10,2027-04-02,7 open sales roles,intent vendor
+SIG-148,ACC-3101,funding,2026-11-22,2026-11-30,debt facility $60M,intent vendor
+SIG-409,ACC-3256,news,2026-11-27,2027-03-28,Vertex Retail completes acquisition,press release
+SIG-314,ACC-3192,hiring,2026-12-20,2027-01-23,14 open sales roles,vendor feed
+SIG-422,ACC-3264,funding,2026-12-29,2027-01-20,Series B $20M,press release
+SIG-273,ACC-3170,news,2027-02-23,2027-03-08,Ember Partners expands product line,job board
+SIG-210,ACC-3136,intent,2027-02-04,2027-03-06,"Intent score 73, topic: CRM migration",vendor feed
+SIG-360,ACC-3218,news,2026-12-02,2027-02-26,Umber Partners opens regional office,news wire
+SIG-332,ACC-3204,news,2027-02-25,2027-03-17,Nettle Bank names new chief revenue officer,job board
+SIG-339,ACC-3208,exec_change,2026-10-04,2027-03-05,New CRO appointed,press release
+SIG-135,ACC-3088,hiring,2027-02-12,2027-03-10,24 open sales roles,intent vendor
+SIG-481,ACC-3299,exec_change,2027-02-23,2027-03-12,VP Sales departs,press release
+SIG-169,ACC-3116,hiring,2027-02-04,2027-02-28,5 open sales roles,news wire
+SIG-131,ACC-3084,hiring,2026-12-01,2027-01-26,30 open sales roles,news wire
+SIG-63,ACC-3042,intent,2026-12-19,2027-03-29,"Intent score 42, topic: sales analytics",news wire
+SIG-335,ACC-3206,news,2027-03-12,2027-03-23,Amber Foods hires VP of sales,vendor feed
+SIG-395,ACC-3244,funding,2027-03-21,2027-04-06,debt facility $35M,vendor feed
+SIG-236,ACC-3150,intent,2027-02-05,2027-02-28,"Intent score 70, topic: CRM migration",job board
+SIG-392,ACC-3243,exec_change,2027-02-22,2027-03-08,New CRO appointed,press release
+SIG-435,ACC-3272,news,2027-03-23,2027-04-04,Vale Foods closes funding round,intent vendor
+SIG-426,ACC-3266,intent,2027-01-29,2027-02-02,"Intent score 76, topic: sales automation",press release
+SIG-207,ACC-3135,exec_change,2027-01-16,2027-03-15,VP Sales departs,job board
+SIG-70,ACC-3046,funding,2026-12-21,2027-04-04,Series B $120M,news wire
+SIG-224,ACC-3142,exec_change,2026-10-31,2027-02-24,New CRO appointed,news wire
+SIG-7,ACC-3005,exec_change,2027-01-21,2027-01-26,New CRO appointed,job board
+SIG-140,ACC-3096,intent,2027-01-28,2027-04-09,"Intent score 81, topic: CRM migration",vendor feed
+SIG-175,ACC-3119,intent,2026-11-10,2026-12-26,"Intent score 43, topic: sales analytics",job board
+SIG-10,ACC-3006,news,2027-03-22,2027-03-28,Jade Systems reports quarterly results,vendor feed
+SIG-152,ACC-3104,hiring,2026-10-23,2026-11-24,28 open sales roles,vendor feed
+SIG-284,ACC-3176,news,2026-10-20,2026-11-23,Moss Materials hires VP of sales,job board
+SIG-373,ACC-3228,news,2027-01-23,2027-03-26,Quill Health posts new sales roles,news wire
+SIG-369,ACC-3225,exec_change,2026-11-30,2027-03-17,New CFO appointed,vendor feed
+SIG-52,ACC-3038,intent,2026-10-31,2027-01-11,"Intent score 68, topic: sales automation",vendor feed
+SIG-203,ACC-3133,news,2027-04-06,2027-04-09,Talon Media releases annual report,intent vendor
+SIG-466,ACC-3291,news,2026-11-26,2026-12-05,Sage Logistics expands product line,job board
+SIG-192,ACC-3125,hiring,2027-02-06,2027-02-21,16 open sales roles,news wire
+SIG-291,ACC-3181,exec_change,2026-11-17,2027-03-08,New CFO appointed,intent vendor
+SIG-34,ACC-3026,funding,2027-03-04,2027-03-19,Series C $120M,intent vendor
+SIG-39,ACC-3028,intent,2026-11-12,2027-02-02,"Intent score 65, topic: CRM migration",news wire
+SIG-54,ACC-3039,news,2027-01-10,2027-03-18,Grove Health releases annual report,intent vendor
+SIG-321,ACC-3197,exec_change,2027-01-12,2027-03-23,New CRO appointed,news wire
+SIG-480,ACC-3298,news,2027-03-11,2027-03-27,Nimbus Industries hires VP of sales,intent vendor
+SIG-307,ACC-3188,exec_change,2026-12-19,2027-01-27,New CRO appointed,press release
+SIG-287,ACC-3177,hiring,2026-12-21,2027-02-27,26 open sales roles,vendor feed
+SIG-139,ACC-3096,news,2027-03-16,2027-04-08,Umber Materials hires VP of sales,intent vendor
+SIG-280,ACC-3174,news,2027-04-03,2027-04-09,Cobalt Insurance closes funding round,job board
+SIG-111,ACC-3071,news,2026-11-08,2027-04-09,Coral Energy reports quarterly results,press release
+SIG-31,ACC-3024,news,2027-03-31,2027-04-03,Orchid Software closes funding round,vendor feed
+SIG-295,ACC-3182,funding,2027-02-05,2027-04-05,debt facility $35M,press release
+SIG-84,ACC-3055,news,2027-01-15,2027-02-27,Coral Retail announces partnership,job board
+SIG-158,ACC-3106,exec_change,2027-02-14,2027-03-27,New CFO appointed,intent vendor
+SIG-325,ACC-3199,hiring,2026-11-23,2027-01-17,27 open sales roles,press release
+SIG-4,ACC-3002,intent,2027-02-13,2027-02-23,"Intent score 48, topic: CRM migration",vendor feed
+SIG-458,ACC-3288,hiring,2026-10-26,2027-03-18,4 open sales roles,job board
+SIG-127,ACC-3080,funding,2026-12-27,2026-12-31,Series C $60M,intent vendor
+SIG-447,ACC-3279,funding,2027-02-16,2027-03-29,Series B $60M,press release
+SIG-123,ACC-3078,news,2026-11-30,2027-02-09,Cedar Media releases annual report,job board
+SIG-432,ACC-3271,exec_change,2027-01-24,2027-02-03,New CFO appointed,job board
+SIG-126,ACC-3079,exec_change,2026-10-22,2027-02-21,New CFO appointed,vendor feed
+SIG-242,ACC-3153,news,2026-10-22,2026-11-12,Lotus Software reports quarterly results,intent vendor
+SIG-299,ACC-3185,intent,2027-01-14,2027-03-25,"Intent score 80, topic: forecasting software",job board
+SIG-402,ACC-3250,hiring,2027-01-05,2027-02-16,26 open sales roles,vendor feed
+SIG-257,ACC-3161,intent,2026-10-01,2027-03-25,"Intent score 84, topic: sales analytics",vendor feed
+SIG-464,ACC-3290,funding,2026-10-19,2027-03-09,Series B $20M,intent vendor
+SIG-62,ACC-3042,intent,2026-10-18,2026-11-21,"Intent score 70, topic: CRM migration",job board
+SIG-105,ACC-3068,funding,2027-03-07,2027-03-22,debt facility $60M,vendor feed
+SIG-430,ACC-3269,news,2027-03-29,2027-04-09,Grove Logistics reports quarterly results,job board
+SIG-440,ACC-3273,news,2027-01-27,2027-03-04,Ridge Partners announces partnership,press release
+SIG-229,ACC-3147,funding,2026-12-07,2027-01-04,debt facility $120M,job board
+SIG-485,ACC-2201,hiring,2027-03-18,2027-03-27,3 open sales roles,job board
+SIG-486,ACC-2201,news,2027-01-26,2027-04-06,Industry newsletter mentions Ardmore sales operations platform review,news wire
+SIG-487,ACC-2202,funding,2027-02-16,2027-02-16,Series C $60M,press release
+SIG-488,ACC-2202,hiring,2027-03-30,2027-04-05,4 open sales roles,job board
+SIG-489,ACC-2203,funding,2027-03-30,2027-03-30,Credit facility $150M,press release
+SIG-490,ACC-2203,news,2027-03-09,2027-03-09,Calloway completes acquisition,press release
+SIG-491,ACC-2203,news,2027-01-20,2027-01-20,Calloway completes acquisition,press release
+SIG-492,ACC-2204,news,2027-02-24,2027-03-11,Earnings call transcript published,news wire
+SIG-493,ACC-2204,hiring,2027-03-25,2027-03-29,2 open sales roles,job board
+SIG-494,ACC-2205,news,2027-04-06,2027-04-06,Quarterly results released,press release
+SIG-495,ACC-2205,exec_change,2027-01-11,2027-01-11,New CFO appointed,press release
+SIG-496,ACC-2206,exec_change,2027-02-22,2027-02-22,New CRO appointed,press release
+SIG-497,ACC-2206,hiring,2027-04-02,2027-04-03,6 open sales roles,job board
+SIG-498,ACC-2207,hiring,2027-04-08,2027-04-10,28 open sales roles,job board
+SIG-499,ACC-2207,funding,2026-09-10,2026-09-10,Series B $45M,press release
+SIG-500,ACC-2208,exec_change,2027-01-14,2027-01-14,New Chief AI Officer appointed,press release
+SIG-501,ACC-2208,news,2027-02-09,2027-02-09,Halberd extends vendor agreement,press release
+SIG-502,ACC-2209,hiring,2027-03-20,2027-03-22,3 open roles,job board
+SIG-503,ACC-2210,exec_change,2027-02-03,2027-02-03,New CRO appointed,press release
+SIG-504,ACC-2210,hiring,2027-03-27,2027-04-08,4 open sales roles,job board
+SIG-505,ACC-2211,news,2027-03-29,2027-03-29,Kestrel wins supply contract,press release
+SIG-506,ACC-2211,hiring,2027-03-02,2027-03-07,1 open sales role,job board
+SIG-507,ACC-2212,hiring,2027-02-09,2027-04-10,1 open sales role,job board
+SIG-508,ACC-2212,news,2027-03-18,2027-03-18,Quarterly results released,press release
+SIG-509,ACC-2213,news,2027-02-25,2027-02-25,Quarterly results released,press release
+SIG-510,ACC-2213,hiring,2027-03-14,2027-04-08,2 open sales roles,job board
+SIG-511,ACC-2214,intent,2027-04-04,2027-04-08,"Intent score 92, topic: sales automation",intent vendor
+SIG-512,ACC-2214,news,2027-03-30,2027-04-04,New branch opened,news wire
+SIG-513,ACC-2215,news,2027-03-15,2027-03-15,Merger completed,press release
+SIG-514,ACC-2215,exec_change,2027-03-15,2027-03-15,New Head of Revenue Operations,press release
+SIG-515,ACC-2216,exec_change,2027-03-02,2027-03-02,New CRO appointed,press release
+SIG-516,ACC-2216,hiring,2027-03-18,2027-03-30,2 open sales roles,job board
+SIG-517,ACC-2217,exec_change,2027-01-05,2027-01-05,New CRO appointed,press release
+SIG-518,ACC-2217,hiring,2027-03-22,2027-04-07,4 open sales roles,job board
+SIG-519,ACC-2218,news,2026-09-14,2026-09-14,Jasper completes acquisition,press release
+SIG-520,ACC-2218,news,2027-02-08,2027-02-08,Sales platform consolidation announced,press release
+SIG-521,ACC-2219,funding,2027-02-24,2027-02-24,Series C $75M,press release
+SIG-522,ACC-2219,hiring,2027-03-30,2027-04-08,3 open sales roles,job board
+SIG-523,ACC-2220,news,2027-04-02,2027-04-02,Quarterly results released,press release
+SIG-524,ACC-2220,exec_change,2027-03-20,2027-03-20,New CRO appointed,press release
+SIG-525,ACC-2221,news,2027-01-26,2027-02-11,Industry newsletter mentions Mercer systems review,news wire
+SIG-526,ACC-2221,hiring,2027-02-20,2027-03-11,2 open sales roles,job board
+SIG-527,ACC-2222,exec_change,2026-11-30,2026-11-30,New CRO appointed,press release
+SIG-528,ACC-2222,hiring,2027-03-28,2027-03-29,6 open sales roles,job board
+SIG-529,ACC-2223,hiring,2027-04-06,2027-04-10,19 open sales roles,job board
+SIG-530,ACC-2223,news,2027-03-08,2027-03-08,Branch expansion announced,press release
+SIG-531,ACC-2224,funding,2027-02-17,2027-02-17,Series A $12M,press release
+SIG-532,ACC-2224,hiring,2027-04-05,2027-04-05,20 open sales roles,job board

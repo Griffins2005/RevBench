@@ -1,0 +1,37 @@
+opportunity_id,account_id,name,stage,amount,owner,created,close_date,next_step
+OPP-7205,A-40884,Nettle Biotech - Inbound demo request,Closed Lost,32000,Nate Okafor,2026-07-17,2027-02-10,Intro call booked
+OPP-7210,A-40725,Redwater Staffing - Platform renewal,S2 Evaluation,60000,Gabe Lindholm,2026-06-29,2027-06-12,Intro call booked
+OPP-7212,A-40846,Sable Robotics - Expansion,S4 Negotiation,45500,Priya Natarajan,2027-01-19,2027-02-20,Intro call booked
+OPP-7214,A-40862,Nettle Mobility - Inbound demo request,Closed Lost,72000,Ines Moura,2026-09-28,2027-05-29,Send proposal
+OPP-7218,A-40719,Bluestem Staffing - Inbound demo request,Closed Won,60000,Gabe Lindholm,2026-08-23,2027-04-07,Following up with prospect
+OPP-7220,A-40755,Nettle Staffing - Inbound demo request,S0 Inbound,140000,Priya Natarajan,2026-08-15,2027-05-10,Legal review
+OPP-7225,A-40864,Harbor Networks - Forecasting Module,Closed Lost,60000,Nate Okafor,2026-06-24,2027-04-12,Following up with prospect
+OPP-7229,A-40931,Larkspur Marine - Platform renewal,Closed Won,32000,Nate Okafor,2027-01-16,2027-06-12,
+OPP-7231,A-40743,Nettle Analytics - Pilot,Closed Lost,45500,Gabe Lindholm,2026-11-20,2027-05-26,Waiting on champion
+OPP-7234,A-40880,Umber Biotech - Platform renewal,Closed Lost,45500,Nate Okafor,2026-12-09,2027-04-16,Send proposal
+OPP-7240,A-40848,Pinecrest Packaging - Pilot,S4 Negotiation,45500,Ines Moura,2026-06-04,2027-02-17,Legal review
+OPP-7245,A-40815,Meridian Health - Inbound demo request,S2 Evaluation,18000,Ines Moura,2026-06-14,2027-05-10,Waiting on champion
+OPP-7249,A-40850,Pembroke Foods - Forecasting Module,S1 Discovery,60000,Priya Natarajan,2027-01-14,2027-01-30,Waiting on champion
+OPP-7252,A-40942,Nettle Aerospace - Inbound demo request,S4 Negotiation,98000,Gabe Lindholm,2026-09-09,2027-05-13,Following up with prospect
+OPP-7257,A-40822,Orrin Packaging - Forecasting Module,S4 Negotiation,18000,Priya Natarajan,2026-07-30,2027-06-12,Send proposal
+OPP-7261,A-40801,Silverton Insurance - Inbound demo request,S0 Inbound,45500,Nate Okafor,2026-09-24,2027-03-15,Intro call booked
+OPP-7262,A-40778,Yarrow Industries - Inbound demo request,S1 Discovery,32000,Ines Moura,2026-10-30,2027-06-01,Legal review
+OPP-7263,A-40917,Driftwood Software - Platform renewal,S0 Inbound,140000,Nate Okafor,2026-10-05,2027-04-23,Intro call booked
+OPP-7265,A-40944,Copperfield Energy - Platform renewal,Closed Won,140000,Gabe Lindholm,2026-11-13,2027-02-11,Intro call booked
+OPP-7266,A-40849,Bluestem Industries - Platform renewal,Closed Won,60000,Priya Natarajan,2026-08-07,2027-01-24,Intro call booked
+OPP-7268,A-40945,Tamarack Industries - Platform renewal,Closed Lost,72000,Gabe Lindholm,2026-11-04,2027-06-01,Waiting on champion
+OPP-7270,A-40924,Yarrow Capital - Forecasting Module,Closed Won,45500,Priya Natarajan,2026-08-17,2027-03-17,Following up with prospect
+OPP-7273,A-40707,Meridian Cloud - Platform renewal,S0 Inbound,72000,Nate Okafor,2026-10-21,2027-04-06,Legal review
+OPP-7275,A-40866,Thistle Networks - Platform renewal,S1 Discovery,45500,Priya Natarajan,2026-07-18,2027-05-01,Following up with prospect
+OPP-7277,A-40708,Pinecrest Labs - Pilot,S1 Discovery,60000,Priya Natarajan,2026-08-10,2027-05-31,Legal review
+OPP-7283,A-40735,Larkspur Robotics - Expansion,S0 Inbound,60000,Nate Okafor,2027-01-18,2027-05-11,Send proposal
+OPP-7285,A-40893,Ashgrove Cloud - Pilot,S4 Negotiation,98000,Priya Natarajan,2026-12-07,2027-06-02,Following up with prospect
+OPP-7286,A-40952,Marlowe Staffing - Forecasting Module,S3 Proposal,18000,Ines Moura,2026-07-10,2027-03-28,Following up with prospect
+OPP-7292,A-40752,Quarry Systems - Expansion,S1 Discovery,72000,Nate Okafor,2026-08-21,2027-02-25,
+OPP-7298,A-40852,Oakridge Packaging - Inbound demo request,S1 Discovery,140000,Priya Natarajan,2026-10-29,2027-04-28,Legal review
+OPP-7301,A-40765,Brightline Telecom - Pilot,S1 Discovery,140000,Gabe Lindholm,2026-08-27,2027-05-10,Following up with prospect
+OPP-7307,A-40715,Zephyr Packaging - Forecasting Module,S3 Proposal,140000,Ines Moura,2026-11-30,2027-04-22,Legal review
+OPP-7308,A-40769,Yarrow Analytics - Forecasting Module,Closed Won,98000,Priya Natarajan,2027-01-01,2027-05-30,Send proposal
+OPP-7310,A-40792,Cobalt Industries - Platform renewal,S4 Negotiation,45500,Ines Moura,2026-09-25,2027-03-17,Send proposal
+OPP-7312,A-40718,Corvane Freight Systems - Inbound demo request,S0 Inbound,60000,Nate Okafor,2027-02-01,2027-03-31,Following up with prospect
+OPP-5521,A-40718,Corvane Freight Systems - Forecasting Module (2025),Closed Lost,48000,Priya Natarajan,2025-08-11,2025-11-30,

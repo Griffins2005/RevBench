@@ -1,0 +1,56 @@
+lead_id,submitted,company,contact,title,sellers_bucket,interest,sdr,status
+L-2232,2027-01-11 18:11,Alder Telecom,Kiran Mbeki,Revenue Operations Analyst,1-10,Other,Lena Whitfield,Qualified out
+L-2242,2027-01-12 17:25,Cobalt Industries,Vera Yoon,Head of Sales Strategy,11-50,Forecasting,Lena Whitfield,Qualified out
+L-2258,2027-01-12 18:15,Yarrow Industries,Callum Pellegrini,Director of Sales Operations,201-500,Other,Kavya Rao,Spam
+L-2251,2027-01-12 18:19,Larkspur Marine,Gideon Mbeki,Director of Sales Operations,51-200,Other,Lena Whitfield,Qualified out
+L-2237,2027-01-13 02:28,Oakridge Marine,Anders Thornton,Revenue Operations Analyst,11-50,Pipeline,Nate Okafor,Spam
+L-2249,2027-01-13 09:28,Yarrow Analytics,Farah Carrow,"Director, Sales Systems",201-500,Pipeline,Ana Ruiz,Qualified out
+L-2261,2027-01-13 14:35,Meridian Cloud,Zainab Quist,Director of Sales Operations,51-200,Pipeline,Lena Whitfield,Booked
+L-2233,2027-01-13 20:03,Brightline Software,Rafael Goldberg,Revenue Operations Analyst,1-10,Other,Lena Whitfield,Nurture
+L-2267,2027-01-14 08:26,Riverbend Labs,Noor Novak,Regional Sales Director,1-10,Other,Nate Okafor,Booked
+L-2239,2027-01-14 15:21,Westmere Mobility,Ulrich Yoon,Director of Inside Sales,201-500,Forecasting,Nate Okafor,Qualified out
+L-2252,2027-01-15 10:18,Pembroke Cloud,Anika Ostrowski,Sales Manager,1-10,Other,Marco Diaz,Nurture
+L-2236,2027-01-15 14:20,Tamarack Cloud,Yuki Ostrowski,Chief Revenue Officer,1-10,CRM capture,Ana Ruiz,Working
+L-2247,2027-01-15 21:12,Foxglove Marine,Anders Espinoza,Head of Sales Strategy,51-200,Other,Lena Whitfield,Spam
+L-2250,2027-01-15 22:15,Bluestem Staffing,Alejandro Lindqvist,Regional Sales Director,1-10,CRM capture,Kavya Rao,Booked
+L-2234,2027-01-16 14:15,Kestrel Insurance,Janelle Eriksen,Director of Sales Operations,51-200,CRM capture,Lena Whitfield,Working
+L-2235,2027-01-16 18:57,Tamarack Foods,Leona Iwasaki,Head of Revenue Operations,51-200,Forecasting,Nate Okafor,Booked
+L-2270,2027-01-16 20:34,Quarry Systems,Kiran Zielinski,Director of Inside Sales,51-200,Pipeline,Nate Okafor,Qualified out
+L-2274,2027-01-17 01:56,Umber Robotics,Samir Wren,Chief Revenue Officer,201-500,Forecasting,Lena Whitfield,Nurture
+L-2282,2027-01-17 03:49,Ashgrove Cloud,Nadia Underhill,Sales Operations Manager,11-50,Forecasting,Nate Okafor,Booked
+L-2269,2027-01-17 05:30,Nettle Biotech,Kwame Farrell,Head of Sales Strategy,1-10,Forecasting,Kavya Rao,Spam
+L-2264,2027-01-17 09:10,Juniper Systems,Julian Lowry,Chief Operating Officer,1-10,Forecasting,Lena Whitfield,Working
+L-2277,2027-01-17 14:38,Meridian Health,Mikael Dhillon,Director of Sales Operations,51-200,Other,Nate Okafor,Working
+L-2238,2027-01-18 07:34,Tamarack Cloud,Felix Quist,VP Sales,51-200,Other,Marco Diaz,Working
+L-2256,2027-01-19 10:39,Meridian Health,Beatrix Bennett,VP Revenue,11-50,Pipeline,Lena Whitfield,Qualified out
+L-2266,2027-01-20 06:44,Nettle Marine,Felix Thornton,CRM Administrator,11-50,Pipeline,Lena Whitfield,Nurture
+L-2230,2027-01-20 09:42,Marlowe Staffing,Ethan Espinoza,"Director, Sales Systems",201-500,Other,Ana Ruiz,Booked
+L-2268,2027-01-20 13:49,Bluestem Industries,Janelle Wren,Head of Revenue Operations,1-10,CRM capture,Kavya Rao,Booked
+L-2281,2027-01-21 08:11,Meridian Health,Wesley Lindqvist,CRM Administrator,1-10,Pipeline,Marco Diaz,Working
+L-2254,2027-01-22 04:06,Redwater Staffing,Mikael Shapiro,Head of Sales Strategy,11-50,CRM capture,Nate Okafor,Booked
+L-2273,2027-01-22 11:07,Brightline Software,Rafael Goldberg,Revenue Operations Analyst,1-10,Forecasting,Lena Whitfield,Qualified out
+L-2279,2027-01-22 14:39,Silverton Insurance,Cormac Abara,Director of Sales Operations,51-200,Other,Lena Whitfield,Booked
+L-2260,2027-01-22 19:29,Redwater Staffing,Alejandro Tsukada,VP Sales,1-10,Other,Lena Whitfield,Spam
+L-2248,2027-01-23 12:28,Yarrow Insurance,Aaliyah Wren,Chief Operating Officer,51-200,Pipeline,Ana Ruiz,Working
+L-2257,2027-01-24 21:36,Riverbend Labs,Noor Novak,Regional Sales Director,1-10,Pipeline,Kavya Rao,Nurture
+L-2265,2027-01-25 01:42,Copperfield Biotech,Silas Rahman,VP Revenue,1-10,CRM capture,Marco Diaz,Nurture
+L-2259,2027-01-25 04:45,Tamarack Foods,Gwen Goldberg,VP Customer Success,51-200,Other,Kavya Rao,Nurture
+L-2271,2027-01-25 05:16,Kestrel Insurance,Idris Yilmaz,Chief Revenue Officer,51-200,Forecasting,Kavya Rao,Working
+L-2241,2027-01-26 00:03,Brightline Telecom,Samir Ueda,Chief Operating Officer,11-50,CRM capture,Nate Okafor,Nurture
+L-2278,2027-01-26 03:35,Meridian Health,Wesley Lindqvist,CRM Administrator,201-500,Forecasting,Lena Whitfield,Nurture
+L-2280,2027-01-26 17:26,Larkspur Robotics,Idris Fontaine,Head of Revenue Operations,1-10,CRM capture,Kavya Rao,Booked
+L-2253,2027-01-26 21:27,Zephyr Packaging,Tomas Lindqvist,Revenue Operations Analyst,51-200,CRM capture,Kavya Rao,Booked
+L-2272,2027-01-26 23:01,Nettle Analytics,Ingrid Carrow,"Director, Sales Systems",1-10,CRM capture,Marco Diaz,Working
+L-2240,2027-01-27 02:32,Brightline Telecom,Quentin Yilmaz,Head of Sales Strategy,51-200,Pipeline,Ana Ruiz,Booked
+L-2283,2027-01-27 11:33,Oakridge Packaging,Cormac Sandoval,Head of Revenue Operations,11-50,Forecasting,Kavya Rao,Working
+L-2262,2027-01-27 23:08,Brightline Software,Rafael Goldberg,Revenue Operations Analyst,51-200,Pipeline,Kavya Rao,Spam
+L-2246,2027-01-27 23:51,Riverbend Labs,Noor Novak,Regional Sales Director,1-10,Other,Ana Ruiz,Nurture
+L-2245,2027-01-28 16:42,Redwater Analytics,Rhea Ashworth,Revenue Operations Analyst,1-10,Pipeline,Nate Okafor,Spam
+L-2276,2027-01-28 17:42,Cobalt Supply,Camille Yoon,Head of Sales Strategy,1-10,Forecasting,Marco Diaz,Qualified out
+L-2231,2027-01-28 23:27,Tamarack Cloud,Delia Carrow,VP Sales,11-50,Forecasting,Lena Whitfield,Booked
+L-2244,2027-01-30 06:00,Silverton Insurance,Cormac Abara,Director of Sales Operations,11-50,Forecasting,Nate Okafor,Working
+L-2263,2027-01-30 12:16,Riverbend Labs,Jonas Delacroix,"Director, Sales Systems",11-50,CRM capture,Marco Diaz,Booked
+L-2275,2027-01-31 03:47,Pinecrest Staffing,Samir Zielinski,Head of Revenue Operations,201-500,Pipeline,Kavya Rao,Qualified out
+L-2255,2027-01-31 14:43,Quarry Systems,Marcus Tsukada,Director of Inside Sales,51-200,Pipeline,Nate Okafor,Working
+L-2243,2027-01-31 23:19,Pembroke Foods,Yuki Thornton,Director of Sales Operations,1-10,Other,Kavya Rao,Nurture
+L-2290,2027-02-01 09:12,Corvane Freight Systems,Dev Malhotra,"Director, Revenue Operations",51-200,Forecasting,Kavya Rao,Working

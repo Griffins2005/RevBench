@@ -1,0 +1,153 @@
+account_id,funding_stage,funding_total_usd,employees_est,crm_platform,sales_engagement_tool,ticker,hq_city,hq_state,match_confidence
+A-30821,Series C,,972,Pipedrive,Pipewright,,Seattle,WA,0.64
+A-30604,,,3415,Salesforce,none detected,,Chicago,IL,0.64
+A-30055,,,405,Zoho CRM,none detected,,Hartford,CT,0.64
+A-30380,Series C,,370,Salesforce,Signalbase,,Dallas,TX,0.64
+A-30415,Series C,,410,Salesforce,none detected,,Nashville,TN,0.85
+A-31038,Seed,,196,HubSpot,Outreach tool (in-house),,Nashville,TN,0.78
+A-30214,,,58,Microsoft Dynamics 365,Pipewright,,Hartford,CT,0.64
+A-30542,Seed,,132,Salesforce,Outreach tool (in-house),,Phoenix,AZ,0.64
+A-30218,,,1108,Salesforce,Pipewright,,Richmond,VA,0.78
+A-30124,Series A,,2870,Salesforce,Signalbase,,Atlanta,GA,0.64
+A-30628,PE-backed,,307,Microsoft Dynamics 365,none detected,,Richmond,VA,0.71
+A-30410,,,913,HubSpot,none detected,,Nashville,TN,0.64
+A-30968,Public,,1498,Zoho CRM,Outreach tool (in-house),,Tampa,FL,0.85
+A-30778,Series C,,96,HubSpot,Outreach tool (in-house),,Phoenix,AZ,0.71
+A-30796,Seed,,635,Salesforce,Outreach tool (in-house),,Seattle,WA,0.9
+A-30708,,,709,HubSpot,none detected,,Columbus,OH,0.78
+A-30260,Public,,724,HubSpot,Outreach tool (in-house),,Dallas,TX,0.78
+A-30118,Series C,,217,Salesforce,Apollo-style list tool,,Chicago,IL,0.9
+A-30674,PE-backed,,72,Salesforce,none detected,,Atlanta,GA,0.78
+A-31007,,,177,Microsoft Dynamics 365,Salesloft-style cadence tool,,Nashville,TN,0.71
+A-30930,Public,,246,Zoho CRM,none detected,,Oakland,CA,0.64
+A-30090,Series A,,215,HubSpot,Pipewright,,Hartford,CT,0.9
+A-30849,Public,,5745,Microsoft Dynamics 365,Apollo-style list tool,,Minneapolis,MN,0.71
+A-30466,,,112,Salesforce,none detected,,Detroit,MI,0.78
+A-30109,Public,,188,Pipedrive,Signalbase,,Albany,NY,0.64
+A-30939,Series B,,524,Salesforce,Signalbase,,Denver,CO,0.64
+A-30894,Seed,,1417,Salesforce,Pipewright,,Charlotte,NC,0.78
+A-30761,,,574,Zoho CRM,Pipewright,,Seattle,WA,0.85
+A-30157,,,628,Zoho CRM,Salesloft-style cadence tool,,Pittsburgh,PA,0.71
+A-30365,Series A,,1176,Zoho CRM,none detected,,Seattle,WA,0.64
+A-30571,Series B,,3159,Microsoft Dynamics 365,Signalbase,,Denver,CO,0.85
+A-30193,PE-backed,,513,Salesforce,none detected,,Tampa,FL,0.64
+A-30862,PE-backed,,362,Pipedrive,Signalbase,,Denver,CO,0.64
+A-30197,Public,,3455,Salesforce,none detected,,Phoenix,AZ,0.78
+A-30530,Public,,4647,HubSpot,none detected,,Oakland,CA,0.64
+A-30830,Series A,,135,Zoho CRM,none detected,,Oakland,CA,0.78
+A-30744,,,61,Zoho CRM,none detected,,Oakland,CA,0.78
+A-30719,PE-backed,,540,HubSpot,none detected,,Columbus,OH,0.85
+A-30436,Public,,1306,HubSpot,Salesloft-style cadence tool,,Albany,NY,0.64
+A-30178,Seed,,120,Zoho CRM,Pipewright,,Boston,MA,0.9
+A-30918,Series B,,65,Pipedrive,Apollo-style list tool,,Oakland,CA,0.9
+A-30610,Seed,,157,Salesforce,none detected,,Chicago,IL,0.78
+A-30167,,,280,Salesforce,none detected,,Nashville,TN,0.85
+A-30915,Series C,,219,Pipedrive,Pipewright,,Charlotte,NC,0.85
+A-30310,PE-backed,,751,HubSpot,none detected,,Albany,NY,0.9
+A-30689,Seed,,367,HubSpot,none detected,,Phoenix,AZ,0.64
+A-30443,Series B,,459,HubSpot,none detected,,Nashville,TN,0.9
+A-30641,Public,,1700,HubSpot,none detected,,Pittsburgh,PA,0.64
+A-30813,Seed,,185,Salesforce,Pipewright,,Phoenix,AZ,0.85
+A-30724,Series A,,319,Salesforce,Signalbase,,Seattle,WA,0.85
+A-30104,,,230,Zoho CRM,Signalbase,,Atlanta,GA,0.78
+A-30353,Series B,,415,Salesforce,Apollo-style list tool,,Chicago,IL,0.71
+A-30302,PE-backed,,1058,Salesforce,Signalbase,,Denver,CO,0.78
+A-30774,PE-backed,,3518,Pipedrive,Salesloft-style cadence tool,,Atlanta,GA,0.64
+A-30095,,,385,Microsoft Dynamics 365,Apollo-style list tool,,Seattle,WA,0.71
+A-30999,Seed,,223,Salesforce,Outreach tool (in-house),,Hartford,CT,0.78
+A-30809,Seed,,1190,Salesforce,Outreach tool (in-house),,Oakland,CA,0.78
+A-30768,Series C,,764,HubSpot,Signalbase,,Dallas,TX,0.9
+A-30790,Public,,60,Salesforce,none detected,,Denver,CO,0.64
+A-30020,Seed,,550,Salesforce,Signalbase,,Tampa,FL,0.78
+A-30074,Series B,,1542,HubSpot,Salesloft-style cadence tool,,Boston,MA,0.71
+A-30132,,,3211,Microsoft Dynamics 365,Outreach tool (in-house),,Atlanta,GA,0.78
+A-30494,Series A,,2461,Salesforce,none detected,,Hartford,CT,0.71
+A-30705,,,258,Microsoft Dynamics 365,Pipewright,,Seattle,WA,0.85
+A-30601,,,122,Zoho CRM,none detected,,Columbus,OH,0.64
+A-31028,,,60,Microsoft Dynamics 365,Outreach tool (in-house),,Hartford,CT,0.78
+A-30502,Public,,83,HubSpot,Apollo-style list tool,,Oakland,CA,0.9
+A-31045,Public,,3628,HubSpot,none detected,,Boston,MA,0.78
+A-30136,Public,,115,Zoho CRM,Signalbase,,Charlotte,NC,0.64
+A-30961,,,5306,Zoho CRM,none detected,,Seattle,WA,0.71
+A-30482,Series C,,1396,HubSpot,Pipewright,,Detroit,MI,0.78
+A-30992,,,901,Microsoft Dynamics 365,Salesloft-style cadence tool,,Boston,MA,0.78
+A-30150,Series C,,2037,HubSpot,Outreach tool (in-house),,Dallas,TX,0.64
+A-30325,Series A,,141,Microsoft Dynamics 365,Apollo-style list tool,,Columbus,OH,0.85
+A-30345,PE-backed,,724,Salesforce,Outreach tool (in-house),,Nashville,TN,0.85
+A-30172,Series B,,1809,Salesforce,Salesloft-style cadence tool,,Detroit,MI,0.85
+A-30520,,,207,Microsoft Dynamics 365,none detected,,Seattle,WA,0.78
+A-30583,Series A,,497,Pipedrive,Salesloft-style cadence tool,,Oakland,CA,0.64
+A-30317,,,132,Salesforce,Apollo-style list tool,,Hartford,CT,0.9
+A-30514,Series B,,90,Salesforce,Pipewright,,Albany,NY,0.9
+A-30982,Series B,,755,Salesforce,Apollo-style list tool,,Albany,NY,0.64
+A-30400,,,99,HubSpot,none detected,,Detroit,MI,0.9
+A-30396,,,3910,Microsoft Dynamics 365,Salesloft-style cadence tool,,Tampa,FL,0.64
+A-30459,Series A,,1139,Salesforce,Signalbase,,Oakland,CA,0.9
+A-30506,Series C,,124,Zoho CRM,Apollo-style list tool,,Nashville,TN,0.85
+A-30295,,,3045,Salesforce,none detected,,Denver,CO,0.9
+A-30734,Series C,,81,Microsoft Dynamics 365,Apollo-style list tool,,Oakland,CA,0.78
+A-30550,PE-backed,,53,Salesforce,Pipewright,,Detroit,MI,0.85
+A-30449,Series B,,574,Zoho CRM,Outreach tool (in-house),,Seattle,WA,0.71
+A-30873,Series C,,92,HubSpot,none detected,,Detroit,MI,0.85
+A-30881,,,983,Zoho CRM,Salesloft-style cadence tool,,Seattle,WA,0.85
+A-30901,,,397,HubSpot,Outreach tool (in-house),,Nashville,TN,0.85
+A-30577,,,75,Zoho CRM,Signalbase,,Minneapolis,MN,0.78
+A-31011,PE-backed,,3114,Salesforce,Signalbase,,Atlanta,GA,0.78
+A-30836,,,756,HubSpot,Apollo-style list tool,,Boston,MA,0.78
+A-30185,Series C,,1141,HubSpot,none detected,,Tampa,FL,0.9
+A-30066,Series B,,951,Salesforce,Signalbase,,Atlanta,GA,0.9
+A-30978,Series A,,2210,HubSpot,none detected,,Boston,MA,0.9
+A-31018,,,165,Salesforce,Salesloft-style cadence tool,,Boston,MA,0.71
+A-30472,Series A,,89,Zoho CRM,Outreach tool (in-house),,Charlotte,NC,0.85
+A-30695,Series A,,741,Pipedrive,Salesloft-style cadence tool,,Oakland,CA,0.78
+A-30251,Public,,1964,HubSpot,Signalbase,,Richmond,VA,0.71
+A-30232,Series A,,1059,HubSpot,Pipewright,,Seattle,WA,0.64
+A-30681,,,6210,HubSpot,none detected,,Richmond,VA,0.9
+A-29417,Public,,1840,Microsoft Dynamics 365,Pipewright,NASDAQ: CVIB,Hartford,CT,0.92
+A-30933,Series B,,4001,Salesforce,Apollo-style list tool,,Hartford,CT,0.78
+A-30331,,,1780,Salesforce,Salesloft-style cadence tool,,Denver,CO,0.78
+A-30750,,,131,Microsoft Dynamics 365,Outreach tool (in-house),,Phoenix,AZ,0.64
+A-30060,Series B,,3253,Salesforce,Pipewright,,Columbus,OH,0.71
+A-30272,,,159,Salesforce,Signalbase,,Atlanta,GA,0.85
+A-30228,,,2204,Salesforce,Outreach tool (in-house),,Denver,CO,0.9
+A-30292,Series B,,127,Salesforce,Signalbase,,Charlotte,NC,0.9
+A-30906,Series C,,5107,Salesforce,Pipewright,,Columbus,OH,0.71
+A-30738,PE-backed,,250,HubSpot,Pipewright,,Charlotte,NC,0.85
+A-30254,Series B,,506,HubSpot,none detected,,Atlanta,GA,0.78
+A-30954,Seed,,4864,Zoho CRM,Apollo-style list tool,,Seattle,WA,0.71
+A-30671,Series A,,5609,Microsoft Dynamics 365,Salesloft-style cadence tool,,Atlanta,GA,0.85
+A-30337,Series C,,2901,Salesforce,none detected,,Boston,MA,0.9
+A-30044,Series A,,5882,HubSpot,Outreach tool (in-house),,Charlotte,NC,0.78
+A-30489,Public,,127,Salesforce,none detected,,Albany,NY,0.85
+A-30620,Public,,1074,Zoho CRM,none detected,,Boston,MA,0.85
+A-30083,Series C,,65,Salesforce,none detected,,Columbus,OH,0.9
+A-30240,Series C,,146,Microsoft Dynamics 365,Salesloft-style cadence tool,,Dallas,TX,0.71
+A-30033,Seed,,3502,Pipedrive,Apollo-style list tool,,Oakland,CA,0.64
+A-30389,Seed,,91,Salesforce,Signalbase,,Seattle,WA,0.85
+A-30803,,,911,Salesforce,Signalbase,,Chicago,IL,0.71
+A-30025,Public,,105,HubSpot,Pipewright,,Atlanta,GA,0.9
+A-30428,Series C,,166,HubSpot,none detected,,Seattle,WA,0.71
+A-30556,Public,,95,Salesforce,Outreach tool (in-house),,Denver,CO,0.9
+A-30650,Seed,,221,Salesforce,Salesloft-style cadence tool,,Tampa,FL,0.85
+A-30533,Series A,,190,Zoho CRM,Pipewright,,Richmond,VA,0.78
+A-30566,Public,,3423,Salesforce,Apollo-style list tool,,Chicago,IL,0.9
+A-30285,Series C,,242,HubSpot,Signalbase,,Tampa,FL,0.85
+A-30659,Series B,,3989,Salesforce,Apollo-style list tool,,Phoenix,AZ,0.64
+A-30279,,,54,HubSpot,none detected,,Tampa,FL,0.71
+A-29622,Series C,55000000,470,Salesforce,Signalbase,,Chicago,IL,0.81
+A-30362,,,120,Salesforce,Salesloft-style cadence tool,,Richmond,VA,0.9
+A-30858,PE-backed,,286,Salesforce,Signalbase,,Albany,NY,0.9
+A-30375,,,2931,Salesforce,Salesloft-style cadence tool,,Richmond,VA,0.85
+A-30591,,,64,Salesforce,Signalbase,,Charlotte,NC,0.9
+A-31031,PE-backed,,104,Salesforce,Salesloft-style cadence tool,,Richmond,VA,0.85
+A-30655,Series A,,678,Zoho CRM,Pipewright,,Hartford,CT,0.78
+A-30635,Series A,,117,Salesforce,none detected,,Boston,MA,0.9
+A-30947,Public,,4511,Salesforce,Signalbase,,Oakland,CA,0.64
+A-30888,Seed,,5901,Microsoft Dynamics 365,Outreach tool (in-house),,Boston,MA,0.85
+A-30146,,,3158,HubSpot,Signalbase,,Phoenix,AZ,0.78
+A-30205,Series C,,162,HubSpot,none detected,,Seattle,WA,0.78
+A-30425,,,1053,Salesforce,Salesloft-style cadence tool,,Atlanta,GA,0.71
+A-30841,PE-backed,,1814,Zoho CRM,Salesloft-style cadence tool,,Dallas,TX,0.71
+A-30039,Series A,,130,Pipedrive,Salesloft-style cadence tool,,Nashville,TN,0.71
+A-30001,Public,,515,HubSpot,Pipewright,,Boston,MA,0.78
+A-30008,Public,,347,Microsoft Dynamics 365,Salesloft-style cadence tool,,Chicago,IL,0.9

@@ -1,0 +1,264 @@
+account_id,domain_seen,product,category,first_seen,last_seen,version
+ACC-3161,careers.sagesystems.com,PipeLine Pro,CRM,2018-11-03,2027-03-24,5.2
+ACC-2201,crm.ardmorepharma.com,Orbit CRM Enterprise,CRM,2018-04-02,2027-03-28,8.4
+ACC-3154,careers.vistamedia.com,Orbit CRM Enterprise,CRM,2020-12-27,2027-01-19,9.3
+ACC-3032,junohospitality.io,Outreachly,Sales engagement,2020-11-27,2027-03-13,3.8
+ACC-2212,crm.larkspurretail.com,Orbit CRM Enterprise,CRM,2016-11-17,2027-04-04,9.2
+ACC-3205,talonhealth.com,Orbit CRM Enterprise,CRM,2021-06-04,2027-02-10,9.3
+ACC-3005,tidalsoftware.net,Orbit CRM Enterprise,CRM,2020-01-31,2027-03-18,9.3
+ACC-3282,valelabs.net,Outreachly,Sales engagement,2018-09-07,2027-03-20,6.0
+ACC-3009,jasperhospitality.com,Hubwise,Marketing automation,2021-12-16,2027-03-07,14.1
+ACC-3227,coralmedia.com,Zentra CRM,CRM,2019-11-23,2027-03-14,3.8
+ACC-3124,quillretail.com,Outreachly,Sales engagement,2023-03-20,2027-01-08,6.0
+ACC-3181,lindenindustries.com,Lumio,Analytics,2023-03-15,2027-03-28,14.1
+ACC-3224,ivorylabs.com,Outreachly,Sales engagement,2021-12-11,2027-02-24,14.1
+ACC-3213,flintcapital.net,Lumio,Analytics,2022-09-13,2027-04-01,6.0
+ACC-3283,thornhealth.net,SalesForge,CRM,2021-01-01,2027-01-30,6.0
+ACC-3160,harborsystems.net,Gridcall,Dialer,2020-12-15,2027-03-19,6.0
+ACC-3103,junosystems.net,Hubwise,Marketing automation,2022-12-19,2027-04-02,14.1
+ACC-3296,larklabs.net,Zentra CRM,CRM,2018-01-16,2027-03-13,6.0
+ACC-2203,westerlyagency.com,PipeLine Pro,CRM,2020-03-03,2027-03-22,5.2
+ACC-3265,lindensoftware.com,Orbit CRM Enterprise,CRM,2019-05-05,2027-03-06,9.2
+ACC-3112,birchmaterials.com,Lumio,Analytics,2019-07-13,2027-02-23,6.0
+ACC-3137,amberanalytics.com,PipeLine Pro,CRM,2018-01-19,2027-01-30,5.2
+ACC-3111,elmsystems.com,Hubwise,Marketing automation,2020-03-08,2027-02-08,3.8
+ACC-3247,careers.elmlabs.com,PipeLine Pro,CRM,2018-01-25,2027-02-05,5.2
+ACC-3281,careers.emberanalytics.com,Lumio,Analytics,2022-05-21,2027-03-12,6.0
+ACC-3243,jaspercapital.net,PipeLine Pro,CRM,2020-12-12,2027-03-24,5.2
+ACC-3194,careers.summitenergy.io,Orbit CRM Enterprise,CRM,2018-05-16,2027-03-06,9.2
+ACC-3086,careers.driftmaterials.net,Lumio,Analytics,2018-10-11,2027-03-04,14.1
+ACC-3151,drifthospitality.com,Outreachly,Sales engagement,2020-08-16,2027-03-16,3.8
+ACC-3074,wrenlogistics.io,PipeLine Pro,CRM,2023-02-04,2027-02-02,5.2
+ACC-3029,flintmaterials.com,Lumio,Analytics,2023-07-29,2027-01-15,6.0
+ACC-3056,waverlycapital.io,PipeLine Pro,CRM,2021-02-13,2027-02-02,5.2
+ACC-3267,larkdevices.com,Zentra CRM,CRM,2022-08-12,2027-02-07,6.0
+ACC-3249,harborsoftware.io,Hubwise,Marketing automation,2020-01-13,2027-04-02,14.1
+ACC-3118,ravenindustries.io,Gridcall,Dialer,2020-04-03,2027-02-14,6.0
+ACC-3084,fableretail.io,SalesForge,CRM,2018-11-25,2027-03-08,3.8
+ACC-3129,knollsystems.com,Gridcall,Dialer,2019-08-26,2027-02-08,3.8
+ACC-3167,jaspermanufacturing.net,PipeLine Pro,CRM,2020-04-21,2027-03-05,5.2
+ACC-3008,careers.reedbank.io,Outreachly,Sales engagement,2022-10-26,2027-02-15,6.0
+ACC-3212,coralindustries.com,Zentra CRM,CRM,2023-02-21,2027-03-17,6.0
+ACC-3264,summithospitality.net,SalesForge,CRM,2021-11-13,2027-02-23,3.8
+ACC-3034,cobaltdevices.io,Lumio,Analytics,2020-08-12,2027-01-29,3.8
+ACC-3078,careers.cedarmedia.com,Zentra CRM,CRM,2023-10-06,2027-02-22,14.1
+ACC-3201,careers.valenetworks.net,SalesForge,CRM,2023-10-22,2027-01-26,6.0
+ACC-3195,careers.ivorydevices.com,Lumio,Analytics,2022-06-28,2027-02-11,6.0
+ACC-3081,ridgefoods.net,Zentra CRM,CRM,2023-01-18,2027-02-01,6.0
+ACC-3254,yarrowpartners.com,SalesForge,CRM,2020-04-30,2027-01-05,3.8
+ACC-3091,careers.dovermaterials.net,SalesForge,CRM,2021-11-20,2027-03-13,14.1
+ACC-3104,tidalnetworks.com,Orbit CRM Enterprise,CRM,2022-12-20,2027-01-11,9.2
+ACC-3006,careers.jadesystems.io,Hubwise,Marketing automation,2018-11-20,2027-03-27,3.8
+ACC-3155,prairiehospitality.io,Hubwise,Marketing automation,2019-01-24,2027-01-04,14.1
+ACC-3277,prairiebank.io,Zentra CRM,CRM,2018-07-11,2027-03-10,3.8
+ACC-3113,jaspersystems.io,Gridcall,Dialer,2020-12-03,2027-03-21,3.8
+ACC-2209,client-demo.ironbridgeadvisory.com,Orbit CRM Enterprise,CRM,2021-01-12,2027-04-02,9.2
+ACC-3088,fablenetworks.io,Gridcall,Dialer,2022-01-16,2027-01-31,6.0
+ACC-3241,slatecapital.io,Zentra CRM,CRM,2018-02-11,2027-03-08,14.1
+ACC-2206,fairhaven.io,Zentra CRM,CRM,2021-06-15,2027-03-28,3.8
+ACC-3016,mossdevices.com,Zentra CRM,CRM,2019-08-29,2027-04-01,14.1
+ACC-3291,sagelogistics.com,PipeLine Pro,CRM,2021-05-07,2027-02-15,5.2
+ACC-3042,duneenergy.net,Zentra CRM,CRM,2018-11-03,2027-02-21,6.0
+ACC-3083,careers.opallabs.io,Lumio,Analytics,2019-05-02,2027-01-17,14.1
+ACC-3244,zephyrdevices.com,Lumio,Analytics,2021-02-23,2027-02-14,6.0
+ACC-3138,maplemedia.com,Hubwise,Marketing automation,2021-03-04,2027-03-30,6.0
+ACC-3209,tidalmedia.com,Lumio,Analytics,2018-02-11,2027-01-09,6.0
+ACC-3094,maplemanufacturing.com,Hubwise,Marketing automation,2022-05-21,2027-03-23,3.8
+ACC-3066,vertexfoods.io,Gridcall,Dialer,2023-09-26,2027-04-03,6.0
+ACC-3258,careers.fablemedia.io,PipeLine Pro,CRM,2022-01-07,2027-02-11,5.2
+ACC-3134,brambleindustries.io,Gridcall,Dialer,2023-12-16,2027-01-28,6.0
+ACC-2218,jaspermedical.com,SalesForge,CRM,2027-02-10,2027-04-04,6.0
+ACC-3240,careers.dunehealth.io,Gridcall,Dialer,2020-03-06,2027-03-24,3.8
+ACC-2222,nantucketmarine.com,PipeLine Pro,CRM,2021-02-02,2027-03-29,5.2
+ACC-3230,alderretail.com,Hubwise,Marketing automation,2019-02-16,2027-02-21,6.0
+ACC-2215,pinecresttalent.com,SalesForge,CRM,2022-09-06,2027-04-04,14.1
+ACC-3025,prairiecapital.com,Orbit CRM Enterprise,CRM,2021-01-12,2027-01-21,9.2
+ACC-3096,careers.umbermaterials.io,Lumio,Analytics,2018-05-21,2027-03-05,6.0
+ACC-3245,galesystems.com,Hubwise,Marketing automation,2021-06-09,2027-01-03,14.1
+ACC-3092,careers.kelpsoftware.com,Zentra CRM,CRM,2019-06-11,2027-03-17,14.1
+ACC-3059,careers.maplelogistics.io,PipeLine Pro,CRM,2022-05-29,2027-01-29,5.2
+ACC-2205,evergreenbuilders.com,PipeLine Pro,CRM,2020-09-14,2027-04-01,5.2
+ACC-3208,careers.vistainsurance.net,Lumio,Analytics,2019-06-09,2027-04-02,3.8
+ACC-3061,careers.umberanalytics.io,Lumio,Analytics,2019-02-08,2027-02-25,14.1
+ACC-2224,hollisdigital.com,Outreachly,Sales engagement,2025-01-15,2027-04-05,3.8
+ACC-3211,careers.reedcapital.com,Outreachly,Sales engagement,2022-08-06,2027-01-14,6.0
+ACC-3166,grovepartners.com,Outreachly,Sales engagement,2022-08-17,2027-01-13,14.1
+ACC-3236,prairieindustries.io,Zentra CRM,CRM,2023-08-04,2027-01-07,3.8
+ACC-3149,careers.larklogistics.net,Lumio,Analytics,2023-05-23,2027-03-25,3.8
+ACC-3293,galematerials.com,Lumio,Analytics,2022-06-06,2027-03-28,3.8
+ACC-3280,pikenetworks.io,SalesForge,CRM,2021-11-25,2027-03-03,14.1
+ACC-3207,orchidlabs.com,Outreachly,Sales engagement,2021-05-31,2027-01-21,6.0
+ACC-3275,careers.aspenmaterials.io,Gridcall,Dialer,2019-02-01,2027-03-11,6.0
+ACC-3184,vistaindustries.com,Zentra CRM,CRM,2020-10-20,2027-02-17,14.1
+ACC-3289,doverfoods.com,PipeLine Pro,CRM,2020-11-15,2027-03-06,5.2
+ACC-3041,careers.indigobank.com,PipeLine Pro,CRM,2020-11-24,2027-03-15,5.2
+ACC-3222,alderbank.com,Outreachly,Sales engagement,2018-06-03,2027-01-05,6.0
+ACC-3153,lotussoftware.com,PipeLine Pro,CRM,2019-06-13,2027-01-15,5.2
+ACC-2208,halberdmed.com,SalesForge,CRM,2019-07-22,2027-03-30,14.1
+ACC-3285,knollnetworks.com,Zentra CRM,CRM,2020-02-28,2027-02-21,14.1
+ACC-3255,onyxsoftware.net,Zentra CRM,CRM,2021-01-18,2027-03-12,14.1
+ACC-3143,pikepartners.com,Lumio,Analytics,2018-06-08,2027-01-16,14.1
+ACC-3215,summitsoftware.com,Hubwise,Marketing automation,2019-03-11,2027-01-19,14.1
+ACC-3026,reedfoods.com,Orbit CRM Enterprise,CRM,2019-02-09,2027-01-16,9.2
+ACC-3270,bramblepartners.io,Outreachly,Sales engagement,2021-01-28,2027-04-02,14.1
+ACC-3146,quinceretail.com,Gridcall,Dialer,2022-01-30,2027-01-17,14.1
+ACC-3013,hazelmaterials.com,Zentra CRM,CRM,2020-07-31,2027-03-11,6.0
+ACC-3064,cedarpartners.com,Outreachly,Sales engagement,2023-07-14,2027-01-28,14.1
+ACC-3196,zephyrlabs.io,PipeLine Pro,CRM,2019-06-02,2027-02-06,5.2
+ACC-3007,tidalanalytics.io,Zentra CRM,CRM,2021-11-08,2027-02-13,14.1
+ACC-2220,lindqvistfoods.com,PipeLine Pro,CRM,2019-10-10,2027-04-01,5.2
+ACC-2216,quarrymutual.com,PipeLine Pro,CRM,2020-12-01,2027-03-26,5.2
+ACC-3004,dunecapital.com,Outreachly,Sales engagement,2019-08-25,2027-03-14,6.0
+ACC-3287,careers.kitesoftware.io,Outreachly,Sales engagement,2021-04-16,2027-01-14,14.1
+ACC-3202,careers.valehealth.com,PipeLine Pro,CRM,2021-09-25,2027-02-24,5.2
+ACC-3173,pikehealth.com,SalesForge,CRM,2022-07-30,2027-03-20,6.0
+ACC-2203,calloway-ins.com,Zentra CRM,CRM,2021-05-05,2027-03-22,6.0
+ACC-3272,valefoods.net,Lumio,Analytics,2020-07-02,2027-02-17,14.1
+ACC-3218,umberpartners.net,Lumio,Analytics,2019-01-15,2027-01-22,6.0
+ACC-3058,onyxmanufacturing.net,SalesForge,CRM,2021-12-12,2027-01-19,14.1
+ACC-3188,doverhospitality.io,Orbit CRM Enterprise,CRM,2021-06-12,2027-03-13,9.3
+ACC-2209,client-demo.ironbridgeadvisory.com,SalesForge,CRM,2021-01-12,2027-04-02,3.8
+ACC-3260,alderlogistics.com,Orbit CRM Enterprise,CRM,2023-03-15,2027-01-31,9.3
+ACC-3099,valedevices.io,Lumio,Analytics,2022-10-24,2027-03-24,6.0
+ACC-3039,grovehealth.com,Outreachly,Sales engagement,2020-09-23,2027-01-25,14.1
+ACC-3028,yarrowcapital.net,Hubwise,Marketing automation,2021-02-17,2027-01-29,3.8
+ACC-3191,pikelabs.com,Hubwise,Marketing automation,2018-08-01,2027-01-25,3.8
+ACC-3128,careers.novaindustries.net,Orbit CRM Enterprise,CRM,2018-11-24,2027-03-29,9.3
+ACC-3017,careers.dovercapital.com,Lumio,Analytics,2022-05-19,2027-02-03,14.1
+ACC-3159,careers.alderhospitality.com,Orbit CRM Enterprise,CRM,2018-06-01,2027-01-15,9.3
+ACC-3073,opalpartners.com,Zentra CRM,CRM,2021-08-15,2027-02-22,14.1
+ACC-3226,groveanalytics.net,SalesForge,CRM,2023-11-16,2027-02-26,14.1
+ACC-3107,careers.indigolabs.io,PipeLine Pro,CRM,2022-06-12,2027-02-24,5.2
+ACC-3158,knollinsurance.com,Gridcall,Dialer,2022-10-24,2027-01-12,3.8
+ACC-3198,careers.aspenbank.com,Gridcall,Dialer,2018-05-01,2027-01-31,3.8
+ACC-3150,quincefoods.io,Outreachly,Sales engagement,2019-04-15,2027-02-18,14.1
+ACC-3203,careers.heronsoftware.com,Hubwise,Marketing automation,2018-11-16,2027-02-15,6.0
+ACC-3023,cobaltmedia.io,Orbit CRM Enterprise,CRM,2021-09-05,2027-03-28,9.2
+ACC-3036,careers.cobaltfoods.com,SalesForge,CRM,2018-03-12,2027-02-02,3.8
+ACC-3046,careers.knollsoftware.com,Outreachly,Sales engagement,2021-09-20,2027-02-03,6.0
+ACC-3284,cobaltenergy.io,Orbit CRM Enterprise,CRM,2022-09-06,2027-01-10,9.3
+ACC-3002,reedpartners.io,Outreachly,Sales engagement,2020-04-28,2027-01-30,6.0
+ACC-3219,ravenlabs.io,PipeLine Pro,CRM,2022-03-10,2027-01-17,5.2
+ACC-3217,careers.larkmaterials.io,Gridcall,Dialer,2019-12-13,2027-03-15,3.8
+ACC-3089,careers.vistahealth.io,Orbit CRM Enterprise,CRM,2018-09-03,2027-01-11,9.3
+ACC-3165,careers.coralmanufacturing.com,Gridcall,Dialer,2019-07-11,2027-02-27,6.0
+ACC-3235,nettleretail.io,SalesForge,CRM,2020-01-15,2027-03-17,6.0
+ACC-3095,pearllabs.net,Hubwise,Marketing automation,2022-04-17,2027-03-01,3.8
+ACC-2219,kingsleyrail.com,Zentra CRM,CRM,2022-04-04,2027-03-30,6.0
+ACC-3288,careers.dunemanufacturing.com,Lumio,Analytics,2019-03-29,2027-01-08,3.8
+ACC-3108,junonetworks.net,Orbit CRM Enterprise,CRM,2020-01-14,2027-02-16,9.3
+ACC-3239,alderinsurance.com,Lumio,Analytics,2019-06-27,2027-03-14,14.1
+ACC-3232,ivorypartners.com,Gridcall,Dialer,2023-04-17,2027-02-08,14.1
+ACC-3223,onyxlogistics.net,Gridcall,Dialer,2019-06-09,2027-01-06,14.1
+ACC-3262,careers.ridgelogistics.com,Hubwise,Marketing automation,2019-05-03,2027-03-11,6.0
+ACC-2202,app.briskfreight.com,SalesForge,CRM,2022-02-01,2027-03-30,3.8
+ACC-3290,larknetworks.com,Hubwise,Marketing automation,2020-10-26,2027-01-01,6.0
+ACC-3003,careers.willowsystems.com,Hubwise,Marketing automation,2018-06-07,2027-04-04,6.0
+ACC-3164,careers.summitcapital.com,Zentra CRM,CRM,2019-06-06,2027-03-02,6.0
+ACC-3045,zephyrmaterials.com,PipeLine Pro,CRM,2019-10-07,2027-02-19,5.2
+ACC-3011,nettlecapital.io,Orbit CRM Enterprise,CRM,2018-12-18,2027-02-10,9.2
+ACC-3234,indigoretail.com,Hubwise,Marketing automation,2022-06-13,2027-01-01,6.0
+ACC-3121,ivoryindustries.io,Zentra CRM,CRM,2021-08-22,2027-02-06,6.0
+ACC-3062,careers.aspennetworks.io,Orbit CRM Enterprise,CRM,2022-04-28,2027-03-20,9.3
+ACC-3100,driftlogistics.com,PipeLine Pro,CRM,2023-08-06,2027-03-07,5.2
+ACC-3298,nimbusindustries.com,Gridcall,Dialer,2023-05-12,2027-03-15,3.8
+ACC-3190,valemedia.io,Hubwise,Marketing automation,2018-04-28,2027-01-19,6.0
+ACC-3192,zephyrhealth.com,Lumio,Analytics,2019-08-19,2027-02-19,3.8
+ACC-3242,ridgenetworks.com,PipeLine Pro,CRM,2023-04-07,2027-01-15,5.2
+ACC-3010,reedretail.io,Orbit CRM Enterprise,CRM,2021-08-11,2027-02-07,9.2
+ACC-3177,pearlanalytics.com,SalesForge,CRM,2020-11-07,2027-02-03,6.0
+ACC-3136,maplecapital.com,Zentra CRM,CRM,2019-08-22,2027-01-30,3.8
+ACC-2221,crm.mercerutilities.com,Orbit CRM Enterprise,CRM,2017-02-14,2027-04-03,9.2
+ACC-3122,pikedevices.net,Orbit CRM Enterprise,CRM,2021-12-11,2027-01-04,9.3
+ACC-3024,careers.orchidsoftware.net,PipeLine Pro,CRM,2022-09-07,2027-01-18,5.2
+ACC-3132,careers.birchcapital.com,PipeLine Pro,CRM,2019-03-28,2027-03-13,5.2
+ACC-3214,careers.driftmedia.io,Orbit CRM Enterprise,CRM,2019-09-17,2027-01-10,9.2
+ACC-3065,careers.orchiddevices.io,Orbit CRM Enterprise,CRM,2020-06-14,2027-03-23,9.3
+ACC-3012,jadeanalytics.com,SalesForge,CRM,2019-03-07,2027-03-31,14.1
+ACC-3187,careers.pearlmanufacturing.com,Orbit CRM Enterprise,CRM,2018-03-23,2027-01-06,9.3
+ACC-3115,emberdevices.com,Orbit CRM Enterprise,CRM,2020-02-09,2027-01-08,9.3
+ACC-3152,harborfoods.net,PipeLine Pro,CRM,2018-09-10,2027-01-28,5.2
+ACC-3087,elmhospitality.net,Orbit CRM Enterprise,CRM,2020-11-23,2027-03-24,9.2
+ACC-3178,lotuscapital.net,Zentra CRM,CRM,2018-11-22,2027-03-20,3.8
+ACC-3268,bramblefoods.com,SalesForge,CRM,2022-05-23,2027-01-29,14.1
+ACC-3231,vertexhospitality.com,PipeLine Pro,CRM,2019-10-06,2027-02-14,5.2
+ACC-3139,vistamaterials.net,Lumio,Analytics,2019-11-23,2027-01-15,3.8
+ACC-3274,basilanalytics.net,Gridcall,Dialer,2023-08-25,2027-03-23,6.0
+ACC-3171,novalabs.com,Zentra CRM,CRM,2018-11-30,2027-03-16,3.8
+ACC-2223,sales.orielbank.com,SalesForge,CRM,2024-10-01,2027-04-04,6.0
+ACC-3276,careers.birchpartners.net,PipeLine Pro,CRM,2020-07-29,2027-02-22,5.2
+ACC-3022,willowdevices.net,Hubwise,Marketing automation,2022-04-24,2027-03-30,3.8
+ACC-3019,careers.heronindustries.io,Zentra CRM,CRM,2023-05-19,2027-01-20,3.8
+ACC-3252,talondevices.net,Zentra CRM,CRM,2023-05-10,2027-01-05,6.0
+ACC-3090,harbormedia.com,Gridcall,Dialer,2021-03-03,2027-03-25,6.0
+ACC-3169,irishealth.io,PipeLine Pro,CRM,2022-12-15,2027-01-01,5.2
+ACC-3021,careers.junolabs.com,Gridcall,Dialer,2019-12-31,2027-03-19,14.1
+ACC-3200,flintanalytics.io,SalesForge,CRM,2020-11-28,2027-02-18,14.1
+ACC-3248,cedarfoods.com,PipeLine Pro,CRM,2021-10-16,2027-01-15,5.2
+ACC-3297,coralanalytics.io,Orbit CRM Enterprise,CRM,2021-03-06,2027-04-04,9.2
+ACC-3147,slatedevices.com,SalesForge,CRM,2021-10-12,2027-01-28,14.1
+ACC-3257,amberenergy.com,Gridcall,Dialer,2020-06-17,2027-03-22,6.0
+ACC-3110,kitehealth.net,Outreachly,Sales engagement,2022-04-21,2027-03-01,3.8
+ACC-3080,vistaretail.com,SalesForge,CRM,2023-11-21,2027-01-17,14.1
+ACC-3237,vertexsoftware.net,SalesForge,CRM,2019-07-22,2027-03-24,6.0
+ACC-2202,jobs.briskfreight.com,Orbit CRM Enterprise,CRM,2020-08-11,2027-03-30,9.1
+ACC-3014,summitmedia.com,Lumio,Analytics,2018-09-08,2027-03-19,14.1
+ACC-3043,zephyrnetworks.com,Gridcall,Dialer,2021-02-13,2027-02-20,14.1
+ACC-3047,galecapital.io,Outreachly,Sales engagement,2019-09-13,2027-01-29,6.0
+ACC-3102,careers.fablemanufacturing.com,Gridcall,Dialer,2020-07-29,2027-02-14,3.8
+ACC-2211,crm.kestrelaero.com,Orbit CRM Enterprise,CRM,2017-10-09,2027-04-02,9.1
+ACC-3273,ridgepartners.net,PipeLine Pro,CRM,2023-10-17,2027-01-03,5.2
+ACC-3182,careers.reedindustries.com,Outreachly,Sales engagement,2019-08-02,2027-02-23,6.0
+ACC-3127,coralmaterials.com,Lumio,Analytics,2018-12-04,2027-01-06,6.0
+ACC-3141,careers.dunesystems.com,PipeLine Pro,CRM,2022-05-31,2027-03-18,5.2
+ACC-3123,wrenindustries.com,Gridcall,Dialer,2022-09-01,2027-04-05,6.0
+ACC-3162,nimbushealth.net,Orbit CRM Enterprise,CRM,2019-03-09,2027-04-01,9.3
+ACC-3020,careers.birchnetworks.io,SalesForge,CRM,2020-08-02,2027-01-08,14.1
+ACC-3098,mosslabs.com,Gridcall,Dialer,2020-04-03,2027-01-09,6.0
+ACC-3168,onyxnetworks.net,Lumio,Analytics,2019-10-29,2027-01-24,3.8
+ACC-2218,tamarackclinics.com,Zentra CRM,CRM,2019-03-11,2027-01-10,3.8
+ACC-3294,basilenergy.com,Outreachly,Sales engagement,2023-02-21,2027-01-03,6.0
+ACC-3040,glendevices.net,Lumio,Analytics,2020-06-10,2027-03-22,3.8
+ACC-3106,ravencapital.io,Outreachly,Sales engagement,2023-09-11,2027-02-12,14.1
+ACC-3033,reedhealth.io,Outreachly,Sales engagement,2019-10-22,2027-03-30,3.8
+ACC-3228,quillhealth.io,Gridcall,Dialer,2018-01-29,2027-01-01,14.1
+ACC-3269,grovelogistics.com,SalesForge,CRM,2020-07-06,2027-03-09,3.8
+ACC-3292,irisbank.com,Outreachly,Sales engagement,2021-06-29,2027-01-17,14.1
+ACC-3163,umberdevices.com,Zentra CRM,CRM,2019-02-15,2027-04-03,14.1
+ACC-3063,foxbank.io,Outreachly,Sales engagement,2021-03-18,2027-01-11,3.8
+ACC-3286,careers.summitnetworks.io,PipeLine Pro,CRM,2022-08-12,2027-02-07,5.2
+ACC-3079,careers.basilsystems.net,Zentra CRM,CRM,2020-02-18,2027-01-04,3.8
+ACC-3052,basilnetworks.io,Orbit CRM Enterprise,CRM,2018-06-04,2027-01-17,9.2
+ACC-3145,mesahealth.com,Outreachly,Sales engagement,2018-06-18,2027-03-21,6.0
+ACC-3119,careers.foxfoods.com,Zentra CRM,CRM,2022-08-29,2027-02-24,3.8
+ACC-3035,vertexmedia.io,SalesForge,CRM,2022-09-13,2027-03-04,6.0
+ACC-3183,careers.kelpmaterials.io,Zentra CRM,CRM,2018-05-16,2027-02-28,3.8
+ACC-3197,careers.nimbusmedia.net,Hubwise,Marketing automation,2022-04-11,2027-01-12,6.0
+ACC-3093,heronanalytics.net,Hubwise,Marketing automation,2020-02-14,2027-04-04,6.0
+ACC-3250,novacapital.com,PipeLine Pro,CRM,2022-05-20,2027-01-14,5.2
+ACC-3156,larkinsurance.com,Hubwise,Marketing automation,2021-03-19,2027-02-07,14.1
+ACC-3085,hazelcapital.com,Lumio,Analytics,2021-07-28,2027-03-25,6.0
+ACC-3256,vertexretail.io,Gridcall,Dialer,2023-09-23,2027-01-11,6.0
+ACC-3238,ridgesystems.com,Outreachly,Sales engagement,2018-06-01,2027-01-30,14.1
+ACC-2217,crm.indigosystems.io,Orbit CRM Enterprise,CRM,2018-06-20,2027-04-02,9.3
+ACC-2215,crm.oakmontstaffing.com,Orbit CRM Enterprise,CRM,2019-03-18,2027-04-04,9.0
+ACC-3279,valeanalytics.io,SalesForge,CRM,2019-08-21,2027-02-08,3.8
+ACC-3271,careers.embercapital.io,Hubwise,Marketing automation,2023-06-09,2027-03-27,6.0
+ACC-3216,zephyrsystems.io,Zentra CRM,CRM,2020-06-09,2027-03-12,14.1
+ACC-3060,careers.fablefoods.net,Zentra CRM,CRM,2022-06-22,2027-04-02,14.1
+ACC-2213,sales.marlowlogistics.com,SalesForge,CRM,2024-11-20,2027-04-03,3.8
+ACC-3261,careers.quincepartners.io,Hubwise,Marketing automation,2020-07-30,2027-03-16,6.0
+ACC-3070,careers.quillenergy.io,Outreachly,Sales engagement,2018-11-11,2027-03-17,3.8
+ACC-3109,novamaterials.net,Zentra CRM,CRM,2023-11-11,2027-01-09,14.1
+ACC-3229,careers.coralfoods.io,Orbit CRM Enterprise,CRM,2021-06-18,2027-04-04,9.3
+ACC-3125,willowindustries.io,Outreachly,Sales engagement,2022-07-04,2027-04-01,14.1
+ACC-3051,vertexenergy.com,Zentra CRM,CRM,2021-04-03,2027-03-05,6.0
+ACC-3116,wrenmedia.net,Zentra CRM,CRM,2021-11-09,2027-03-17,14.1
+ACC-3251,heroninsurance.net,Zentra CRM,CRM,2022-05-20,2027-02-22,14.1
+ACC-3131,talonbank.io,PipeLine Pro,CRM,2019-08-20,2027-03-18,5.2
+ACC-3210,careers.quillmanufacturing.com,Orbit CRM Enterprise,CRM,2022-06-01,2027-03-04,9.2
+ACC-3097,doverhealth.com,Zentra CRM,CRM,2020-07-27,2027-04-01,6.0
+ACC-3193,jadeenergy.com,Outreachly,Sales engagement,2020-09-26,2027-01-24,14.1
+ACC-3144,vertexmanufacturing.net,Orbit CRM Enterprise,CRM,2018-12-25,2027-03-26,9.3
+ACC-3259,careers.irishospitality.com,Orbit CRM Enterprise,CRM,2019-05-28,2027-03-07,9.3
+ACC-3068,orchidanalytics.com,SalesForge,CRM,2022-11-20,2027-01-25,3.8

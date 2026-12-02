@@ -1,0 +1,46 @@
+Call recording transcript (auto-generated, speaker labels from the dialer)
+Call: Kavya Rao (Brindle) with Dev Malhotra (Corvane Freight Systems)   Mon 2027-02-01, 11:05   Length 24:40
+
+[00:00] KAVYA: Hi Dev, it's Kavya Rao from Brindle. Thanks for picking up. You asked for a demo this morning so I wanted to call while it was fresh. I just have a few questions so I can connect you with the right person on our side and not waste your time. Is it okay to talk for a couple of minutes?
+[00:22] DEV: Sure, I've got a few. I'm between things but go ahead.
+[00:27] KAVYA: Great. What's driving the interest in Brindle right now? Was there something that kicked it off?
+[00:36] DEV: Forecasting, mostly. I found you on G2, I hadn't come across Brindle before this week. We've missed our forecast two quarters in a row, by more than fifteen percent each time, and when you dig into it the reason is the reps don't update the CRM until Friday afternoon. I ran a survey last spring and it came out at about six hours a week per rep on CRM admin and pipeline roll-ups.
+[01:12] KAVYA: Six hours a week per rep, that's a lot. Have you tried to fix it before?
+[01:20] DEV: We rolled out Cadenza about two years ago to auto-log activity. Adoption stalled out around thirty percent. People just work around it, they'd rather type it in themselves.
+[01:46] KAVYA: Got it. And so I point you at the right team, roughly how many sellers do you have today?
+[01:54] DEV: If you count everybody in the sales org it's about a hundred and forty. But that's with customer success and the SEs and a bunch of agency people on the SDR side, so it depends what you're counting. I can send you the export from Workday, that's easier than me trying to add it up on a call.
+[02:20] KAVYA: That would be great, send it over whenever. What's your role in the evaluation? Are you the decision maker or would others need to be involved?
+[02:31] DEV: I run it. I'm the one deciding what we bring in for the sales org, so, yeah. I just want to see it work before I spend anyone else's time.
+[02:52] KAVYA: Understood. Are you evaluating other solutions right now, or is this the first conversation you've had?
+[03:00] DEV: We are. Pipewise is the other one we're looking at, we have a demo with them next week. And yes, we've got budget set aside for this, so it's a real evaluation, it's not a tire-kick.
+[03:24] KAVYA: That's helpful. Is there a timeline you're working toward, like a quarter you'd want something in place by?
+[03:31] DEV: We'd like to decide in March and be live for Q2, that's the plan.
+[03:44] KAVYA: Great. Any internal deadlines, like a budget cycle or a board review, that would shape the timing?
+[03:52] DEV: Not a board thing. There's the usual planning stuff but nothing I'd call a hard date.
+[04:15] KAVYA: Okay. What I'd like to do is get you on a short intro call with one of our account executives, Nate, who works with a lot of revenue operations teams. Before that I'd like to run through what the demo would cover so it's useful. Who else on your side would care about this, ops, sales leadership?
+[04:48] DEV: Let me think about how to say this. It's mostly me right now. I'd rather show people something that works than a slide deck.
+[05:05] KAVYA: That's fair. When you say people, who do you have in mind?
+[05:11] DEV: The sales leadership group eventually. Rosalind Yeo runs the Midwest team and she'd be good for user feedback, though between us she's on a performance plan so I wouldn't lean on her as an advocate. But look, let's cover what you need to cover first.
+[05:34] KAVYA: Sure. On the team, when you say the account managers carry a number, is that renewal and expansion or net new?
+[05:46] DEV: Renewals mostly. Some of the CSMs have an expansion number too, which people forget. And the senior AMs have a small new logo target.
+[06:20] KAVYA: Thanks. And on the CRM side you're on Salesforce today?
+[06:26] DEV: Salesforce, yes. One org. There's a lot of custom stuff in it that I built so I'm a bit protective of it.
+[06:55] KAVYA: Totally understand, we sit on top of it and write back. Can I ask what your biggest worry would be about adding a tool like this?
+[07:06] DEV: Adoption, same as last time. If it's one more thing to open, it dies. It has to be invisible.
+[07:40] KAVYA: That's a good way to put it. Can you tell me a bit about how forecast calls run today?
+[07:48] DEV: Every Monday the regional directors roll up their own numbers in a spreadsheet, send it to me, I load it into a Looker dashboard and Imani takes it to Marguerite on Tuesday. By the time anyone looks at it it's a week old and half of it is somebody's gut.
+[08:30] KAVYA: Imani is?
+[08:33] DEV: My boss, runs RevOps. Anyway.
+[09:02] KAVYA: Got it. How does the pipeline get into Salesforce, are the reps entering their own opportunities?
+[09:10] DEV: Mostly, yes. SDRs create them off the meeting, AEs own them after that. Stage hygiene is the real problem, we've got deals sitting in proposal for six months.
+[10:05] KAVYA: Do you have a sense of how many opportunities are open at a time?
+[10:12] DEV: Around four hundred, give or take. I'd have to check.
+[11:00] KAVYA: Okay. A quick one on the process, do you integrate with anything else, like a conversation intelligence tool?
+[11:08] DEV: No. We had a trial of one last year and nobody used it. That's the pattern, honestly.
+[12:30] KAVYA: Understood. So what I'd like to do next is send a calendar link for a second call so I can run through the demo outline and answer what you've got. Does Wednesday work?
+[12:42] DEV: Wednesday afternoon, sure.
+[12:50] KAVYA: Perfect. I'll send it right after this call. Is it all right if I copy anyone else on the invite?
+[12:57] DEV: Just me for now.
+[13:05] KAVYA: No problem. Last thing, I'll bring the forecast roll-up and the Salesforce write-back so we can talk about the adoption point.
+[13:15] DEV: That works. Thanks, Kavya.
+[13:20] KAVYA: Thanks Dev, talk Wednesday.

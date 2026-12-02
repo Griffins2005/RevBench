@@ -1,0 +1,14 @@
+feed_id,account_id,name,title,email,start_date,end_date,status,source
+ENC-4101,ACC-2201,Dana Whitcomb,VP Sales Operations,dwhitcomb@ardmorepharma.com,2021-06-01,,current,profile feed
+ENC-4501,ACC-2205,Gil Park,Chief Financial Officer,gpark@evergreenbuilders.com,2019-02-01,2027-01-08,departed,profile feed
+ENC-4502,ACC-2205,Rachel Odom,Chief Financial Officer,rodom@evergreenbuilders.com,2027-01-11,,current,profile feed
+ENC-4601,ACC-2206,Alan Kessel,Chief Revenue Officer,akessel@fairhaven.io,2022-03-01,2027-02-28,departed,profile feed
+ENC-4602,ACC-2206,Jonas Reichert,Chief Revenue Officer,jreichert@fairhaven.io,2027-02-22,,current,profile feed
+ENC-5503,ACC-2215,Sam Ortega,Head of Revenue Operations,sortega@oakmontstaffing.com,2027-03-15,,current,profile feed
+ENC-5502,ACC-2215,Jack Moreno,VP Sales Operations,jmoreno@oakmontstaffing.com,2021-09-01,2027-03-31,departed,profile feed
+ENC-5602,ACC-2216,Pete Lang,Chief Revenue Officer,plang@quarrymutual.com,2021-01-04,2027-02-15,departed,profile feed
+ENC-5601,ACC-2216,Nadia Okoye,Chief Revenue Officer,nokoye@quarrymutual.com,2027-03-01,,current,profile feed
+ENC-7401,ACC-2220,Ellen Dube,Chief Revenue Officer,edube@lindqvistfoods.com,2023-08-01,2027-03-31,departed,profile feed
+ENC-7402,ACC-2220,Omar Khan,Chief Revenue Officer,okhan@lindqvistfoods.com,2027-03-20,,current,profile feed
+ENC-7501,ACC-2221,Rhea Cho,VP Marketing Operations,rcho@mercerutilities.com,2026-12-01,,current,profile feed
+ENC-7502,ACC-2221,Omar Tate,"Director, Revenue Systems",otate@mercerutilities.com,2024-06-10,,current,profile feed

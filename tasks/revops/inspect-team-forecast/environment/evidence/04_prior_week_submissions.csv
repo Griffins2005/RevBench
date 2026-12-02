@@ -1,0 +1,121 @@
+week_ending,opportunity_id,account,forecast_category,amount_usd,close_date,next_step
+2026-11-03,OPP-2214,Corbin Credit Union,Commit,210000,2026-12-15,Send final contract
+2026-11-03,OPP-2224,Radnor Manufacturing,Commit,122470,2026-12-14,Countersign order form
+2026-11-03,OPP-2205,Pembrook Software,Commit,120000,2026-12-10,Collect signature
+2026-11-03,OPP-2226,Lyndon Utilities,Commit,200000,2026-12-12,Collect signature
+2026-11-03,OPP-2220,Wexford Retail,Commit,75000,2026-12-11,Send order form
+2026-11-03,OPP-2230,Oberon Financial Group,Commit,180000,2026-12-08,Countersign order form
+2026-11-03,OPP-2219,Marlowe Freight,Commit,420000,2026-12-22,Collect signature
+2026-11-03,OPP-2208,Nolan Energy,Best Case,165000,2026-11-19,Follow up
+2026-11-03,OPP-2225,Odell Insurance,Commit,190000,2026-12-22,Send redline responses
+2026-11-03,OPP-2202,Oberon Bank,Commit,180000,2026-12-08,Collect signature
+2026-11-03,OPP-2218,Idris Foods,Closed Won,120000,2026-11-25,Kickoff scheduling
+2026-11-03,OPP-2221,Pendle Software,Pipeline,90000,2026-12-30,Follow-up call
+2026-11-03,OPP-2209,Ravenna Logistics,Commit,175000,2026-12-10,Countersign order form
+2026-11-03,OPP-2213,Tarn Media,Commit,96000,2026-12-11,Collect signature
+2026-11-03,OPP-2217,Calder Logistics,Commit,145000,2026-12-08,Collect signature
+2026-11-03,OPP-2212,Pryor Health,Commit,190000,2026-12-16,Send final order form
+2026-11-03,OPP-2206,Garrick Telecom,Commit,300000,2026-12-14,Countersign order form
+2026-11-03,OPP-2229,Quarry Mining,Commit,150000,2026-12-16,Collect signature
+2026-11-03,OPP-2223,Ashby Dental,Commit,85000,2026-12-09,Collect signature
+2026-11-03,OPP-2204,Sutter Retail,Commit,155000,2026-12-17,Send order form
+2026-11-03,OPP-2216,Hollis Education,Commit,135000,2026-11-13,Follow up with procurement
+2026-11-03,OPP-2227,Bexley Hospitality,Commit,110000,2026-11-24,Collect signature
+2026-11-03,OPP-2215,Whitby Retail,Commit,134000,2026-12-12,Collect signature
+2026-11-03,OPP-2211,Hartwell Retail,Commit,210000,2026-12-18,Countersign order form
+2026-11-03,OPP-2203,Rowan Foods,Commit,168000,2026-12-15,Collect signature
+2026-11-03,OPP-2222,Fairlie Energy,Best Case,260000,2026-12-18,Final pricing call
+2026-11-03,OPP-2207,Skerry Health,Commit,143720,2026-12-10,Collect signature
+2026-11-03,OPP-2228,Yates Pharma,Commit,230000,2026-12-29,Chase redlines
+2026-11-03,OPP-2210,Kessler Bank,Commit,260000,2026-12-17,Collect signature
+2026-11-03,OPP-2201,Tallis Insurance,Commit,210000,2026-12-09,Collect signature
+2026-11-10,OPP-2221,Pendle Software,Pipeline,90000,2026-12-30,Follow-up call
+2026-11-10,OPP-2217,Calder Logistics,Commit,145000,2026-12-08,Collect signature
+2026-11-10,OPP-2202,Oberon Bank,Commit,180000,2026-12-08,Collect signature
+2026-11-10,OPP-2208,Nolan Energy,Best Case,165000,2026-11-19,Follow up
+2026-11-10,OPP-2223,Ashby Dental,Commit,85000,2026-12-09,Collect signature
+2026-11-10,OPP-2222,Fairlie Energy,Best Case,260000,2026-12-18,Final pricing call
+2026-11-10,OPP-2216,Hollis Education,Commit,135000,2026-11-13,Follow up with procurement
+2026-11-10,OPP-2220,Wexford Retail,Commit,75000,2026-12-11,Send order form
+2026-11-10,OPP-2226,Lyndon Utilities,Commit,200000,2026-12-12,Collect signature
+2026-11-10,OPP-2215,Whitby Retail,Commit,134000,2026-12-12,Collect signature
+2026-11-10,OPP-2211,Hartwell Retail,Commit,210000,2026-12-18,Countersign order form
+2026-11-10,OPP-2207,Skerry Health,Commit,143720,2026-12-10,Collect signature
+2026-11-10,OPP-2228,Yates Pharma,Commit,230000,2026-12-29,Chase redlines
+2026-11-10,OPP-2224,Radnor Manufacturing,Commit,122470,2026-12-14,Countersign order form
+2026-11-10,OPP-2213,Tarn Media,Commit,96000,2026-12-11,Collect signature
+2026-11-10,OPP-2219,Marlowe Freight,Commit,420000,2026-12-22,Collect signature
+2026-11-10,OPP-2206,Garrick Telecom,Commit,300000,2026-12-14,Countersign order form
+2026-11-10,OPP-2204,Sutter Retail,Commit,155000,2026-12-17,Send order form
+2026-11-10,OPP-2201,Tallis Insurance,Commit,210000,2026-12-09,Collect signature
+2026-11-10,OPP-2212,Pryor Health,Commit,190000,2026-12-16,Send final order form
+2026-11-10,OPP-2227,Bexley Hospitality,Commit,110000,2026-11-24,Collect signature
+2026-11-10,OPP-2210,Kessler Bank,Commit,260000,2026-12-17,Collect signature
+2026-11-10,OPP-2229,Quarry Mining,Commit,150000,2026-12-16,Collect signature
+2026-11-10,OPP-2205,Pembrook Software,Commit,120000,2026-12-10,Collect signature
+2026-11-10,OPP-2230,Oberon Financial Group,Commit,180000,2026-12-08,Countersign order form
+2026-11-10,OPP-2225,Odell Insurance,Commit,190000,2026-12-22,Send redline responses
+2026-11-10,OPP-2218,Idris Foods,Closed Won,120000,2026-11-25,Kickoff scheduling
+2026-11-10,OPP-2209,Ravenna Logistics,Commit,175000,2026-12-10,Countersign order form
+2026-11-10,OPP-2203,Rowan Foods,Commit,168000,2026-12-15,Collect signature
+2026-11-10,OPP-2214,Corbin Credit Union,Commit,210000,2026-12-15,Send final contract
+2026-11-17,OPP-2215,Whitby Retail,Commit,134000,2026-12-12,Collect signature
+2026-11-17,OPP-2230,Oberon Financial Group,Commit,180000,2026-12-08,Countersign order form
+2026-11-17,OPP-2217,Calder Logistics,Commit,145000,2026-12-08,Collect signature
+2026-11-17,OPP-2204,Sutter Retail,Commit,155000,2026-12-17,Send order form
+2026-11-17,OPP-2202,Oberon Bank,Commit,180000,2026-12-08,Collect signature
+2026-11-17,OPP-2203,Rowan Foods,Commit,168000,2026-12-15,Collect signature
+2026-11-17,OPP-2229,Quarry Mining,Commit,150000,2026-12-16,Collect signature
+2026-11-17,OPP-2224,Radnor Manufacturing,Commit,122470,2026-12-14,Countersign order form
+2026-11-17,OPP-2211,Hartwell Retail,Commit,210000,2026-12-18,Countersign order form
+2026-11-17,OPP-2207,Skerry Health,Commit,143720,2026-12-10,Collect signature
+2026-11-17,OPP-2210,Kessler Bank,Commit,260000,2026-12-17,Collect signature
+2026-11-17,OPP-2216,Hollis Education,Commit,135000,2026-11-30,Check in with procurement
+2026-11-17,OPP-2209,Ravenna Logistics,Commit,175000,2026-12-10,Countersign order form
+2026-11-17,OPP-2212,Pryor Health,Commit,190000,2026-12-16,Send final order form
+2026-11-17,OPP-2223,Ashby Dental,Commit,85000,2026-12-09,Collect signature
+2026-11-17,OPP-2220,Wexford Retail,Commit,75000,2026-12-11,Send order form
+2026-11-17,OPP-2227,Bexley Hospitality,Commit,110000,2026-12-09,Reschedule signing after their holiday closure
+2026-11-17,OPP-2205,Pembrook Software,Commit,120000,2026-12-10,Collect signature
+2026-11-17,OPP-2225,Odell Insurance,Commit,190000,2026-12-22,Send redline responses
+2026-11-17,OPP-2222,Fairlie Energy,Best Case,260000,2026-12-18,Final pricing call
+2026-11-17,OPP-2221,Pendle Software,Pipeline,90000,2026-12-30,Follow-up call
+2026-11-17,OPP-2201,Tallis Insurance,Commit,210000,2026-12-09,Collect signature
+2026-11-17,OPP-2214,Corbin Credit Union,Commit,210000,2026-12-15,Send final contract
+2026-11-17,OPP-2226,Lyndon Utilities,Commit,200000,2026-12-12,Collect signature
+2026-11-17,OPP-2228,Yates Pharma,Commit,230000,2026-12-29,Chase redlines
+2026-11-17,OPP-2213,Tarn Media,Commit,96000,2026-12-11,Collect signature
+2026-11-17,OPP-2218,Idris Foods,Closed Won,120000,2026-11-25,Kickoff scheduling
+2026-11-17,OPP-2208,Nolan Energy,Best Case,165000,2026-11-19,Follow up
+2026-11-17,OPP-2219,Marlowe Freight,Commit,420000,2026-12-22,Collect signature
+2026-11-17,OPP-2206,Garrick Telecom,Commit,300000,2026-12-14,Countersign order form
+2026-11-24,OPP-2225,Odell Insurance,Commit,190000,2026-12-22,Send redline responses
+2026-11-24,OPP-2208,Nolan Energy,Best Case,165000,2026-11-19,Follow up
+2026-11-24,OPP-2224,Radnor Manufacturing,Commit,122470,2026-12-14,Countersign order form
+2026-11-24,OPP-2228,Yates Pharma,Commit,230000,2026-12-29,Chase redlines
+2026-11-24,OPP-2211,Hartwell Retail,Commit,210000,2026-12-18,Countersign order form
+2026-11-24,OPP-2223,Ashby Dental,Commit,85000,2026-12-09,Collect signature
+2026-11-24,OPP-2210,Kessler Bank,Commit,260000,2026-12-17,Collect signature
+2026-11-24,OPP-2205,Pembrook Software,Commit,120000,2026-12-10,Collect signature
+2026-11-24,OPP-2212,Pryor Health,Commit,190000,2026-12-16,Send final order form
+2026-11-24,OPP-2218,Idris Foods,Closed Won,120000,2026-11-25,Kickoff scheduling
+2026-11-24,OPP-2202,Oberon Bank,Commit,180000,2026-12-08,Collect signature
+2026-11-24,OPP-2201,Tallis Insurance,Commit,210000,2026-12-09,Collect signature
+2026-11-24,OPP-2213,Tarn Media,Commit,96000,2026-12-11,Collect signature
+2026-11-24,OPP-2207,Skerry Health,Commit,143720,2026-12-10,Collect signature
+2026-11-24,OPP-2222,Fairlie Energy,Best Case,260000,2026-12-18,Final pricing call
+2026-11-24,OPP-2216,Hollis Education,Commit,135000,2026-11-30,Check in with procurement
+2026-11-24,OPP-2214,Corbin Credit Union,Commit,210000,2026-12-15,Send final contract
+2026-11-24,OPP-2209,Ravenna Logistics,Commit,175000,2026-12-10,Countersign order form
+2026-11-24,OPP-2221,Pendle Software,Pipeline,90000,2026-12-30,Follow-up call
+2026-11-24,OPP-2217,Calder Logistics,Commit,145000,2026-12-08,Collect signature
+2026-11-24,OPP-2206,Garrick Telecom,Commit,300000,2026-12-14,Countersign order form
+2026-11-24,OPP-2220,Wexford Retail,Commit,75000,2026-12-11,Send order form
+2026-11-24,OPP-2215,Whitby Retail,Commit,134000,2026-12-12,Collect signature
+2026-11-24,OPP-2230,Oberon Financial Group,Commit,180000,2026-12-08,Countersign order form
+2026-11-24,OPP-2203,Rowan Foods,Commit,168000,2026-12-15,Collect signature
+2026-11-24,OPP-2227,Bexley Hospitality,Commit,110000,2026-12-09,Collect signature
+2026-11-24,OPP-2204,Sutter Retail,Commit,155000,2026-12-17,Send order form
+2026-11-24,OPP-2229,Quarry Mining,Commit,150000,2026-12-16,Collect signature
+2026-11-24,OPP-2219,Marlowe Freight,Commit,420000,2026-12-22,Collect signature
+2026-11-24,OPP-2226,Lyndon Utilities,Commit,200000,2026-12-12,Collect signature

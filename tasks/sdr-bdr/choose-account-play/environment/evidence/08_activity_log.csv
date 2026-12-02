@@ -1,0 +1,756 @@
+activity_id,date,user,account_id,contact_id,type,summary
+ACT-575,2027-01-07,Dev Raman,ACC-3231,,note,Intro email sent
+ACT-30,2026-11-27,Rina Patel,ACC-3009,,email,Left voicemail
+ACT-72,2026-09-11,Wes Calder,ACC-3028,,note,Intro email sent
+ACT-103,2026-08-10,Rina Patel,ACC-3043,,meeting,Reviewed usage report
+ACT-596,2027-01-19,Rina Patel,ACC-3238,,email,Reviewed usage report
+ACT-375,2026-09-02,Priya Nair,ACC-3154,,note,Shared case study
+ACT-220,2026-12-04,Dev Raman,ACC-3086,,meeting,Reviewed usage report
+ACT-387,2027-02-18,Priya Nair,ACC-3160,,call,Sent pricing summary
+ACT-547,2027-03-08,Marcus Obi,ACC-3219,,call,Left voicemail
+ACT-463,2026-12-15,Marcus Obi,ACC-3186,,meeting,Shared case study
+ACT-677,2027-01-06,Rina Patel,ACC-3271,,meeting,Intro email sent
+ACT-331,2027-01-24,Rina Patel,ACC-3127,,email,Intro email sent
+ACT-556,2027-03-24,Rina Patel,ACC-3221,,email,Reviewed usage report
+ACT-693,2026-10-17,Marcus Obi,ACC-3279,,note,Quarterly check-in held
+ACT-327,2026-11-12,Rina Patel,ACC-3126,,email,Shared case study
+ACT-636,2027-03-23,Rina Patel,ACC-3256,,note,Intro email sent
+ACT-408,2027-03-28,Wes Calder,ACC-3167,,email,Quarterly check-in held
+ACT-572,2027-03-17,Dev Raman,ACC-3228,,note,Left voicemail
+ACT-635,2027-02-11,Wes Calder,ACC-3256,,email,Left voicemail
+ACT-289,2026-11-26,Wes Calder,ACC-3111,,meeting,Left voicemail
+ACT-458,2026-11-19,Rina Patel,ACC-3184,,email,Sent pricing summary
+ACT-31,2026-11-07,Marcus Obi,ACC-3010,,note,Shared case study
+ACT-423,2026-10-10,Rina Patel,ACC-3172,,meeting,Sent pricing summary
+ACT-260,2027-01-15,Dev Raman,ACC-3102,,call,Intro email sent
+ACT-390,2026-10-06,Rina Patel,ACC-3161,,email,Quarterly check-in held
+ACT-718,2027-04-01,Priya Nair,ACC-3288,,call,Reviewed usage report
+ACT-682,2026-12-19,Rina Patel,ACC-3273,,note,Reviewed usage report
+ACT-622,2026-08-31,Rina Patel,ACC-3251,,note,Reviewed usage report
+ACT-412,2027-01-12,Marcus Obi,ACC-3168,,note,Intro email sent
+ACT-599,2026-12-22,Dev Raman,ACC-3239,,email,Quarterly check-in held
+ACT-549,2027-01-11,Wes Calder,ACC-3219,,call,Intro email sent
+ACT-240,2026-12-21,Priya Nair,ACC-3095,,note,Shared case study
+ACT-519,2027-02-25,Rina Patel,ACC-3207,,email,Intro email sent
+ACT-345,2026-09-08,Priya Nair,ACC-3136,,email,Intro email sent
+ACT-532,2026-11-04,Marcus Obi,ACC-3211,,email,Sent pricing summary
+ACT-7,2026-09-27,Marcus Obi,ACC-3003,,email,Sent pricing summary
+ACT-325,2026-12-07,Rina Patel,ACC-3125,,call,Intro email sent
+ACT-738,2027-02-03,Marcus Obi,ACC-3297,,call,Sent pricing summary
+ACT-135,2026-10-20,Rina Patel,ACC-3053,,call,Sent pricing summary
+ACT-550,2026-11-05,Dev Raman,ACC-3219,,meeting,Quarterly check-in held
+ACT-491,2026-10-14,Dev Raman,ACC-3199,,note,Quarterly check-in held
+ACT-129,2026-09-21,Marcus Obi,ACC-3049,,email,Quarterly check-in held
+ACT-747,2026-10-15,Priya Nair,ACC-3300,,call,Intro email sent
+ACT-560,2026-10-03,Priya Nair,ACC-3224,,note,Quarterly check-in held
+ACT-441,2026-11-02,Rina Patel,ACC-3179,,note,Sent pricing summary
+ACT-499,2026-12-28,Wes Calder,ACC-3201,,call,Intro email sent
+ACT-178,2026-12-16,Marcus Obi,ACC-3070,,meeting,Intro email sent
+ACT-13,2027-04-01,Dev Raman,ACC-3004,,meeting,Left voicemail
+ACT-623,2026-10-18,Wes Calder,ACC-3251,,call,Intro email sent
+ACT-190,2026-10-27,Wes Calder,ACC-3076,,note,Left voicemail
+ACT-98,2026-09-26,Marcus Obi,ACC-3040,,meeting,Reviewed usage report
+ACT-735,2027-03-13,Wes Calder,ACC-3295,,call,Quarterly check-in held
+ACT-700,2026-11-25,Wes Calder,ACC-3281,,meeting,Sent pricing summary
+ACT-22,2027-02-28,Priya Nair,ACC-3008,,call,Intro email sent
+ACT-140,2026-10-01,Rina Patel,ACC-3054,,meeting,Intro email sent
+ACT-342,2027-04-07,Dev Raman,ACC-3134,,call,Intro email sent
+ACT-383,2026-09-25,Wes Calder,ACC-3159,,meeting,Sent pricing summary
+ACT-252,2027-02-09,Priya Nair,ACC-3099,,meeting,Quarterly check-in held
+ACT-472,2027-01-04,Rina Patel,ACC-3191,,meeting,Reviewed usage report
+ACT-378,2026-08-17,Priya Nair,ACC-3156,,note,Quarterly check-in held
+ACT-462,2027-02-27,Rina Patel,ACC-3185,,email,Left voicemail
+ACT-60,2027-03-28,Wes Calder,ACC-3024,,email,Intro email sent
+ACT-643,2026-12-06,Marcus Obi,ACC-3258,,meeting,Left voicemail
+ACT-750,2027-02-02,Wes Calder,ACC-2210,CON-5002,meeting,"Pilot kickoff with the physician-liaison team, 30 seats provisioned."
+ACT-291,2027-01-29,Dev Raman,ACC-3112,,note,Quarterly check-in held
+ACT-621,2026-08-24,Marcus Obi,ACC-3251,,note,Shared case study
+ACT-71,2026-11-22,Dev Raman,ACC-3028,,meeting,Quarterly check-in held
+ACT-323,2026-09-04,Priya Nair,ACC-3124,,note,Reviewed usage report
+ACT-507,2027-02-04,Priya Nair,ACC-3203,,note,Reviewed usage report
+ACT-486,2026-12-17,Dev Raman,ACC-3197,,note,Reviewed usage report
+ACT-406,2026-11-05,Marcus Obi,ACC-3167,,call,Sent pricing summary
+ACT-362,2026-11-14,Rina Patel,ACC-3145,,call,Reviewed usage report
+ACT-581,2026-08-21,Priya Nair,ACC-3235,,note,Quarterly check-in held
+ACT-125,2026-08-03,Rina Patel,ACC-3048,,call,Intro email sent
+ACT-180,2026-12-30,Marcus Obi,ACC-3070,,note,Sent pricing summary
+ACT-80,2026-09-26,Marcus Obi,ACC-3032,,email,Sent pricing summary
+ACT-443,2027-04-08,Rina Patel,ACC-3179,,email,Left voicemail
+ACT-217,2027-02-01,Marcus Obi,ACC-3085,,meeting,Intro email sent
+ACT-371,2027-03-07,Marcus Obi,ACC-3153,,meeting,Intro email sent
+ACT-659,2026-08-09,Wes Calder,ACC-3265,,meeting,Quarterly check-in held
+ACT-570,2026-11-06,Priya Nair,ACC-3228,,note,Left voicemail
+ACT-437,2026-09-03,Priya Nair,ACC-3177,,note,Quarterly check-in held
+ACT-266,2026-10-26,Wes Calder,ACC-3103,,call,Intro email sent
+ACT-505,2027-01-09,Wes Calder,ACC-3202,,email,Left voicemail
+ACT-317,2026-09-15,Wes Calder,ACC-3121,,call,Reviewed usage report
+ACT-170,2026-09-22,Rina Patel,ACC-3068,,meeting,Shared case study
+ACT-744,2026-08-15,Wes Calder,ACC-3300,,meeting,Reviewed usage report
+ACT-533,2026-11-15,Priya Nair,ACC-3211,,call,Shared case study
+ACT-78,2026-09-23,Wes Calder,ACC-3031,,meeting,Intro email sent
+ACT-591,2027-02-01,Marcus Obi,ACC-3237,,meeting,Left voicemail
+ACT-673,2026-11-01,Marcus Obi,ACC-3269,,meeting,Quarterly check-in held
+ACT-193,2026-10-21,Rina Patel,ACC-3078,,email,Quarterly check-in held
+ACT-721,2026-08-09,Marcus Obi,ACC-3289,,meeting,Sent pricing summary
+ACT-79,2027-02-17,Rina Patel,ACC-3031,,meeting,Reviewed usage report
+ACT-457,2027-02-01,Marcus Obi,ACC-3184,,email,Intro email sent
+ACT-288,2026-11-04,Rina Patel,ACC-3111,,note,Left voicemail
+ACT-68,2026-11-30,Wes Calder,ACC-3026,,call,Reviewed usage report
+ACT-254,2026-12-05,Rina Patel,ACC-3101,,call,Shared case study
+ACT-557,2027-03-03,Rina Patel,ACC-3222,,note,Shared case study
+ACT-695,2026-12-05,Wes Calder,ACC-3279,,call,Shared case study
+ACT-360,2026-12-01,Priya Nair,ACC-3145,,email,Quarterly check-in held
+ACT-126,2027-02-16,Marcus Obi,ACC-3049,,email,Quarterly check-in held
+ACT-352,2026-08-31,Dev Raman,ACC-3141,,call,Reviewed usage report
+ACT-89,2027-02-03,Marcus Obi,ACC-3036,,meeting,Reviewed usage report
+ACT-290,2027-01-05,Dev Raman,ACC-3111,,note,Reviewed usage report
+ACT-215,2027-03-13,Priya Nair,ACC-3085,,call,Shared case study
+ACT-516,2027-03-19,Wes Calder,ACC-3206,,email,Shared case study
+ACT-259,2027-03-06,Wes Calder,ACC-3102,,email,Intro email sent
+ACT-141,2026-09-29,Dev Raman,ACC-3054,,call,Reviewed usage report
+ACT-685,2027-04-06,Wes Calder,ACC-3274,,call,Sent pricing summary
+ACT-212,2027-03-09,Priya Nair,ACC-3084,,email,Left voicemail
+ACT-75,2026-11-20,Priya Nair,ACC-3030,,note,Shared case study
+ACT-445,2026-12-22,Dev Raman,ACC-3180,,note,Quarterly check-in held
+ACT-704,2026-10-01,Rina Patel,ACC-3283,,call,Quarterly check-in held
+ACT-32,2026-10-22,Priya Nair,ACC-3010,,note,Quarterly check-in held
+ACT-15,2027-04-01,Marcus Obi,ACC-3004,,call,Sent pricing summary
+ACT-493,2026-12-24,Dev Raman,ACC-3200,,email,Intro email sent
+ACT-651,2026-11-17,Rina Patel,ACC-3260,,call,Reviewed usage report
+ACT-413,2026-11-01,Marcus Obi,ACC-3168,,email,Shared case study
+ACT-487,2026-10-14,Priya Nair,ACC-3198,,note,Left voicemail
+ACT-281,2026-08-06,Dev Raman,ACC-3109,,email,Shared case study
+ACT-12,2026-11-13,Rina Patel,ACC-3004,,email,Sent pricing summary
+ACT-133,2027-01-25,Rina Patel,ACC-3051,,call,Intro email sent
+ACT-603,2026-08-10,Marcus Obi,ACC-3244,,note,Intro email sent
+ACT-374,2026-12-22,Rina Patel,ACC-3154,,note,Quarterly check-in held
+ACT-398,2026-09-03,Dev Raman,ACC-3163,,note,Quarterly check-in held
+ACT-228,2026-09-19,Dev Raman,ACC-3088,,meeting,Shared case study
+ACT-275,2027-02-21,Wes Calder,ACC-3106,,meeting,Left voicemail
+ACT-361,2026-10-08,Wes Calder,ACC-3145,,note,Sent pricing summary
+ACT-649,2026-10-10,Rina Patel,ACC-3260,,note,Intro email sent
+ACT-619,2026-10-22,Rina Patel,ACC-3250,,meeting,Sent pricing summary
+ACT-745,2026-11-05,Marcus Obi,ACC-3300,,note,Quarterly check-in held
+ACT-311,2026-11-18,Dev Raman,ACC-3119,,meeting,Reviewed usage report
+ACT-152,2026-12-06,Wes Calder,ACC-3060,,email,Shared case study
+ACT-204,2027-01-17,Priya Nair,ACC-3081,,meeting,Shared case study
+ACT-731,2026-10-23,Priya Nair,ACC-3292,,call,Sent pricing summary
+ACT-414,2026-10-19,Priya Nair,ACC-3168,,call,Left voicemail
+ACT-365,2027-01-14,Wes Calder,ACC-3151,,email,Quarterly check-in held
+ACT-657,2027-03-28,Priya Nair,ACC-3264,,meeting,Intro email sent
+ACT-176,2026-10-05,Dev Raman,ACC-3070,,meeting,Reviewed usage report
+ACT-474,2026-09-03,Dev Raman,ACC-3191,,call,Intro email sent
+ACT-117,2026-09-12,Marcus Obi,ACC-3046,,email,Quarterly check-in held
+ACT-53,2027-01-12,Dev Raman,ACC-3021,,meeting,Sent pricing summary
+ACT-400,2026-10-18,Dev Raman,ACC-3163,,email,Intro email sent
+ACT-332,2026-09-10,Rina Patel,ACC-3127,,note,Sent pricing summary
+ACT-364,2026-09-09,Wes Calder,ACC-3149,,call,Intro email sent
+ACT-175,2026-09-12,Dev Raman,ACC-3069,,call,Quarterly check-in held
+ACT-484,2026-10-09,Rina Patel,ACC-3196,,call,Left voicemail
+ACT-105,2027-02-27,Dev Raman,ACC-3043,,call,Shared case study
+ACT-453,2026-11-20,Priya Nair,ACC-3183,,meeting,Shared case study
+ACT-696,2027-02-12,Rina Patel,ACC-3279,,meeting,Left voicemail
+ACT-650,2026-11-18,Priya Nair,ACC-3260,,call,Left voicemail
+ACT-269,2026-11-21,Wes Calder,ACC-3105,,email,Left voicemail
+ACT-93,2027-01-13,Priya Nair,ACC-3038,,meeting,Sent pricing summary
+ACT-711,2027-02-18,Wes Calder,ACC-3285,,call,Reviewed usage report
+ACT-401,2026-08-26,Dev Raman,ACC-3165,,meeting,Quarterly check-in held
+ACT-106,2026-08-01,Priya Nair,ACC-3044,,call,Sent pricing summary
+ACT-708,2026-12-07,Rina Patel,ACC-3284,,note,Reviewed usage report
+ACT-743,2027-02-12,Wes Calder,ACC-3300,,email,Sent pricing summary
+ACT-169,2026-11-03,Wes Calder,ACC-3068,,note,Intro email sent
+ACT-542,2026-09-02,Rina Patel,ACC-3217,,call,Reviewed usage report
+ACT-394,2026-12-16,Wes Calder,ACC-3162,,call,Left voicemail
+ACT-598,2026-10-24,Marcus Obi,ACC-3239,,email,Quarterly check-in held
+ACT-658,2026-10-09,Rina Patel,ACC-3265,,email,Reviewed usage report
+ACT-574,2027-01-22,Dev Raman,ACC-3229,,call,Reviewed usage report
+ACT-524,2026-11-02,Marcus Obi,ACC-3209,,email,Sent pricing summary
+ACT-456,2027-01-13,Marcus Obi,ACC-3183,,meeting,Left voicemail
+ACT-480,2027-02-18,Priya Nair,ACC-3193,,call,Shared case study
+ACT-321,2027-02-18,Wes Calder,ACC-3122,,call,Intro email sent
+ACT-606,2026-09-04,Marcus Obi,ACC-3246,,note,Intro email sent
+ACT-492,2026-12-07,Marcus Obi,ACC-3199,,meeting,Shared case study
+ACT-525,2026-11-16,Wes Calder,ACC-3209,,call,Reviewed usage report
+ACT-637,2027-02-04,Dev Raman,ACC-3256,,call,Quarterly check-in held
+ACT-166,2027-01-31,Wes Calder,ACC-3067,,meeting,Sent pricing summary
+ACT-730,2027-02-17,Priya Nair,ACC-3292,,email,Reviewed usage report
+ACT-628,2026-08-22,Dev Raman,ACC-3254,,call,Left voicemail
+ACT-501,2026-10-27,Wes Calder,ACC-3201,,email,Intro email sent
+ACT-707,2026-09-25,Dev Raman,ACC-3284,,call,Intro email sent
+ACT-447,2026-09-25,Priya Nair,ACC-3180,,call,Left voicemail
+ACT-184,2027-03-10,Rina Patel,ACC-3075,,email,Shared case study
+ACT-59,2026-12-07,Wes Calder,ACC-3023,,meeting,Reviewed usage report
+ACT-638,2026-12-06,Rina Patel,ACC-3256,,note,Sent pricing summary
+ACT-559,2026-08-07,Priya Nair,ACC-3224,,note,Intro email sent
+ACT-48,2027-02-12,Dev Raman,ACC-3018,,email,Shared case study
+ACT-625,2026-12-03,Marcus Obi,ACC-3253,,note,Left voicemail
+ACT-122,2027-02-16,Marcus Obi,ACC-3048,,note,Reviewed usage report
+ACT-376,2026-08-17,Dev Raman,ACC-3155,,note,Quarterly check-in held
+ACT-660,2027-02-15,Priya Nair,ACC-3266,,meeting,Left voicemail
+ACT-65,2027-01-25,Priya Nair,ACC-3025,,email,Quarterly check-in held
+ACT-173,2026-12-23,Rina Patel,ACC-3069,,call,Quarterly check-in held
+ACT-304,2027-03-27,Dev Raman,ACC-3116,,meeting,Reviewed usage report
+ACT-527,2027-01-26,Dev Raman,ACC-3210,,meeting,Quarterly check-in held
+ACT-755,2027-04-07,Marcus Obi,ACC-2219,CON-7301,meeting,Intro call with Colleen. She asked for a proposal and the security questionnaire; sending both Thursday.
+ACT-405,2026-12-31,Marcus Obi,ACC-3166,,email,Reviewed usage report
+ACT-633,2026-10-11,Priya Nair,ACC-3255,,call,Reviewed usage report
+ACT-433,2027-03-08,Marcus Obi,ACC-3176,,email,Sent pricing summary
+ACT-404,2026-09-10,Wes Calder,ACC-3166,,email,Sent pricing summary
+ACT-418,2026-08-06,Dev Raman,ACC-3169,,note,Intro email sent
+ACT-344,2027-02-23,Marcus Obi,ACC-3136,,email,Intro email sent
+ACT-705,2026-12-29,Marcus Obi,ACC-3284,,meeting,Quarterly check-in held
+ACT-14,2026-10-31,Rina Patel,ACC-3004,,note,Left voicemail
+ACT-504,2026-09-11,Rina Patel,ACC-3202,,note,Reviewed usage report
+ACT-522,2026-08-23,Dev Raman,ACC-3207,,meeting,Left voicemail
+ACT-128,2026-12-07,Priya Nair,ACC-3049,,call,Intro email sent
+ACT-530,2026-11-18,Marcus Obi,ACC-3211,,note,Quarterly check-in held
+ACT-417,2027-02-22,Wes Calder,ACC-3169,,call,Quarterly check-in held
+ACT-485,2026-11-18,Priya Nair,ACC-3197,,note,Left voicemail
+ACT-118,2026-12-03,Wes Calder,ACC-3047,,call,Reviewed usage report
+ACT-551,2026-11-29,Rina Patel,ACC-3219,,email,Left voicemail
+ACT-425,2026-10-12,Priya Nair,ACC-3173,,meeting,Reviewed usage report
+ACT-616,2026-12-13,Rina Patel,ACC-3249,,email,Shared case study
+ACT-403,2026-12-06,Marcus Obi,ACC-3166,,meeting,Reviewed usage report
+ACT-147,2027-03-13,Wes Calder,ACC-3059,,meeting,Shared case study
+ACT-386,2026-10-10,Dev Raman,ACC-3160,,email,Shared case study
+ACT-328,2026-12-03,Wes Calder,ACC-3127,,email,Reviewed usage report
+ACT-710,2026-09-20,Priya Nair,ACC-3285,,call,Shared case study
+ACT-85,2026-11-14,Priya Nair,ACC-3034,,call,Left voicemail
+ACT-562,2027-03-15,Priya Nair,ACC-3225,,note,Shared case study
+ACT-177,2027-02-05,Priya Nair,ACC-3070,,call,Shared case study
+ACT-594,2026-08-25,Dev Raman,ACC-3238,,meeting,Left voicemail
+ACT-536,2026-11-16,Marcus Obi,ACC-3214,,email,Quarterly check-in held
+ACT-112,2027-02-15,Rina Patel,ACC-3045,,email,Sent pricing summary
+ACT-632,2026-08-21,Marcus Obi,ACC-3255,,note,Shared case study
+ACT-244,2026-09-15,Rina Patel,ACC-3097,,email,Left voicemail
+ACT-381,2026-11-01,Wes Calder,ACC-3159,,meeting,Left voicemail
+ACT-716,2027-01-21,Priya Nair,ACC-3288,,meeting,Intro email sent
+ACT-553,2027-01-04,Rina Patel,ACC-3220,,meeting,Quarterly check-in held
+ACT-733,2026-11-08,Wes Calder,ACC-3293,,call,Left voicemail
+ACT-430,2026-12-10,Priya Nair,ACC-3175,,meeting,Left voicemail
+ACT-253,2026-12-18,Rina Patel,ACC-3100,,note,Sent pricing summary
+ACT-511,2026-09-15,Dev Raman,ACC-3204,,note,Quarterly check-in held
+ACT-187,2027-04-07,Priya Nair,ACC-3075,,note,Intro email sent
+ACT-479,2026-11-09,Rina Patel,ACC-3193,,meeting,Reviewed usage report
+ACT-431,2027-02-27,Wes Calder,ACC-3175,,email,Intro email sent
+ACT-676,2026-10-19,Wes Calder,ACC-3271,,call,Reviewed usage report
+ACT-652,2026-08-02,Priya Nair,ACC-3260,,meeting,Left voicemail
+ACT-153,2027-03-27,Wes Calder,ACC-3061,,meeting,Intro email sent
+ACT-233,2026-10-24,Rina Patel,ACC-3091,,call,Left voicemail
+ACT-36,2026-08-10,Rina Patel,ACC-3014,,call,Quarterly check-in held
+ACT-444,2026-08-24,Marcus Obi,ACC-3180,,call,Quarterly check-in held
+ACT-96,2027-04-02,Rina Patel,ACC-3040,,note,Shared case study
+ACT-302,2027-02-06,Priya Nair,ACC-3116,,email,Left voicemail
+ACT-467,2026-12-10,Priya Nair,ACC-3189,,note,Quarterly check-in held
+ACT-372,2026-08-28,Marcus Obi,ACC-3153,,meeting,Intro email sent
+ACT-83,2027-02-01,Wes Calder,ACC-3033,,note,Intro email sent
+ACT-261,2026-09-05,Wes Calder,ACC-3102,,call,Intro email sent
+ACT-47,2027-04-01,Priya Nair,ACC-3017,,email,Quarterly check-in held
+ACT-263,2026-10-25,Rina Patel,ACC-3103,,note,Shared case study
+ACT-672,2027-03-05,Priya Nair,ACC-3269,,call,Shared case study
+ACT-601,2027-02-11,Dev Raman,ACC-3240,,note,Intro email sent
+ACT-357,2027-02-18,Dev Raman,ACC-3144,,note,Intro email sent
+ACT-139,2026-09-25,Dev Raman,ACC-3054,,call,Shared case study
+ACT-77,2027-02-02,Priya Nair,ACC-3031,,email,Quarterly check-in held
+ACT-287,2027-03-26,Marcus Obi,ACC-3110,,call,Quarterly check-in held
+ACT-191,2026-10-25,Marcus Obi,ACC-3077,,note,Shared case study
+ACT-746,2026-11-14,Dev Raman,ACC-3300,,email,Quarterly check-in held
+ACT-120,2027-01-14,Rina Patel,ACC-3047,,call,Reviewed usage report
+ACT-535,2027-02-24,Rina Patel,ACC-3213,,call,Left voicemail
+ACT-39,2026-09-30,Wes Calder,ACC-3014,,note,Reviewed usage report
+ACT-341,2026-11-18,Wes Calder,ACC-3134,,call,Shared case study
+ACT-698,2026-11-02,Marcus Obi,ACC-3280,,email,Left voicemail
+ACT-356,2026-12-20,Rina Patel,ACC-3144,,call,Left voicemail
+ACT-283,2026-08-28,Marcus Obi,ACC-3110,,meeting,Left voicemail
+ACT-163,2026-08-26,Rina Patel,ACC-3067,,note,Left voicemail
+ACT-669,2026-09-20,Marcus Obi,ACC-3268,,meeting,Shared case study
+ACT-322,2027-01-06,Wes Calder,ACC-3122,,email,Shared case study
+ACT-312,2026-12-12,Rina Patel,ACC-3120,,email,Left voicemail
+ACT-537,2026-10-30,Priya Nair,ACC-3214,,call,Intro email sent
+ACT-543,2027-02-11,Rina Patel,ACC-3217,,note,Shared case study
+ACT-63,2026-08-02,Priya Nair,ACC-3025,,meeting,Intro email sent
+ACT-565,2027-01-01,Marcus Obi,ACC-3226,,email,Intro email sent
+ACT-512,2026-09-19,Rina Patel,ACC-3205,,meeting,Shared case study
+ACT-573,2026-10-28,Wes Calder,ACC-3228,,email,Sent pricing summary
+ACT-61,2026-09-18,Wes Calder,ACC-3024,,note,Reviewed usage report
+ACT-241,2026-09-02,Dev Raman,ACC-3095,,meeting,Reviewed usage report
+ACT-389,2026-09-12,Dev Raman,ACC-3161,,note,Left voicemail
+ACT-136,2026-10-13,Marcus Obi,ACC-3053,,email,Intro email sent
+ACT-653,2026-10-04,Dev Raman,ACC-3260,,email,Shared case study
+ACT-278,2026-08-22,Marcus Obi,ACC-3107,,email,Reviewed usage report
+ACT-145,2026-09-09,Dev Raman,ACC-3058,,call,Sent pricing summary
+ACT-452,2027-02-16,Wes Calder,ACC-3183,,email,Intro email sent
+ACT-309,2027-02-04,Priya Nair,ACC-3119,,meeting,Sent pricing summary
+ACT-694,2026-10-04,Wes Calder,ACC-3279,,email,Sent pricing summary
+ACT-690,2026-08-15,Priya Nair,ACC-3276,,note,Shared case study
+ACT-531,2026-09-08,Priya Nair,ACC-3211,,note,Quarterly check-in held
+ACT-5,2026-12-01,Rina Patel,ACC-3002,,note,Reviewed usage report
+ACT-205,2026-09-19,Priya Nair,ACC-3082,,meeting,Left voicemail
+ACT-683,2026-09-18,Priya Nair,ACC-3274,,meeting,Intro email sent
+ACT-435,2027-04-06,Rina Patel,ACC-3177,,call,Sent pricing summary
+ACT-66,2026-09-30,Rina Patel,ACC-3026,,meeting,Left voicemail
+ACT-143,2027-03-25,Wes Calder,ACC-3057,,note,Intro email sent
+ACT-348,2027-02-11,Priya Nair,ACC-3138,,call,Intro email sent
+ACT-194,2026-12-28,Marcus Obi,ACC-3078,,email,Intro email sent
+ACT-614,2026-10-13,Wes Calder,ACC-3249,,meeting,Shared case study
+ACT-717,2027-01-12,Rina Patel,ACC-3288,,email,Quarterly check-in held
+ACT-54,2027-02-06,Wes Calder,ACC-3021,,call,Sent pricing summary
+ACT-326,2026-10-20,Priya Nair,ACC-3126,,call,Shared case study
+ACT-518,2026-09-06,Priya Nair,ACC-3206,,note,Intro email sent
+ACT-368,2026-11-02,Marcus Obi,ACC-3152,,call,Reviewed usage report
+ACT-503,2026-10-08,Wes Calder,ACC-3202,,email,Shared case study
+ACT-497,2026-09-10,Priya Nair,ACC-3201,,email,Quarterly check-in held
+ACT-496,2027-01-12,Marcus Obi,ACC-3200,,meeting,Intro email sent
+ACT-271,2026-08-07,Marcus Obi,ACC-3105,,call,Quarterly check-in held
+ACT-155,2026-11-06,Rina Patel,ACC-3061,,meeting,Left voicemail
+ACT-76,2026-09-05,Wes Calder,ACC-3031,,call,Quarterly check-in held
+ACT-297,2026-08-18,Marcus Obi,ACC-3113,,note,Intro email sent
+ACT-753,2027-02-11,Marcus Obi,ACC-2203,CON-4301,email,Closed the pilot discussion; they chose to wait on new tooling until the acquisitions settle.
+ACT-137,2027-02-22,Dev Raman,ACC-3053,,call,Left voicemail
+ACT-16,2026-08-04,Dev Raman,ACC-3005,,note,Shared case study
+ACT-419,2026-08-23,Wes Calder,ACC-3169,,note,Reviewed usage report
+ACT-421,2026-09-09,Priya Nair,ACC-3170,,call,Left voicemail
+ACT-27,2026-08-02,Dev Raman,ACC-3009,,note,Shared case study
+ACT-373,2027-04-07,Rina Patel,ACC-3153,,email,Shared case study
+ACT-495,2026-10-05,Marcus Obi,ACC-3200,,meeting,Reviewed usage report
+ACT-132,2026-09-12,Wes Calder,ACC-3050,,meeting,Reviewed usage report
+ACT-305,2026-12-06,Marcus Obi,ACC-3117,,meeting,Shared case study
+ACT-666,2027-02-01,Marcus Obi,ACC-3268,,meeting,Reviewed usage report
+ACT-607,2026-11-15,Priya Nair,ACC-3246,,note,Sent pricing summary
+ACT-582,2026-09-21,Wes Calder,ACC-3235,,meeting,Reviewed usage report
+ACT-448,2026-09-04,Dev Raman,ACC-3181,,note,Quarterly check-in held
+ACT-74,2026-09-20,Wes Calder,ACC-3030,,call,Shared case study
+ACT-207,2027-01-07,Marcus Obi,ACC-3082,,email,Intro email sent
+ACT-111,2026-12-12,Wes Calder,ACC-3045,,note,Intro email sent
+ACT-314,2026-12-01,Dev Raman,ACC-3120,,meeting,Intro email sent
+ACT-86,2026-09-03,Priya Nair,ACC-3035,,note,Reviewed usage report
+ACT-729,2027-03-29,Wes Calder,ACC-3292,,email,Quarterly check-in held
+ACT-358,2026-12-01,Dev Raman,ACC-3144,,note,Intro email sent
+ACT-82,2027-03-19,Rina Patel,ACC-3032,,note,Sent pricing summary
+ACT-610,2027-04-09,Rina Patel,ACC-3247,,email,Left voicemail
+ACT-320,2026-12-23,Wes Calder,ACC-3122,,email,Intro email sent
+ACT-517,2026-09-06,Rina Patel,ACC-3206,,note,Shared case study
+ACT-19,2027-01-28,Rina Patel,ACC-3007,,call,Sent pricing summary
+ACT-395,2026-08-27,Wes Calder,ACC-3162,,call,Shared case study
+ACT-617,2026-10-11,Dev Raman,ACC-3249,,call,Sent pricing summary
+ACT-528,2027-01-31,Priya Nair,ACC-3210,,email,Shared case study
+ACT-258,2026-11-27,Marcus Obi,ACC-3101,,email,Quarterly check-in held
+ACT-299,2026-12-03,Rina Patel,ACC-3114,,meeting,Left voicemail
+ACT-630,2027-02-15,Rina Patel,ACC-3255,,call,Shared case study
+ACT-37,2027-04-04,Dev Raman,ACC-3014,,meeting,Left voicemail
+ACT-216,2026-11-29,Wes Calder,ACC-3085,,note,Intro email sent
+ACT-28,2027-02-25,Dev Raman,ACC-3009,,email,Intro email sent
+ACT-242,2026-12-22,Wes Calder,ACC-3097,,meeting,Sent pricing summary
+ACT-627,2026-09-23,Priya Nair,ACC-3253,,email,Sent pricing summary
+ACT-728,2026-11-13,Marcus Obi,ACC-3291,,meeting,Intro email sent
+ACT-605,2026-09-30,Wes Calder,ACC-3246,,call,Sent pricing summary
+ACT-296,2026-12-12,Wes Calder,ACC-3113,,call,Left voicemail
+ACT-640,2027-03-07,Dev Raman,ACC-3257,,email,Left voicemail
+ACT-481,2026-12-18,Marcus Obi,ACC-3193,,call,Left voicemail
+ACT-70,2026-09-08,Marcus Obi,ACC-3028,,email,Intro email sent
+ACT-736,2026-11-14,Dev Raman,ACC-3297,,note,Reviewed usage report
+ACT-724,2027-01-02,Dev Raman,ACC-3290,,note,Reviewed usage report
+ACT-319,2026-09-29,Wes Calder,ACC-3122,,email,Sent pricing summary
+ACT-597,2026-10-20,Wes Calder,ACC-3239,,email,Shared case study
+ACT-561,2027-04-05,Rina Patel,ACC-3225,,call,Reviewed usage report
+ACT-578,2026-09-15,Dev Raman,ACC-3233,,meeting,Left voicemail
+ACT-272,2027-02-18,Rina Patel,ACC-3106,,email,Reviewed usage report
+ACT-227,2026-09-12,Priya Nair,ACC-3088,,meeting,Left voicemail
+ACT-494,2027-01-28,Priya Nair,ACC-3200,,meeting,Sent pricing summary
+ACT-396,2026-11-17,Dev Raman,ACC-3162,,note,Shared case study
+ACT-604,2026-09-29,Rina Patel,ACC-3244,,email,Quarterly check-in held
+ACT-90,2027-03-29,Dev Raman,ACC-3036,,note,Intro email sent
+ACT-324,2026-09-24,Wes Calder,ACC-3124,,meeting,Sent pricing summary
+ACT-44,2027-04-01,Rina Patel,ACC-3016,,meeting,Left voicemail
+ACT-392,2026-09-30,Priya Nair,ACC-3161,,meeting,Shared case study
+ACT-727,2026-11-19,Marcus Obi,ACC-3291,,email,Quarterly check-in held
+ACT-334,2027-01-02,Dev Raman,ACC-3130,,note,Shared case study
+ACT-280,2027-02-17,Marcus Obi,ACC-3109,,note,Sent pricing summary
+ACT-526,2027-02-09,Dev Raman,ACC-3210,,note,Intro email sent
+ACT-722,2026-10-09,Priya Nair,ACC-3289,,meeting,Quarterly check-in held
+ACT-477,2026-09-04,Rina Patel,ACC-3192,,email,Left voicemail
+ACT-655,2027-01-01,Rina Patel,ACC-3261,,meeting,Shared case study
+ACT-3,2026-09-10,Wes Calder,ACC-3002,,note,Quarterly check-in held
+ACT-454,2027-03-10,Marcus Obi,ACC-3183,,note,Shared case study
+ACT-624,2026-09-26,Wes Calder,ACC-3251,,call,Reviewed usage report
+ACT-748,2026-11-18,Tomas Bell,ACC-2212,CON-5201,call,Spoke with Tom. Budget is frozen until the close of Q1 and he wants to revisit in the spring. The Orbit upgrade quote came in high.
+ACT-62,2026-11-19,Rina Patel,ACC-3025,,call,Reviewed usage report
+ACT-642,2026-08-26,Priya Nair,ACC-3258,,call,Left voicemail
+ACT-590,2026-11-19,Marcus Obi,ACC-3236,,call,Shared case study
+ACT-181,2027-02-20,Dev Raman,ACC-3074,,email,Intro email sent
+ACT-279,2026-11-29,Rina Patel,ACC-3109,,note,Reviewed usage report
+ACT-282,2026-09-17,Wes Calder,ACC-3109,,meeting,Shared case study
+ACT-8,2027-02-20,Dev Raman,ACC-3003,,call,Intro email sent
+ACT-645,2026-08-20,Priya Nair,ACC-3259,,call,Shared case study
+ACT-347,2027-02-27,Dev Raman,ACC-3137,,call,Reviewed usage report
+ACT-541,2026-09-16,Marcus Obi,ACC-3217,,email,Left voicemail
+ACT-752,2027-04-05,Priya Nair,ACC-2211,CON-5101,call,Legal redlines on the MSA with Bo. Target signature end of May.
+ACT-687,2027-03-10,Wes Calder,ACC-3274,,meeting,Intro email sent
+ACT-219,2027-02-24,Dev Raman,ACC-3086,,call,Intro email sent
+ACT-164,2026-11-02,Priya Nair,ACC-3067,,call,Sent pricing summary
+ACT-567,2027-02-18,Wes Calder,ACC-3226,,call,Intro email sent
+ACT-186,2027-01-22,Wes Calder,ACC-3075,,email,Reviewed usage report
+ACT-691,2026-08-19,Priya Nair,ACC-3277,,meeting,Quarterly check-in held
+ACT-264,2026-09-02,Priya Nair,ACC-3103,,call,Sent pricing summary
+ACT-415,2026-09-18,Priya Nair,ACC-3168,,note,Quarterly check-in held
+ACT-514,2026-08-14,Dev Raman,ACC-3206,,email,Left voicemail
+ACT-148,2026-09-17,Wes Calder,ACC-3059,,email,Shared case study
+ACT-17,2027-03-20,Wes Calder,ACC-3006,,note,Quarterly check-in held
+ACT-123,2026-12-13,Rina Patel,ACC-3048,,email,Left voicemail
+ACT-115,2026-12-01,Wes Calder,ACC-3046,,call,Shared case study
+ACT-238,2026-10-20,Marcus Obi,ACC-3095,,note,Sent pricing summary
+ACT-97,2027-02-09,Priya Nair,ACC-3040,,email,Quarterly check-in held
+ACT-33,2027-02-19,Marcus Obi,ACC-3010,,call,Sent pricing summary
+ACT-393,2026-09-17,Dev Raman,ACC-3162,,meeting,Intro email sent
+ACT-459,2026-11-01,Rina Patel,ACC-3184,,note,Intro email sent
+ACT-255,2027-01-16,Marcus Obi,ACC-3101,,note,Left voicemail
+ACT-639,2026-10-14,Wes Calder,ACC-3257,,meeting,Intro email sent
+ACT-55,2026-12-07,Dev Raman,ACC-3022,,note,Intro email sent
+ACT-203,2027-01-10,Rina Patel,ACC-3080,,call,Sent pricing summary
+ACT-202,2026-12-19,Marcus Obi,ACC-3080,,meeting,Quarterly check-in held
+ACT-377,2026-11-10,Wes Calder,ACC-3155,,note,Shared case study
+ACT-706,2026-12-01,Dev Raman,ACC-3284,,meeting,Quarterly check-in held
+ACT-678,2027-02-02,Marcus Obi,ACC-3271,,email,Left voicemail
+ACT-267,2026-11-26,Priya Nair,ACC-3104,,note,Sent pricing summary
+ACT-300,2026-12-22,Wes Calder,ACC-3115,,meeting,Quarterly check-in held
+ACT-583,2027-02-10,Wes Calder,ACC-3235,,email,Shared case study
+ACT-158,2026-11-28,Dev Raman,ACC-3062,,meeting,Intro email sent
+ACT-23,2027-01-24,Priya Nair,ACC-3008,,meeting,Shared case study
+ACT-754,2025-06-18,Kai Sutherland,ACC-2205,CON-4501,call,Gil said the contractor channel project was cut from this year's budget.
+ACT-719,2027-04-06,Dev Raman,ACC-3288,,email,Reviewed usage report
+ACT-595,2027-03-22,Priya Nair,ACC-3238,,email,Intro email sent
+ACT-600,2027-03-10,Wes Calder,ACC-3240,,call,Left voicemail
+ACT-688,2026-11-12,Dev Raman,ACC-3275,,meeting,Sent pricing summary
+ACT-609,2027-03-10,Dev Raman,ACC-3247,,call,Shared case study
+ACT-43,2026-09-15,Dev Raman,ACC-3016,,meeting,Quarterly check-in held
+ACT-301,2027-03-17,Rina Patel,ACC-3116,,call,Quarterly check-in held
+ACT-742,2027-01-19,Wes Calder,ACC-3299,,meeting,Quarterly check-in held
+ACT-104,2026-10-25,Wes Calder,ACC-3043,,note,Shared case study
+ACT-286,2026-08-19,Marcus Obi,ACC-3110,,call,Sent pricing summary
+ACT-548,2026-08-09,Rina Patel,ACC-3219,,meeting,Left voicemail
+ACT-67,2026-08-11,Rina Patel,ACC-3026,,email,Sent pricing summary
+ACT-756,2026-12-02,Dev Raman,ACC-2221,CON-7501,email,Sent the Orbit migration overview to Rhea; auto-reply says she is now covering marketing operations.
+ACT-569,2027-03-28,Marcus Obi,ACC-3226,,call,Intro email sent
+ACT-715,2027-04-02,Marcus Obi,ACC-3287,,meeting,Quarterly check-in held
+ACT-109,2027-02-05,Priya Nair,ACC-3045,,call,Sent pricing summary
+ACT-588,2026-08-20,Priya Nair,ACC-3236,,call,Sent pricing summary
+ACT-20,2026-11-06,Dev Raman,ACC-3007,,meeting,Quarterly check-in held
+ACT-51,2026-11-06,Marcus Obi,ACC-3018,,note,Quarterly check-in held
+ACT-200,2026-09-05,Wes Calder,ACC-3080,,note,Sent pricing summary
+ACT-455,2026-11-26,Wes Calder,ACC-3183,,call,Left voicemail
+ACT-343,2027-03-01,Dev Raman,ACC-3135,,call,Reviewed usage report
+ACT-626,2027-02-19,Priya Nair,ACC-3253,,call,Sent pricing summary
+ACT-579,2026-10-16,Dev Raman,ACC-3233,,call,Left voicemail
+ACT-709,2026-08-16,Priya Nair,ACC-3285,,meeting,Left voicemail
+ACT-671,2026-12-26,Marcus Obi,ACC-3269,,meeting,Shared case study
+ACT-488,2026-08-26,Wes Calder,ACC-3199,,note,Reviewed usage report
+ACT-210,2026-10-09,Rina Patel,ACC-3083,,meeting,Quarterly check-in held
+ACT-56,2027-02-11,Wes Calder,ACC-3022,,call,Shared case study
+ACT-464,2027-03-28,Priya Nair,ACC-3187,,meeting,Left voicemail
+ACT-337,2026-11-28,Rina Patel,ACC-3130,,note,Left voicemail
+ACT-340,2026-09-21,Rina Patel,ACC-3134,,email,Reviewed usage report
+ACT-502,2026-08-06,Dev Raman,ACC-3202,,call,Intro email sent
+ACT-25,2026-09-02,Marcus Obi,ACC-3008,,call,Shared case study
+ACT-171,2027-01-28,Dev Raman,ACC-3069,,meeting,Intro email sent
+ACT-318,2026-08-14,Wes Calder,ACC-3122,,email,Shared case study
+ACT-568,2027-03-25,Marcus Obi,ACC-3226,,call,Sent pricing summary
+ACT-402,2027-01-03,Marcus Obi,ACC-3165,,call,Left voicemail
+ACT-245,2026-08-26,Marcus Obi,ACC-3097,,note,Left voicemail
+ACT-429,2026-09-11,Dev Raman,ACC-3174,,note,Shared case study
+ACT-500,2026-11-24,Marcus Obi,ACC-3201,,meeting,Left voicemail
+ACT-684,2027-02-24,Rina Patel,ACC-3274,,meeting,Sent pricing summary
+ACT-201,2027-03-25,Priya Nair,ACC-3080,,note,Reviewed usage report
+ACT-534,2027-02-28,Priya Nair,ACC-3212,,email,Intro email sent
+ACT-211,2026-09-05,Rina Patel,ACC-3083,,call,Quarterly check-in held
+ACT-247,2027-02-20,Marcus Obi,ACC-3098,,call,Reviewed usage report
+ACT-144,2026-08-25,Dev Raman,ACC-3057,,note,Left voicemail
+ACT-246,2027-01-24,Rina Patel,ACC-3098,,email,Reviewed usage report
+ACT-751,2027-03-30,Wes Calder,ACC-2210,CON-5002,call,"Pilot check-in, 26 of 30 seats active."
+ACT-476,2026-10-01,Rina Patel,ACC-3192,,email,Quarterly check-in held
+ACT-580,2026-09-01,Marcus Obi,ACC-3233,,call,Quarterly check-in held
+ACT-249,2026-09-20,Marcus Obi,ACC-3099,,note,Shared case study
+ACT-130,2027-02-21,Wes Calder,ACC-3050,,call,Quarterly check-in held
+ACT-119,2026-11-08,Priya Nair,ACC-3047,,call,Intro email sent
+ACT-303,2026-11-14,Priya Nair,ACC-3116,,email,Reviewed usage report
+ACT-354,2026-11-11,Priya Nair,ACC-3143,,email,Intro email sent
+ACT-508,2027-03-20,Marcus Obi,ACC-3204,,meeting,Intro email sent
+ACT-656,2026-08-09,Rina Patel,ACC-3262,,email,Sent pricing summary
+ACT-351,2026-10-03,Wes Calder,ACC-3140,,email,Sent pricing summary
+ACT-465,2026-08-20,Priya Nair,ACC-3188,,note,Shared case study
+ACT-545,2027-03-24,Dev Raman,ACC-3217,,call,Shared case study
+ACT-608,2027-01-09,Dev Raman,ACC-3246,,call,Quarterly check-in held
+ACT-689,2027-01-11,Rina Patel,ACC-3276,,note,Quarterly check-in held
+ACT-315,2027-03-06,Dev Raman,ACC-3120,,call,Intro email sent
+ACT-585,2026-09-09,Rina Patel,ACC-3235,,meeting,Quarterly check-in held
+ACT-749,2026-11-30,Tomas Bell,ACC-2212,CON-5201,email,Sent the migration overview he asked for.
+ACT-701,2026-08-11,Wes Calder,ACC-3281,,note,Reviewed usage report
+ACT-734,2027-03-29,Priya Nair,ACC-3295,,note,Sent pricing summary
+ACT-713,2026-10-02,Wes Calder,ACC-3286,,call,Sent pricing summary
+ACT-686,2027-02-21,Marcus Obi,ACC-3274,,note,Sent pricing summary
+ACT-223,2027-03-09,Wes Calder,ACC-3087,,note,Reviewed usage report
+ACT-631,2026-09-12,Wes Calder,ACC-3255,,note,Left voicemail
+ACT-274,2027-03-15,Dev Raman,ACC-3106,,email,Left voicemail
+ACT-521,2026-08-17,Wes Calder,ACC-3207,,call,Sent pricing summary
+ACT-52,2027-03-09,Dev Raman,ACC-3019,,note,Sent pricing summary
+ACT-427,2026-10-14,Marcus Obi,ACC-3174,,email,Sent pricing summary
+ACT-91,2026-10-27,Marcus Obi,ACC-3038,,note,Sent pricing summary
+ACT-391,2027-02-02,Wes Calder,ACC-3161,,call,Shared case study
+ACT-703,2026-09-07,Marcus Obi,ACC-3283,,call,Intro email sent
+ACT-385,2026-09-10,Marcus Obi,ACC-3160,,meeting,Quarterly check-in held
+ACT-142,2027-02-25,Dev Raman,ACC-3054,,call,Reviewed usage report
+ACT-239,2026-10-19,Marcus Obi,ACC-3095,,call,Reviewed usage report
+ACT-335,2026-10-29,Priya Nair,ACC-3130,,meeting,Sent pricing summary
+ACT-558,2026-11-27,Rina Patel,ACC-3222,,email,Left voicemail
+ACT-333,2027-01-18,Dev Raman,ACC-3128,,email,Reviewed usage report
+ACT-397,2026-08-09,Wes Calder,ACC-3162,,note,Reviewed usage report
+ACT-92,2026-10-20,Priya Nair,ACC-3038,,meeting,Quarterly check-in held
+ACT-587,2027-04-09,Wes Calder,ACC-3236,,note,Reviewed usage report
+ACT-197,2026-08-26,Priya Nair,ACC-3078,,note,Shared case study
+ACT-110,2026-09-07,Rina Patel,ACC-3045,,note,Sent pricing summary
+ACT-198,2027-04-05,Rina Patel,ACC-3079,,email,Reviewed usage report
+ACT-58,2027-02-10,Rina Patel,ACC-3023,,note,Intro email sent
+ACT-149,2026-12-10,Marcus Obi,ACC-3060,,note,Intro email sent
+ACT-737,2026-10-20,Dev Raman,ACC-3297,,note,Intro email sent
+ACT-369,2026-08-16,Marcus Obi,ACC-3152,,call,Shared case study
+ACT-723,2026-08-21,Marcus Obi,ACC-3290,,meeting,Sent pricing summary
+ACT-554,2027-04-07,Wes Calder,ACC-3221,,email,Sent pricing summary
+ACT-353,2026-10-31,Marcus Obi,ACC-3142,,note,Intro email sent
+ACT-615,2026-08-11,Marcus Obi,ACC-3249,,note,Left voicemail
+ACT-64,2027-01-17,Rina Patel,ACC-3025,,meeting,Quarterly check-in held
+ACT-589,2026-12-19,Priya Nair,ACC-3236,,note,Sent pricing summary
+ACT-192,2026-11-16,Wes Calder,ACC-3077,,call,Reviewed usage report
+ACT-113,2027-01-16,Dev Raman,ACC-3046,,note,Shared case study
+ACT-94,2027-01-29,Rina Patel,ACC-3038,,email,Left voicemail
+ACT-370,2026-08-08,Dev Raman,ACC-3152,,email,Intro email sent
+ACT-189,2027-02-08,Priya Nair,ACC-3076,,email,Left voicemail
+ACT-124,2027-02-26,Rina Patel,ACC-3048,,meeting,Intro email sent
+ACT-469,2026-08-22,Marcus Obi,ACC-3190,,meeting,Quarterly check-in held
+ACT-146,2027-03-14,Priya Nair,ACC-3059,,call,Left voicemail
+ACT-355,2026-08-14,Rina Patel,ACC-3144,,email,Shared case study
+ACT-230,2027-03-15,Wes Calder,ACC-3089,,meeting,Quarterly check-in held
+ACT-225,2026-08-05,Wes Calder,ACC-3088,,meeting,Sent pricing summary
+ACT-566,2026-11-03,Wes Calder,ACC-3226,,email,Intro email sent
+ACT-513,2026-10-17,Wes Calder,ACC-3205,,meeting,Sent pricing summary
+ACT-564,2026-09-10,Dev Raman,ACC-3225,,email,Sent pricing summary
+ACT-18,2027-04-07,Priya Nair,ACC-3006,,email,Sent pricing summary
+ACT-329,2027-03-26,Dev Raman,ACC-3127,,call,Reviewed usage report
+ACT-420,2027-03-20,Marcus Obi,ACC-3169,,note,Reviewed usage report
+ACT-243,2026-10-26,Dev Raman,ACC-3097,,note,Reviewed usage report
+ACT-154,2026-10-27,Rina Patel,ACC-3061,,email,Reviewed usage report
+ACT-538,2026-11-28,Priya Nair,ACC-3215,,meeting,Quarterly check-in held
+ACT-313,2026-08-21,Dev Raman,ACC-3120,,call,Reviewed usage report
+ACT-339,2027-02-07,Dev Raman,ACC-3133,,call,Left voicemail
+ACT-440,2026-09-02,Wes Calder,ACC-3178,,call,Quarterly check-in held
+ACT-270,2026-12-28,Priya Nair,ACC-3105,,meeting,Quarterly check-in held
+ACT-544,2026-12-11,Rina Patel,ACC-3217,,call,Reviewed usage report
+ACT-250,2026-08-03,Priya Nair,ACC-3099,,email,Quarterly check-in held
+ACT-183,2026-10-01,Dev Raman,ACC-3074,,call,Shared case study
+ACT-265,2026-08-17,Marcus Obi,ACC-3103,,note,Quarterly check-in held
+ACT-235,2026-11-25,Priya Nair,ACC-3092,,call,Left voicemail
+ACT-577,2026-08-24,Priya Nair,ACC-3233,,call,Sent pricing summary
+ACT-248,2027-02-15,Dev Raman,ACC-3099,,note,Left voicemail
+ACT-292,2027-02-27,Wes Calder,ACC-3112,,call,Quarterly check-in held
+ACT-741,2026-12-03,Wes Calder,ACC-3299,,note,Shared case study
+ACT-229,2026-10-04,Marcus Obi,ACC-3089,,note,Sent pricing summary
+ACT-506,2026-12-19,Rina Patel,ACC-3203,,meeting,Left voicemail
+ACT-185,2026-11-20,Rina Patel,ACC-3075,,call,Left voicemail
+ACT-552,2026-11-19,Rina Patel,ACC-3220,,email,Sent pricing summary
+ACT-121,2026-11-02,Dev Raman,ACC-3048,,meeting,Quarterly check-in held
+ACT-284,2026-08-25,Rina Patel,ACC-3110,,note,Left voicemail
+ACT-644,2026-08-25,Priya Nair,ACC-3259,,call,Quarterly check-in held
+ACT-482,2027-03-04,Marcus Obi,ACC-3194,,note,Intro email sent
+ACT-107,2027-01-20,Dev Raman,ACC-3044,,email,Shared case study
+ACT-618,2027-01-18,Dev Raman,ACC-3250,,note,Quarterly check-in held
+ACT-634,2026-08-04,Wes Calder,ACC-3256,,note,Reviewed usage report
+ACT-584,2027-02-01,Rina Patel,ACC-3235,,email,Intro email sent
+ACT-127,2026-12-19,Rina Patel,ACC-3049,,email,Sent pricing summary
+ACT-182,2027-02-15,Wes Calder,ACC-3074,,note,Shared case study
+ACT-208,2027-03-08,Dev Raman,ACC-3082,,meeting,Shared case study
+ACT-350,2026-12-04,Priya Nair,ACC-3140,,meeting,Left voicemail
+ACT-382,2026-09-12,Dev Raman,ACC-3159,,meeting,Sent pricing summary
+ACT-489,2027-02-16,Rina Patel,ACC-3199,,note,Reviewed usage report
+ACT-81,2026-11-25,Marcus Obi,ACC-3032,,call,Sent pricing summary
+ACT-740,2026-11-29,Dev Raman,ACC-3299,,note,Sent pricing summary
+ACT-422,2026-09-22,Priya Nair,ACC-3171,,call,Left voicemail
+ACT-49,2026-10-21,Marcus Obi,ACC-3018,,note,Intro email sent
+ACT-563,2026-12-23,Wes Calder,ACC-3225,,email,Intro email sent
+ACT-40,2026-09-03,Rina Patel,ACC-3015,,call,Reviewed usage report
+ACT-692,2027-02-13,Priya Nair,ACC-3277,,meeting,Shared case study
+ACT-647,2027-01-23,Wes Calder,ACC-3259,,email,Shared case study
+ACT-732,2027-01-20,Rina Patel,ACC-3293,,call,Sent pricing summary
+ACT-45,2027-02-26,Dev Raman,ACC-3017,,call,Reviewed usage report
+ACT-510,2026-10-19,Wes Calder,ACC-3204,,meeting,Sent pricing summary
+ACT-231,2027-03-13,Rina Patel,ACC-3089,,meeting,Reviewed usage report
+ACT-546,2027-02-16,Dev Raman,ACC-3218,,email,Quarterly check-in held
+ACT-213,2026-09-29,Dev Raman,ACC-3084,,email,Left voicemail
+ACT-88,2026-09-17,Priya Nair,ACC-3036,,call,Quarterly check-in held
+ACT-699,2026-12-24,Wes Calder,ACC-3280,,note,Sent pricing summary
+ACT-293,2026-08-19,Dev Raman,ACC-3112,,call,Left voicemail
+ACT-160,2027-03-15,Wes Calder,ACC-3064,,meeting,Sent pricing summary
+ACT-57,2026-11-23,Marcus Obi,ACC-3023,,meeting,Sent pricing summary
+ACT-473,2027-02-25,Dev Raman,ACC-3191,,meeting,Intro email sent
+ACT-679,2026-09-21,Rina Patel,ACC-3272,,email,Left voicemail
+ACT-461,2027-01-10,Rina Patel,ACC-3184,,note,Intro email sent
+ACT-509,2026-12-09,Rina Patel,ACC-3204,,note,Left voicemail
+ACT-571,2026-09-20,Priya Nair,ACC-3228,,meeting,Left voicemail
+ACT-6,2026-10-20,Marcus Obi,ACC-3002,,email,Sent pricing summary
+ACT-466,2026-10-31,Priya Nair,ACC-3189,,call,Intro email sent
+ACT-310,2026-10-15,Dev Raman,ACC-3119,,note,Intro email sent
+ACT-668,2026-09-10,Rina Patel,ACC-3268,,email,Shared case study
+ACT-226,2026-11-22,Dev Raman,ACC-3088,,meeting,Quarterly check-in held
+ACT-515,2026-10-05,Wes Calder,ACC-3206,,email,Quarterly check-in held
+ACT-307,2027-01-13,Priya Nair,ACC-3117,,note,Shared case study
+ACT-442,2027-03-14,Rina Patel,ACC-3179,,email,Left voicemail
+ACT-102,2026-11-14,Wes Calder,ACC-3043,,call,Sent pricing summary
+ACT-209,2027-01-18,Marcus Obi,ACC-3083,,note,Quarterly check-in held
+ACT-237,2026-12-15,Wes Calder,ACC-3094,,meeting,Shared case study
+ACT-262,2027-03-14,Priya Nair,ACC-3102,,meeting,Sent pricing summary
+ACT-100,2026-10-07,Dev Raman,ACC-3041,,note,Shared case study
+ACT-316,2027-03-02,Wes Calder,ACC-3121,,meeting,Shared case study
+ACT-168,2027-02-10,Wes Calder,ACC-3068,,note,Sent pricing summary
+ACT-380,2026-08-26,Priya Nair,ACC-3159,,call,Left voicemail
+ACT-620,2027-03-05,Dev Raman,ACC-3250,,call,Intro email sent
+ACT-346,2027-01-24,Wes Calder,ACC-3136,,note,Quarterly check-in held
+ACT-428,2027-01-07,Marcus Obi,ACC-3174,,call,Sent pricing summary
+ACT-277,2026-12-03,Marcus Obi,ACC-3107,,call,Quarterly check-in held
+ACT-251,2026-08-13,Dev Raman,ACC-3099,,email,Quarterly check-in held
+ACT-99,2027-04-03,Wes Calder,ACC-3041,,email,Reviewed usage report
+ACT-196,2026-11-09,Wes Calder,ACC-3078,,call,Sent pricing summary
+ACT-446,2026-08-02,Wes Calder,ACC-3180,,meeting,Reviewed usage report
+ACT-134,2026-08-28,Dev Raman,ACC-3053,,email,Intro email sent
+ACT-586,2026-12-11,Rina Patel,ACC-3236,,call,Intro email sent
+ACT-294,2027-03-28,Marcus Obi,ACC-3112,,email,Left voicemail
+ACT-426,2026-10-17,Wes Calder,ACC-3173,,note,Quarterly check-in held
+ACT-680,2026-09-11,Wes Calder,ACC-3272,,email,Shared case study
+ACT-523,2026-12-15,Wes Calder,ACC-3207,,meeting,Intro email sent
+ACT-438,2026-08-20,Rina Patel,ACC-3177,,call,Sent pricing summary
+ACT-273,2026-10-07,Priya Nair,ACC-3106,,call,Sent pricing summary
+ACT-38,2026-12-26,Dev Raman,ACC-3014,,call,Intro email sent
+ACT-629,2026-12-23,Marcus Obi,ACC-3254,,note,Intro email sent
+ACT-475,2027-03-15,Marcus Obi,ACC-3191,,note,Shared case study
+ACT-436,2027-02-22,Rina Patel,ACC-3177,,meeting,Sent pricing summary
+ACT-470,2027-01-11,Rina Patel,ACC-3190,,meeting,Intro email sent
+ACT-42,2026-08-07,Wes Calder,ACC-3016,,call,Left voicemail
+ACT-156,2027-01-02,Wes Calder,ACC-3061,,call,Quarterly check-in held
+ACT-4,2026-08-19,Marcus Obi,ACC-3002,,note,Left voicemail
+ACT-199,2027-02-08,Rina Patel,ACC-3080,,call,Reviewed usage report
+ACT-195,2026-12-28,Priya Nair,ACC-3078,,meeting,Sent pricing summary
+ACT-338,2027-01-20,Rina Patel,ACC-3130,,meeting,Left voicemail
+ACT-295,2026-09-13,Priya Nair,ACC-3113,,note,Intro email sent
+ACT-167,2026-12-20,Wes Calder,ACC-3067,,call,Shared case study
+ACT-483,2026-10-26,Marcus Obi,ACC-3196,,meeting,Sent pricing summary
+ACT-114,2026-11-09,Dev Raman,ACC-3046,,note,Shared case study
+ACT-410,2026-11-09,Wes Calder,ACC-3167,,email,Left voicemail
+ACT-157,2027-02-08,Priya Nair,ACC-3061,,email,Left voicemail
+ACT-384,2026-10-30,Rina Patel,ACC-3160,,email,Sent pricing summary
+ACT-330,2026-11-15,Priya Nair,ACC-3127,,meeting,Shared case study
+ACT-236,2026-09-28,Marcus Obi,ACC-3093,,meeting,Reviewed usage report
+ACT-681,2027-02-24,Dev Raman,ACC-3273,,call,Sent pricing summary
+ACT-363,2026-10-27,Dev Raman,ACC-3145,,call,Shared case study
+ACT-257,2027-03-03,Dev Raman,ACC-3101,,note,Quarterly check-in held
+ACT-379,2026-10-11,Dev Raman,ACC-3158,,note,Intro email sent
+ACT-73,2027-03-16,Priya Nair,ACC-3029,,call,Shared case study
+ACT-602,2026-10-14,Dev Raman,ACC-3243,,call,Intro email sent
+ACT-399,2027-01-15,Marcus Obi,ACC-3163,,meeting,Intro email sent
+ACT-221,2026-09-25,Marcus Obi,ACC-3087,,email,Intro email sent
+ACT-409,2027-02-09,Marcus Obi,ACC-3167,,call,Reviewed usage report
+ACT-434,2027-01-31,Dev Raman,ACC-3176,,meeting,Quarterly check-in held
+ACT-407,2026-08-30,Wes Calder,ACC-3167,,call,Left voicemail
+ACT-712,2026-10-14,Priya Nair,ACC-3286,,meeting,Sent pricing summary
+ACT-159,2027-03-11,Marcus Obi,ACC-3063,,call,Reviewed usage report
+ACT-26,2026-11-23,Rina Patel,ACC-3009,,call,Reviewed usage report
+ACT-161,2026-08-16,Marcus Obi,ACC-3066,,email,Left voicemail
+ACT-50,2026-11-15,Rina Patel,ACC-3018,,meeting,Quarterly check-in held
+ACT-646,2027-01-21,Wes Calder,ACC-3259,,note,Left voicemail
+ACT-9,2027-02-21,Wes Calder,ACC-3003,,email,Quarterly check-in held
+ACT-232,2026-08-17,Dev Raman,ACC-3091,,note,Shared case study
+ACT-529,2026-11-27,Priya Nair,ACC-3211,,email,Sent pricing summary
+ACT-439,2027-02-15,Dev Raman,ACC-3178,,note,Sent pricing summary
+ACT-116,2026-08-31,Priya Nair,ACC-3046,,call,Shared case study
+ACT-576,2027-01-16,Marcus Obi,ACC-3232,,meeting,Sent pricing summary
+ACT-367,2026-12-30,Wes Calder,ACC-3152,,note,Intro email sent
+ACT-218,2027-02-06,Rina Patel,ACC-3085,,note,Reviewed usage report
+ACT-165,2027-02-13,Priya Nair,ACC-3067,,call,Left voicemail
+ACT-276,2026-08-09,Marcus Obi,ACC-3107,,call,Intro email sent
+ACT-555,2026-11-07,Rina Patel,ACC-3221,,meeting,Left voicemail
+ACT-349,2026-08-23,Priya Nair,ACC-3138,,meeting,Reviewed usage report
+ACT-449,2026-09-01,Wes Calder,ACC-3182,,email,Quarterly check-in held
+ACT-411,2026-10-08,Rina Patel,ACC-3168,,call,Left voicemail
+ACT-359,2027-01-17,Rina Patel,ACC-3145,,email,Intro email sent
+ACT-84,2027-03-25,Marcus Obi,ACC-3033,,note,Reviewed usage report
+ACT-206,2026-11-25,Dev Raman,ACC-3082,,meeting,Intro email sent
+ACT-670,2027-01-09,Dev Raman,ACC-3269,,email,Sent pricing summary
+ACT-222,2026-11-17,Marcus Obi,ACC-3087,,call,Intro email sent
+ACT-424,2026-08-05,Priya Nair,ACC-3173,,call,Left voicemail
+ACT-674,2027-03-31,Dev Raman,ACC-3270,,note,Quarterly check-in held
+ACT-416,2026-11-16,Wes Calder,ACC-3169,,meeting,Shared case study
+ACT-451,2026-09-16,Priya Nair,ACC-3182,,call,Sent pricing summary
+ACT-478,2026-09-28,Wes Calder,ACC-3193,,call,Sent pricing summary
+ACT-336,2026-12-19,Rina Patel,ACC-3130,,call,Shared case study
+ACT-702,2027-03-23,Priya Nair,ACC-3282,,call,Reviewed usage report
+ACT-648,2026-09-26,Wes Calder,ACC-3259,,note,Left voicemail
+ACT-69,2026-12-22,Rina Patel,ACC-3026,,call,Reviewed usage report
+ACT-725,2026-10-29,Marcus Obi,ACC-3291,,call,Shared case study
+ACT-151,2026-11-14,Rina Patel,ACC-3060,,email,Intro email sent
+ACT-388,2026-11-24,Rina Patel,ACC-3161,,note,Sent pricing summary
+ACT-214,2026-11-03,Wes Calder,ACC-3084,,email,Sent pricing summary
+ACT-662,2026-09-07,Rina Patel,ACC-3266,,call,Left voicemail
+ACT-697,2026-12-01,Wes Calder,ACC-3279,,meeting,Intro email sent
+ACT-612,2027-01-10,Rina Patel,ACC-3248,,email,Quarterly check-in held
+ACT-593,2026-10-20,Rina Patel,ACC-3237,,call,Intro email sent
+ACT-131,2026-09-22,Rina Patel,ACC-3050,,note,Quarterly check-in held
+ACT-29,2027-03-08,Rina Patel,ACC-3009,,email,Left voicemail
+ACT-174,2026-10-11,Marcus Obi,ACC-3069,,note,Reviewed usage report
+ACT-664,2026-11-27,Wes Calder,ACC-3267,,meeting,Intro email sent
+ACT-726,2026-12-12,Marcus Obi,ACC-3291,,note,Shared case study
+ACT-471,2027-01-15,Marcus Obi,ACC-3190,,meeting,Reviewed usage report
+ACT-179,2026-10-15,Rina Patel,ACC-3070,,call,Shared case study
+ACT-675,2027-01-06,Rina Patel,ACC-3270,,meeting,Quarterly check-in held
+ACT-87,2026-09-23,Marcus Obi,ACC-3035,,meeting,Left voicemail
+ACT-21,2026-08-19,Wes Calder,ACC-3008,,meeting,Left voicemail
+ACT-95,2027-02-21,Marcus Obi,ACC-3040,,meeting,Sent pricing summary
+ACT-592,2027-02-15,Dev Raman,ACC-3237,,note,Left voicemail
+ACT-46,2026-11-21,Dev Raman,ACC-3017,,email,Reviewed usage report
+ACT-490,2026-09-07,Rina Patel,ACC-3199,,email,Shared case study
+ACT-150,2026-11-17,Wes Calder,ACC-3060,,email,Reviewed usage report
+ACT-661,2027-04-07,Dev Raman,ACC-3266,,email,Quarterly check-in held
+ACT-611,2026-12-19,Priya Nair,ACC-3248,,email,Left voicemail
+ACT-665,2026-12-27,Wes Calder,ACC-3267,,meeting,Intro email sent
+ACT-188,2026-11-04,Wes Calder,ACC-3076,,note,Quarterly check-in held
+ACT-366,2026-10-13,Marcus Obi,ACC-3152,,call,Intro email sent
+ACT-298,2027-03-01,Marcus Obi,ACC-3114,,meeting,Reviewed usage report
+ACT-24,2027-01-09,Marcus Obi,ACC-3008,,email,Intro email sent
+ACT-468,2026-12-25,Rina Patel,ACC-3189,,note,Intro email sent
+ACT-432,2026-08-08,Wes Calder,ACC-3176,,call,Sent pricing summary
+ACT-41,2027-03-14,Wes Calder,ACC-3016,,meeting,Reviewed usage report
+ACT-162,2027-03-04,Dev Raman,ACC-3066,,call,Intro email sent
+ACT-108,2026-11-24,Dev Raman,ACC-3044,,note,Quarterly check-in held
+ACT-2,2026-12-10,Priya Nair,ACC-3002,,call,Sent pricing summary
+ACT-720,2026-08-09,Priya Nair,ACC-3289,,note,Reviewed usage report
+ACT-268,2026-10-25,Dev Raman,ACC-3104,,meeting,Quarterly check-in held
+ACT-450,2026-10-07,Marcus Obi,ACC-3182,,email,Shared case study
+ACT-234,2027-03-21,Marcus Obi,ACC-3092,,email,Reviewed usage report
+ACT-256,2026-09-02,Priya Nair,ACC-3101,,email,Reviewed usage report
+ACT-613,2026-12-03,Priya Nair,ACC-3249,,call,Quarterly check-in held
+ACT-739,2027-01-31,Rina Patel,ACC-3298,,call,Shared case study
+ACT-34,2027-03-26,Marcus Obi,ACC-3010,,call,Left voicemail
+ACT-540,2026-11-19,Wes Calder,ACC-3216,,note,Intro email sent
+ACT-138,2027-03-18,Rina Patel,ACC-3053,,note,Shared case study
+ACT-308,2026-09-12,Priya Nair,ACC-3119,,meeting,Quarterly check-in held
+ACT-460,2026-12-14,Rina Patel,ACC-3184,,meeting,Intro email sent
+ACT-714,2026-12-17,Marcus Obi,ACC-3287,,email,Shared case study
+ACT-306,2027-03-23,Wes Calder,ACC-3117,,email,Left voicemail
+ACT-641,2027-04-01,Dev Raman,ACC-3257,,note,Sent pricing summary
+ACT-539,2027-02-03,Rina Patel,ACC-3215,,note,Sent pricing summary
+ACT-11,2026-09-19,Marcus Obi,ACC-3003,,note,Shared case study
+ACT-224,2026-09-01,Marcus Obi,ACC-3087,,meeting,Reviewed usage report
+ACT-663,2026-12-26,Wes Calder,ACC-3266,,meeting,Left voicemail
+ACT-285,2027-01-14,Marcus Obi,ACC-3110,,call,Shared case study
+ACT-520,2026-08-07,Marcus Obi,ACC-3207,,email,Intro email sent
+ACT-35,2026-12-23,Rina Patel,ACC-3014,,email,Intro email sent
+ACT-10,2027-02-12,Marcus Obi,ACC-3003,,email,Quarterly check-in held
+ACT-667,2026-09-25,Wes Calder,ACC-3268,,email,Reviewed usage report
+ACT-498,2026-10-16,Priya Nair,ACC-3201,,email,Quarterly check-in held
+ACT-172,2027-01-24,Marcus Obi,ACC-3069,,call,Sent pricing summary
+ACT-101,2027-04-09,Priya Nair,ACC-3042,,meeting,Sent pricing summary
+ACT-654,2027-02-01,Wes Calder,ACC-3261,,meeting,Quarterly check-in held
