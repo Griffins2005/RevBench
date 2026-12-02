@@ -1,0 +1,20 @@
+{
+  "key": "3af38890d0ab656545e5cdcfa4b16a5eeafe88df2f3ee103",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/email_Veridian_Health_RE_Roster_from_IT.md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/email_Veridian_Health_RE_Care_Coordination_commercial_position.md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/slack_DM_marcus.lee_2027-01-04.md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}

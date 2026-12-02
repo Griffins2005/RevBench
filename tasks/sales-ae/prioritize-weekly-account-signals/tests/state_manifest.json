@@ -1,0 +1,20 @@
+{
+  "key": "b56ba84592bf3a704d1858ca0ee09b053a148234113f4f1e",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/Slack DM - Mia Torres.md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/Gmail - Jenna Holloway - Roundtable attendee list.md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/Slack DM - Tasha Greene.md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}

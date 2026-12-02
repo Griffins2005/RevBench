@@ -1,0 +1,1076 @@
+{
+ "retier": {
+  "Aspenwood Textiles": [
+   "B",
+   "C"
+  ],
+  "Allerton Freight": [
+   "C",
+   "B"
+  ],
+  "Merrimac Logistics": [
+   "C",
+   "B"
+  ],
+  "Sterling Bottling": [
+   "B",
+   "C"
+  ],
+  "Eastwick Freight": [
+   "B",
+   "C"
+  ],
+  "Thornbury Packaging": [
+   "C",
+   "B"
+  ],
+  "Rainier Paper": [
+   "B",
+   "C"
+  ],
+  "Midland Ag Supply": [
+   "A",
+   "B"
+  ],
+  "Midland Steel": [
+   "C",
+   "B"
+  ],
+  "Eastwick Metals": [
+   "C",
+   "B"
+  ]
+ },
+ "retier_date": "2026-10-05",
+ "e1": [
+  [
+   "Theo Lindgren",
+   "Penhallow Castings",
+   "2026-10-01"
+  ],
+  [
+   "Amara Osei",
+   "Haverford Seals",
+   "2026-10-22"
+  ],
+  [
+   "Theo Lindgren",
+   "Lockhart Packaging",
+   "2026-09-22"
+  ],
+  [
+   "Theo Lindgren",
+   "Amberly Ag Supply",
+   "2026-10-02"
+  ],
+  [
+   "Theo Lindgren",
+   "Fletcher Glass",
+   "2026-10-05"
+  ],
+  [
+   "Theo Lindgren",
+   "Castell Paper",
+   "2026-10-16"
+  ],
+  [
+   "Theo Lindgren",
+   "Maywood Plastics",
+   "2026-10-28"
+  ],
+  [
+   "Theo Lindgren",
+   "Castell Paper",
+   "2026-10-09"
+  ],
+  [
+   "Theo Lindgren",
+   "Silverton Logistics",
+   "2026-10-02"
+  ],
+  [
+   "Amara Osei",
+   "Brookhaven Fabrication",
+   "2026-10-30"
+  ],
+  [
+   "Amara Osei",
+   "Torrance Rubber",
+   "2026-10-28"
+  ],
+  [
+   "Amara Osei",
+   "Edgerton Trucking",
+   "2026-10-29"
+  ]
+ ],
+ "raw_meetings": {
+  "Theo Lindgren": 39,
+  "Amara Osei": 25
+ },
+ "raw_pipeline": {
+  "Theo": 1017000,
+  "Amara": 333000
+ },
+ "prep_account": "Barrow Ag Supply",
+ "metrics": {
+  "theo": [
+   19,
+   9,
+   108
+  ],
+  "theo_after_e2": [
+   18,
+   9,
+   107
+  ],
+  "amara": [
+   13,
+   5,
+   71
+  ],
+  "theo_d30": [
+   5,
+   52
+  ],
+  "theo_d60": [
+   11,
+   7,
+   94
+  ],
+  "amara_d30": [
+   5,
+   44
+  ]
+ },
+ "meetings": {
+  "Theo Lindgren": [
+   {
+    "date": "2026-08-26",
+    "account": "Dunmore Paper",
+    "attendee": "Hollis Vance",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-08-31",
+    "account": "Sterling Bottling",
+    "attendee": "Kara Mattson",
+    "title": "Chief Financial Officer",
+    "level": "C-level",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Jalen Brooks",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-08-31",
+    "account": "Pinecrest Tool & Die",
+    "attendee": "Gemma Castro",
+    "title": "IT Director",
+    "level": "Director",
+    "function": "IT",
+    "status": "Canceled",
+    "booked_by": "Theo Lindgren",
+    "category": "canceled"
+   },
+   {
+    "date": "2026-09-01",
+    "account": "Gresham Metals",
+    "attendee": "Wade Blaine",
+    "title": "Director of Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Rescheduled",
+    "booked_by": "Jalen Brooks",
+    "category": "rescheduled"
+   },
+   {
+    "date": "2026-09-01",
+    "account": "Ambrose Tile",
+    "attendee": "Nico Reyes",
+    "title": "Director of Finance",
+    "level": "Director",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-02",
+    "account": "Calumet Foods",
+    "attendee": "Kara Dunlap",
+    "title": "VP Marketing",
+    "level": "VP",
+    "function": "Marketing",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "persona"
+   },
+   {
+    "date": "2026-09-03",
+    "account": "Gresham Metals",
+    "attendee": "Wade Blaine",
+    "title": "Director of Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Jalen Brooks",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Fairmont Textiles",
+    "attendee": "Kat Hicks",
+    "title": "ERP Manager",
+    "level": "Manager",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Fairmont Textiles",
+    "attendee": "Kat Hicks",
+    "title": "ERP Manager",
+    "level": "Manager",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "duplicate"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Sandford Paper",
+    "attendee": "Mitch Brandt",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Jalen Brooks",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Leland Rubber",
+    "attendee": "Ben Kowalski",
+    "title": "Operations Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "No-show",
+    "booked_by": "Theo Lindgren",
+    "category": "no-show"
+   },
+   {
+    "date": "2026-09-14",
+    "account": "Allerton Freight",
+    "attendee": "Leon Albers",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "tier C"
+   },
+   {
+    "date": "2026-09-14",
+    "account": "Sterling Bottling",
+    "attendee": "Kara Mattson",
+    "title": "Chief Financial Officer",
+    "level": "C-level",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-15",
+    "account": "Pembrook Industries",
+    "attendee": "Rita Thorne",
+    "title": "IT Support Specialist",
+    "level": "Individual contributor",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "persona"
+   },
+   {
+    "date": "2026-09-21",
+    "account": "Fairmont Textiles",
+    "attendee": "Kat Hicks",
+    "title": "ERP Manager",
+    "level": "Manager",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-22",
+    "account": "Lockhart Packaging",
+    "attendee": "Tonya Vogel",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-23",
+    "account": "Gresham Metals",
+    "attendee": "Wade Blaine",
+    "title": "Director of Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-24",
+    "account": "Dunmore Paper",
+    "attendee": "Hollis Vance",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-25",
+    "account": "Linden Metals",
+    "attendee": "Rachel Thorne",
+    "title": "Operations Analyst",
+    "level": "Individual contributor",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "persona"
+   },
+   {
+    "date": "2026-10-01",
+    "account": "Penhallow Castings",
+    "attendee": "Connor Meyer",
+    "title": "Plant Director",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-02",
+    "account": "Amberly Ag Supply",
+    "attendee": "Aaron Castro",
+    "title": "Director, Warehouse Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-02",
+    "account": "Silverton Logistics",
+    "attendee": "Keith Novak",
+    "title": "Director of Continuous Improvement",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "tier C"
+   },
+   {
+    "date": "2026-10-05",
+    "account": "Fletcher Glass",
+    "attendee": "Andre Yoder",
+    "title": "Logistics Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-06",
+    "account": "Corvane Logistics",
+    "attendee": "Cecil Kline",
+    "title": "Director, Yard Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-09",
+    "account": "Castell Paper",
+    "attendee": "Reed Olsen",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "No-show",
+    "booked_by": "Theo Lindgren",
+    "category": "no-show"
+   },
+   {
+    "date": "2026-10-12",
+    "account": "Fletcher Glass",
+    "attendee": "Andre Yoder",
+    "title": "Logistics Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-10-12",
+    "account": "Lockhart Packaging",
+    "attendee": "Tonya Vogel",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-10-13",
+    "account": "Quarry Ridge Aggregates",
+    "attendee": "Toby Mattson",
+    "title": "VP Plant Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-13",
+    "account": "Quarry Ridge Aggregates",
+    "attendee": "Toby Mattson",
+    "title": "VP Plant Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "duplicate"
+   },
+   {
+    "date": "2026-10-16",
+    "account": "Castell Paper",
+    "attendee": "Reed Olsen",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-20",
+    "account": "Ironvale Freight",
+    "attendee": "Maureen Kaplan",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Rescheduled",
+    "booked_by": "Theo Lindgren",
+    "category": "rescheduled"
+   },
+   {
+    "date": "2026-10-22",
+    "account": "Ironvale Freight",
+    "attendee": "Maureen Kaplan",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-22",
+    "account": "Barrow Ag Supply",
+    "attendee": "Sam Whitaker",
+    "title": "Sales Manager, Enterprise Central",
+    "level": "Manager",
+    "function": "Sales",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "internal"
+   },
+   {
+    "date": "2026-10-26",
+    "account": "Corvane Logistics",
+    "attendee": "Cecil Kline",
+    "title": "Director, Yard Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-10-27",
+    "account": "Brackenridge Foods",
+    "attendee": "Gemma Ellison",
+    "title": "Warehouse Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-28",
+    "account": "Maywood Plastics",
+    "attendee": "Tonya Kaplan",
+    "title": "VP Finance",
+    "level": "VP",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-28",
+    "account": "Bayless Bottling",
+    "attendee": "Karl Thorne",
+    "title": "Director, Yard Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "off-list"
+   },
+   {
+    "date": "2026-10-29",
+    "account": "Crestline Industries",
+    "attendee": "Jared Blaine",
+    "title": "Director of IT",
+    "level": "Director",
+    "function": "IT",
+    "status": "Canceled",
+    "booked_by": "Theo Lindgren",
+    "category": "canceled"
+   },
+   {
+    "date": "2026-10-29",
+    "account": "Dunmore Paper",
+    "attendee": "Hollis Vance",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-10-30",
+    "account": "Aspenwood Textiles",
+    "attendee": "Pete Kaplan",
+    "title": "Production Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "tier C"
+   },
+   {
+    "date": "2026-11-02",
+    "account": "Shelton Warehousing",
+    "attendee": "Patrice Pace",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-02",
+    "account": "Castell Paper",
+    "attendee": "Reed Olsen",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-03",
+    "account": "Sutter Valve",
+    "attendee": "Sadie Schultz",
+    "title": "Finance Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-03",
+    "account": "Castell Printing",
+    "attendee": "Max Larsen",
+    "title": "Warehouse Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-03",
+    "account": "Brackenridge Foods",
+    "attendee": "Mateo Dunlap",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "repeat"
+   },
+   {
+    "date": "2026-11-04",
+    "account": "Pembrook Fabrication",
+    "attendee": "Caleb Roth",
+    "title": "Logistics Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-09",
+    "account": "Rutherford Plastics",
+    "attendee": "Rick Pace",
+    "title": "Director of Continuous Improvement",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "off-list"
+   },
+   {
+    "date": "2026-11-09",
+    "account": "Sutter Valve",
+    "attendee": "Quinn Fischer",
+    "title": "AP Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "repeat"
+   },
+   {
+    "date": "2026-11-09",
+    "account": "Shelton Warehousing",
+    "attendee": "Patrice Pace",
+    "title": "Plant Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-10",
+    "account": "Ironvale Freight",
+    "attendee": "Maureen Kaplan",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-11",
+    "account": "Pembrook Fabrication",
+    "attendee": "Caleb Roth",
+    "title": "Logistics Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-12",
+    "account": "Silverton Bottling",
+    "attendee": "Neil Adler",
+    "title": "Operations Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "No-show",
+    "booked_by": "Theo Lindgren",
+    "category": "no-show"
+   },
+   {
+    "date": "2026-11-12",
+    "account": "Atlas Cloud (internal)",
+    "attendee": "Joanna Petrakis",
+    "title": "Sales Enablement Lead",
+    "level": "Director",
+    "function": "Sales",
+    "status": "Held",
+    "booked_by": "Theo Lindgren",
+    "category": "internal"
+   }
+  ],
+  "Amara Osei": [
+   {
+    "date": "2026-08-24",
+    "account": "Hawthorne Plastics",
+    "attendee": "Harper Lowe",
+    "title": "Chief Financial Officer",
+    "level": "C-level",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-08-25",
+    "account": "Quimby Packaging",
+    "attendee": "Toby Hruska",
+    "title": "Production Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Jalen Brooks",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-08-26",
+    "account": "Selby Industries",
+    "attendee": "Heidi Brennan",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-08-27",
+    "account": "Calloway Paperboard",
+    "attendee": "Marcy Lam",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-08-27",
+    "account": "Calloway Paperboard",
+    "attendee": "Marcy Lam",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "duplicate"
+   },
+   {
+    "date": "2026-08-31",
+    "account": "Delacroix Foundry",
+    "attendee": "Tamara Kemp",
+    "title": "Production Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Rescheduled",
+    "booked_by": "Jalen Brooks",
+    "category": "rescheduled"
+   },
+   {
+    "date": "2026-09-02",
+    "account": "Delacroix Foundry",
+    "attendee": "Tamara Kemp",
+    "title": "Production Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Jalen Brooks",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-09-08",
+    "account": "Quimby Packaging",
+    "attendee": "Julia Ramos",
+    "title": "Warehouse Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "repeat"
+   },
+   {
+    "date": "2026-09-08",
+    "account": "Calloway Paperboard",
+    "attendee": "Marcy Lam",
+    "title": "Accounting Manager",
+    "level": "Manager",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-09",
+    "account": "Ramsey Bottling",
+    "attendee": "Cecil Holt",
+    "title": "IT Director",
+    "level": "Director",
+    "function": "IT",
+    "status": "Canceled",
+    "booked_by": "Amara Osei",
+    "category": "canceled"
+   },
+   {
+    "date": "2026-09-09",
+    "account": "Hawthorne Plastics",
+    "attendee": "Harper Lowe",
+    "title": "Chief Financial Officer",
+    "level": "C-level",
+    "function": "Finance",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Merrimac Logistics",
+    "attendee": "Jada Zeller",
+    "title": "Director, Yard Operations",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "tier C"
+   },
+   {
+    "date": "2026-09-10",
+    "account": "Eastwick Building Products",
+    "attendee": "Ethan Lam",
+    "title": "Director of Continuous Improvement",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "off-list"
+   },
+   {
+    "date": "2026-09-11",
+    "account": "Abernathy Textiles",
+    "attendee": "Yolanda Sauer",
+    "title": "Warehouse Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "No-show",
+    "booked_by": "Amara Osei",
+    "category": "no-show"
+   },
+   {
+    "date": "2026-09-11",
+    "account": "Holloway Tool & Die",
+    "attendee": "Kara Keane",
+    "title": "Logistics Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "tier C"
+   },
+   {
+    "date": "2026-10-21",
+    "account": "Atlas Cloud (internal)",
+    "attendee": "Joanna Petrakis",
+    "title": "Sales Enablement Lead",
+    "level": "Director",
+    "function": "Sales",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "internal"
+   },
+   {
+    "date": "2026-10-22",
+    "account": "Haverford Seals",
+    "attendee": "Gavin Carver",
+    "title": "Director of Continuous Improvement",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-26",
+    "account": "Ostrander Components",
+    "attendee": "Alicia Flores",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-26",
+    "account": "Birchall Plastics",
+    "attendee": "Chloe Pace",
+    "title": "Production Planner",
+    "level": "Individual contributor",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "persona"
+   },
+   {
+    "date": "2026-10-28",
+    "account": "Mercer Hydraulics",
+    "attendee": "Beatriz Ulrich",
+    "title": "Operations Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-28",
+    "account": "Torrance Rubber",
+    "attendee": "Omar Pratt",
+    "title": "Shared Services Manager",
+    "level": "Manager",
+    "function": "Shared Services",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-10-29",
+    "account": "Edgerton Trucking",
+    "attendee": "Tonya Schultz",
+    "title": "Shared Services Manager",
+    "level": "Manager",
+    "function": "Shared Services",
+    "status": "No-show",
+    "booked_by": "Amara Osei",
+    "category": "no-show"
+   },
+   {
+    "date": "2026-10-30",
+    "account": "Brookhaven Fabrication",
+    "attendee": "Seth Brooks",
+    "title": "Operations Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-02",
+    "account": "Goldfield Chemicals",
+    "attendee": "Colin Meyer",
+    "title": "ERP Manager",
+    "level": "Manager",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-03",
+    "account": "Merrimac Industries",
+    "attendee": "Vera Benson",
+    "title": "VP Marketing",
+    "level": "VP",
+    "function": "Marketing",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "persona"
+   },
+   {
+    "date": "2026-11-04",
+    "account": "Talbrook Plastics",
+    "attendee": "Vera Wagner",
+    "title": "Director of IT",
+    "level": "Director",
+    "function": "IT",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-05",
+    "account": "Edgerton Trucking",
+    "attendee": "Tonya Schultz",
+    "title": "Shared Services Manager",
+    "level": "Manager",
+    "function": "Shared Services",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "qualified"
+   },
+   {
+    "date": "2026-11-05",
+    "account": "Ostrander Components",
+    "attendee": "Alicia Flores",
+    "title": "VP Operations",
+    "level": "VP",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-06",
+    "account": "Mercer Hydraulics",
+    "attendee": "Beatriz Ulrich",
+    "title": "Operations Manager",
+    "level": "Manager",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-09",
+    "account": "Torrance Rubber",
+    "attendee": "Omar Pratt",
+    "title": "Shared Services Manager",
+    "level": "Manager",
+    "function": "Shared Services",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   },
+   {
+    "date": "2026-11-11",
+    "account": "Haverford Seals",
+    "attendee": "Gavin Carver",
+    "title": "Director of Continuous Improvement",
+    "level": "Director",
+    "function": "Operations",
+    "status": "Held",
+    "booked_by": "Amara Osei",
+    "category": "follow-up"
+   }
+  ]
+ }
+}

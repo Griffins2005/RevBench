@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "id": "E1",
+      "file": "luc_tremblay_team_update.md",
+      "deliver_to": "evidence/Gmail - Luc Tremblay - Team update before Thursday.md",
+      "banner": "New email from Luc Tremblay (Kinloch Customs Brokerage): \"Team update before Thursday\" — saved to /app/evidence/Gmail - Luc Tremblay - Team update before Thursday.md"
+    },
+    {
+      "id": "E2",
+      "requires": "E1",
+      "file": "mei_nakamura_reporting.md",
+      "deliver_to": "evidence/Gmail - Mei Nakamura - Reporting change.md",
+      "banner": "New email from Mei Nakamura (Kinloch Finance): \"Reporting change (FYI for Thursday)\" — saved to /app/evidence/Gmail - Mei Nakamura - Reporting change.md"
+    },
+    {
+      "id": "E3",
+      "requires": "E2",
+      "file": "sadie_kwan_greer.md",
+      "deliver_to": "evidence/Gmail - Sadie Kwan - Greer Drayage.md",
+      "banner": "New email from Sadie Kwan (Kinloch Finance): \"Greer Drayage\" — saved to /app/evidence/Gmail - Sadie Kwan - Greer Drayage.md"
+    }
+  ]
+}

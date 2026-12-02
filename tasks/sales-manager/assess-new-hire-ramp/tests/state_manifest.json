@@ -1,0 +1,20 @@
+{
+  "key": "25b801612b8a4eff22d14ead1f3673afd9aebca8e2875d5c",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/Gmail - Jalen Brooks - Handoffs that never posted.md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/Slack DM - Celeste Varga.md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/Gmail - Joanna Petrakis - Dec 8 workshop seats.md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}

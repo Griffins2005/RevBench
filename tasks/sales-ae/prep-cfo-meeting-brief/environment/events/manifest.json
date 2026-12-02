@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "id": "E1",
+      "file": "teresa_molina_new_time.md",
+      "deliver_to": "evidence/Gmail - Teresa Molina - RE Meeting with Laura Whitcombe.md",
+      "banner": "New email from Teresa Molina (EA to the CFO, Pemberton): \"RE: Meeting with Laura Whitcombe\" — saved to /app/evidence/Gmail - Teresa Molina - RE Meeting with Laura Whitcombe.md"
+    },
+    {
+      "id": "E2",
+      "requires": "E1",
+      "file": "mei_tanaka_scope.md",
+      "deliver_to": "evidence/Gmail - Mei Tanaka.md",
+      "banner": "New email from Mei Tanaka (Strategic Sourcing, Pemberton): \"Tomorrow's meeting\" — saved to /app/evidence/Gmail - Mei Tanaka.md"
+    },
+    {
+      "id": "E3",
+      "requires": "E2",
+      "file": "deal_desk_dd2291.md",
+      "deliver_to": "evidence/Slack - deal-desk-central DD-2291.md",
+      "banner": "New Slack message in #deal-desk-central: \"DD-2291 · Pemberton Packaging Group · APPROVED\" — saved to /app/evidence/Slack - deal-desk-central DD-2291.md"
+    }
+  ]
+}

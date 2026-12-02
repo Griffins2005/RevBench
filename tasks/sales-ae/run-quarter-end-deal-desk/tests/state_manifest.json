@@ -1,0 +1,20 @@
+{
+  "key": "5f6f8548c89000054e9c46f72174ca44297243f91713e816",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/Gmail - Helen Brandt (Finance).md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/Gmail - Ray Bishop (Northgate).md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/Gmail - Dana Kowalski (Northgate).md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}

@@ -1,0 +1,20 @@
+{
+  "key": "cbc0975c415ca0b94afdcdeb4248407d0d1a46a0c1c6ca23",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/Slack DM - Kwame Asante.md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/Gmail - Lena Wu - Deal registration Thornbury Foods.md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/Slack DM - Sofie Jansen.md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}

@@ -1,0 +1,20 @@
+{
+  "key": "e9a4fd9a95f7bb5d364b352c709f8fa7e919d0d2790aefcb",
+  "events": [
+    {
+      "id": "E1",
+      "deliver_to": "evidence/Gmail - Luc Tremblay - Team update before Thursday.md"
+    },
+    {
+      "id": "E2",
+      "deliver_to": "evidence/Gmail - Mei Nakamura - Reporting change.md",
+      "requires": "E1"
+    },
+    {
+      "id": "E3",
+      "deliver_to": "evidence/Gmail - Sadie Kwan - Greer Drayage.md",
+      "requires": "E2"
+    }
+  ],
+  "people": []
+}
