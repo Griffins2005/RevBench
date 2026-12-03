@@ -9,3 +9,9 @@ environment:
     - security.debian.org
     - registry.npmjs.org
     - storage.googleapis.com
+
+# Hosts the grader may call. api.portkey.ai is already allowed in each task.
+# api.openai.com is added so a plain OpenAI key (JUDGE_API_KEY) works for grading.
+verifier:
+  extra_allowed_hosts:
+    - api.openai.com

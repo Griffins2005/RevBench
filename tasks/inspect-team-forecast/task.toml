@@ -51,7 +51,9 @@ start_interval_sec = 2.0
 retries = 10
 
 [verifier.env]
-PORTKEY_API_KEY = "${PORTKEY_API_KEY_REVENUEBENCH}"
+PORTKEY_API_KEY = "${PORTKEY_API_KEY_REVENUEBENCH:-}"
+JUDGE_API_KEY = "${JUDGE_API_KEY:-}"
+JUDGE_BASE_URL = "${JUDGE_BASE_URL:-}"
 JUDGE_MODEL = "${JUDGE_MODEL:-@openai/gpt-5.5}"
 
 [solution.env]
