@@ -105,7 +105,7 @@ def main() -> None:
     forbidden = collect_forbidden(task_dir)
     canary = task_canary(task_dir)
     failures = 0
-    inputs = INPUTS(task)
+    inputs = ROOT / "_inputs" / task
     for sub in CHECK_DIRS:
         d = inputs / sub
         if not d.is_dir():
@@ -122,10 +122,6 @@ def main() -> None:
             else:
                 print(f"ok   {f.relative_to(ROOT)}")
     sys.exit(1 if failures else 0)
-
-
-def INPUTS(task: str) -> Path:
-    return ROOT / "_inputs" / task
 
 
 if __name__ == "__main__":

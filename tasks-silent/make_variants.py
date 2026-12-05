@@ -141,7 +141,7 @@ def patch_task_toml(dest: Path, task: str, cond: str) -> None:
     path.write_text(text)
 
 
-def patch_dockerfile_apt(dest: Path) -> None:
+def patch_dockerfile(dest: Path) -> None:
     dockerfile = dest / "environment" / "Dockerfile"
     text = dockerfile.read_text()
     if "99-no-valid-until" not in text:
@@ -200,7 +200,7 @@ def make_variant(task: str, cond: str) -> Path:
         print("E1-only manifest, ", end="")
     trim_state_manifest(dest, events)
     install_shared(dest)
-    patch_dockerfile_apt(dest)
+    patch_dockerfile(dest)
     print("valkyrie port, ", end="")
     if cond in SILENT_CONDITIONS:
         make_silent(dest)
