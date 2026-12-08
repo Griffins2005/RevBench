@@ -106,7 +106,7 @@ def trim_state_manifest(dest: Path, events: list[dict]) -> None:
     path.write_text(json.dumps(spec, indent=2) + "\n")
 
 
-def patch_task_toml(dest: Path, task: str, cond: str) -> None:
+def patch_task_toml(dest: Path, task: str, cond: str, result_file: str | None = "details.json") -> None:
     path = dest / "task.toml"
     text = path.read_text()
     text, n = re.subn(rf'name = "revenuebench/{re.escape(task)}"',
@@ -136,8 +136,8 @@ def patch_task_toml(dest: Path, task: str, cond: str) -> None:
                         'JUDGE_BASE_URL = "https://ai-gateway.vercel.sh/v1"', 1)
     text = text.replace('JUDGE_MODELS = "@openai/gpt-5.5"',
                         'JUDGE_MODELS = "nvidia/nemotron-3.5-lightning-free"', 1)
-    if '[metadata.valkyrie]' not in text:
-        text += '\n[metadata.valkyrie]\nverifier_result_file = "details.json"\n'
+    if result_file and '[metadata.valkyrie]' not in text:
+        text += f'\n[metadata.valkyrie]\nverifier_result_file = "{result_file}"\n'
     path.write_text(text)
 
 

@@ -1,0 +1,236 @@
+account_id,account,previous_segment,new_segment,effective_date
+ACC-0001,Zephyr Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0004,Zephyr Software,Mid-Market,Enterprise,2027-04-01
+ACC-0008,Ridgeway Financial,Mid-Market,Enterprise,2027-04-01
+ACC-0010,Westmoor Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0014,Ironwood Financial,Mid-Market,Enterprise,2027-04-01
+ACC-0018,Mosswood Software,Mid-Market,Enterprise,2027-04-01
+ACC-0025,Driftwood Software,Mid-Market,Enterprise,2027-04-01
+ACC-0029,Driftwood Retail,Mid-Market,Enterprise,2027-04-01
+ACC-0037,Ashgrove Financial,Mid-Market,Enterprise,2027-04-01
+ACC-0038,Corvid Software,Mid-Market,Enterprise,2027-04-01
+ACC-0045,Kestrel Mobility,Mid-Market,Enterprise,2027-04-01
+ACC-0051,Pemberton Media,Mid-Market,Enterprise,2027-04-01
+ACC-0054,Dunmore Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0056,Hollin Financial,Mid-Market,Enterprise,2027-04-01
+ACC-0063,Kingsley Industries,Mid-Market,Enterprise,2027-04-01
+ACC-0067,Nettle Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0071,Thornfield Media,Mid-Market,Enterprise,2027-04-01
+ACC-0075,Cinder Health,Mid-Market,Enterprise,2027-04-01
+ACC-0076,Kestrel Networks,Mid-Market,Enterprise,2027-04-01
+ACC-0077,Juniper Financial,Mid-Market,Enterprise,2027-04-01
+ACC-0081,Brightwell Labs,Mid-Market,Enterprise,2027-04-01
+ACC-0090,Hollin Industries,Mid-Market,Enterprise,2027-04-01
+ACC-0091,Fenwick Industries,Mid-Market,Enterprise,2027-04-01
+ACC-0302,Fenwick Pharma,Mid-Market,Enterprise,2027-04-01
+ACC-0306,Kingsley Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0308,Dunmore Pharma,Mid-Market,Enterprise,2027-04-01
+ACC-0311,Garnet Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0315,Foxhall Labs,Mid-Market,Enterprise,2027-04-01
+ACC-0317,Yarrow Capital,Mid-Market,Enterprise,2027-04-01
+ACC-0324,Elmcrest Health,Mid-Market,Enterprise,2027-04-01
+ACC-0325,Garnet Capital,Mid-Market,Enterprise,2027-04-01
+ACC-0331,Upland Retail,Mid-Market,Enterprise,2027-04-01
+ACC-0335,Cinder Foods,Mid-Market,Enterprise,2027-04-01
+ACC-0337,Orchard Logistics,Mid-Market,Enterprise,2027-04-01
+ACC-0341,Mosswood Retail,Mid-Market,Enterprise,2027-04-01
+ACC-0345,Corvid Capital,Mid-Market,Enterprise,2027-04-01
+ACC-0346,Yarrow Logistics,Mid-Market,Enterprise,2027-04-01
+ACC-0350,Ridgeway Systems,Mid-Market,Enterprise,2027-04-01
+ACC-0354,Larkspur Industries,Mid-Market,Enterprise,2027-04-01
+ACC-0358,Nettle Logistics,Mid-Market,Enterprise,2027-04-01
+ACC-0365,Kingsley Retail,Mid-Market,Enterprise,2027-04-01
+ACC-0367,Marlowe Systems,Mid-Market,Enterprise,2027-04-01
+ACC-0369,Mosswood Energy,Mid-Market,Enterprise,2027-04-01
+ACC-0376,Quarry Networks,Mid-Market,Enterprise,2027-04-01
+ACC-0382,Thornfield Pharma,Mid-Market,Enterprise,2027-04-01
+ACC-0385,Cinder Systems,Mid-Market,Enterprise,2027-04-01
+ACC-0386,Upland Pharma,Mid-Market,Enterprise,2027-04-01
+ACC-0387,Inglewood Industries,Mid-Market,Enterprise,2027-04-01
+ACC-0388,Nettle Software,Mid-Market,Enterprise,2027-04-01
+ACC-0607,Garnet Media Global,Mid-Market,Enterprise,2027-04-01
+ACC-0608,Granite Health International,Mid-Market,Enterprise,2027-04-01
+ACC-0622,Nettle Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-0630,Nettle Financial Group,Mid-Market,Enterprise,2027-04-01
+ACC-0633,Juniper Retail Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0634,Westmoor Capital International,Mid-Market,Enterprise,2027-04-01
+ACC-0637,Eastgate Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-0652,Inglewood Health International,Mid-Market,Enterprise,2027-04-01
+ACC-0655,Jasper Capital International,Mid-Market,Enterprise,2027-04-01
+ACC-0666,Mosswood Media International,Mid-Market,Enterprise,2027-04-01
+ACC-0668,Upland Media Group,Mid-Market,Enterprise,2027-04-01
+ACC-0670,Garnet Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-0672,Zephyr Health International,Mid-Market,Enterprise,2027-04-01
+ACC-0680,Larkspur Capital Group,Mid-Market,Enterprise,2027-04-01
+ACC-0681,Nettle Capital Global,Mid-Market,Enterprise,2027-04-01
+ACC-0682,Cinder Systems Global,Mid-Market,Enterprise,2027-04-01
+ACC-0684,Upland Foods Global,Mid-Market,Enterprise,2027-04-01
+ACC-0686,Yarrow Logistics Group,Mid-Market,Enterprise,2027-04-01
+ACC-0687,Orchard Logistics Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0690,Lakemont Labs Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0917,Alder Mobility Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0931,Valmont Labs Global,Mid-Market,Enterprise,2027-04-01
+ACC-0940,Larkspur Labs International,Mid-Market,Enterprise,2027-04-01
+ACC-0941,Hollin Health International,Mid-Market,Enterprise,2027-04-01
+ACC-0947,Thornfield Energy Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0950,Upland Health Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0961,Inglewood Energy Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0972,Jasper Logistics Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0975,Nettle Pharma Global,Mid-Market,Enterprise,2027-04-01
+ACC-0976,Fenwick Media Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-0977,Larkspur Energy Group,Mid-Market,Enterprise,2027-04-01
+ACC-0985,Hollin Industries International,Mid-Market,Enterprise,2027-04-01
+ACC-1202,Valmont Health Group,Mid-Market,Enterprise,2027-04-01
+ACC-1209,Jasper Retail International,Mid-Market,Enterprise,2027-04-01
+ACC-1220,Foxhall Financial Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1228,Brightwell Energy Group,Mid-Market,Enterprise,2027-04-01
+ACC-1230,Alder Labs Global,Mid-Market,Enterprise,2027-04-01
+ACC-1231,Valmont Software Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1236,Ridgeway Labs International,Mid-Market,Enterprise,2027-04-01
+ACC-1243,Orchard Foods Group,Mid-Market,Enterprise,2027-04-01
+ACC-1255,Marlowe Labs Group,Mid-Market,Enterprise,2027-04-01
+ACC-1257,Yarrow Labs Group,Mid-Market,Enterprise,2027-04-01
+ACC-1258,Northvale Media Group,Mid-Market,Enterprise,2027-04-01
+ACC-1260,Ironwood Financial Group,Mid-Market,Enterprise,2027-04-01
+ACC-1262,Pemberton Logistics Group,Mid-Market,Enterprise,2027-04-01
+ACC-1264,Yarrow Labs Global,Mid-Market,Enterprise,2027-04-01
+ACC-1269,Hollin Media Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1276,Larkspur Retail Group,Mid-Market,Enterprise,2027-04-01
+ACC-1280,Northvale Retail Group,Mid-Market,Enterprise,2027-04-01
+ACC-1284,Stonebridge Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-1496,Foxhall Health Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1510,Jasper Software Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1511,Westmoor Energy Global,Mid-Market,Enterprise,2027-04-01
+ACC-1513,Upland Pharma Global,Mid-Market,Enterprise,2027-04-01
+ACC-1514,Ashgrove Logistics Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1515,Mosswood Logistics Group,Mid-Market,Enterprise,2027-04-01
+ACC-1527,Fenwick Foods Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1529,Ridgeway Industries Global,Mid-Market,Enterprise,2027-04-01
+ACC-1531,Foxhall Mobility Global,Mid-Market,Enterprise,2027-04-01
+ACC-1533,Yarrow Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-1534,Larkspur Partners International,Mid-Market,Enterprise,2027-04-01
+ACC-1536,Zephyr Networks Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1539,Alder Labs Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1550,Mosswood Logistics International,Mid-Market,Enterprise,2027-04-01
+ACC-1560,Zephyr Industries Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-1562,Pinecrest Networks Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1563,Stonebridge Capital Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1567,Mosswood Mobility Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1569,Yarrow Pharma Group,Mid-Market,Enterprise,2027-04-01
+ACC-1573,Ridgeway Logistics Group,Mid-Market,Enterprise,2027-04-01
+ACC-1581,Upland Software Global,Mid-Market,Enterprise,2027-04-01
+ACC-1795,Hollin Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-1797,Zephyr Energy Global,Mid-Market,Enterprise,2027-04-01
+ACC-1799,Lakemont Health Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1800,Eastgate Partners Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1812,Garnet Energy International,Mid-Market,Enterprise,2027-04-01
+ACC-1817,Driftwood Systems International,Mid-Market,Enterprise,2027-04-01
+ACC-1824,Jasper Mobility Group,Mid-Market,Enterprise,2027-04-01
+ACC-1826,Pemberton Industries Group,Mid-Market,Enterprise,2027-04-01
+ACC-1827,Foxhall Partners Group,Mid-Market,Enterprise,2027-04-01
+ACC-1830,Cinder Foods Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1831,Jasper Networks Global,Mid-Market,Enterprise,2027-04-01
+ACC-1842,Oakhurst Energy Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-1847,Hollin Foods International,Mid-Market,Enterprise,2027-04-01
+ACC-1852,Yarrow Energy Group,Mid-Market,Enterprise,2027-04-01
+ACC-1859,Valmont Media Group,Mid-Market,Enterprise,2027-04-01
+ACC-1862,Jasper Health Group,Mid-Market,Enterprise,2027-04-01
+ACC-1868,Alder Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-1869,Pemberton Partners Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2091,Zephyr Health Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2093,Westmoor Industries Group,Mid-Market,Enterprise,2027-04-01
+ACC-2095,Fenwick Retail Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2102,Mosswood Health International,Mid-Market,Enterprise,2027-04-01
+ACC-2104,Westmoor Software Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2105,Bellmont Retail Global,Mid-Market,Enterprise,2027-04-01
+ACC-2110,Westmoor Partners Group,Mid-Market,Enterprise,2027-04-01
+ACC-2112,Pinecrest Retail Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2116,Lakemont Labs Associates,Mid-Market,Enterprise,2027-04-01
+ACC-2123,Jasper Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-2126,Marlowe Media International,Mid-Market,Enterprise,2027-04-01
+ACC-2127,Nettle Capital Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2134,Alder Energy Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2140,Foxhall Partners Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2141,Stonebridge Financial Group,Mid-Market,Enterprise,2027-04-01
+ACC-2145,Quarry Logistics Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2146,Garnet Foods Group,Mid-Market,Enterprise,2027-04-01
+ACC-2159,Pinecrest Labs Group,Mid-Market,Enterprise,2027-04-01
+ACC-2162,Brightwell Industries Group,Mid-Market,Enterprise,2027-04-01
+ACC-2163,Quarry Systems Technologies,Mid-Market,Enterprise,2027-04-01
+ACC-2165,Upland Labs Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2383,Larkspur Health International,Mid-Market,Enterprise,2027-04-01
+ACC-2385,Ashgrove Media Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2388,Pinecrest Pharma International,Mid-Market,Enterprise,2027-04-01
+ACC-2389,Quarry Mobility Group,Mid-Market,Enterprise,2027-04-01
+ACC-2391,Ashgrove Pharma Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2396,Harlow Software Group,Mid-Market,Enterprise,2027-04-01
+ACC-2397,Yarrow Capital Group,Mid-Market,Enterprise,2027-04-01
+ACC-2408,Upland Systems International,Mid-Market,Enterprise,2027-04-01
+ACC-2418,Mosswood Health Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2420,Thornfield Health Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2429,Ridgeway Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-2436,Mosswood Retail Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2438,Nettle Media International,Mid-Market,Enterprise,2027-04-01
+ACC-2440,Kingsley Capital International,Mid-Market,Enterprise,2027-04-01
+ACC-2444,Marlowe Mobility Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2447,Jasper Financial Technologies,Mid-Market,Enterprise,2027-04-01
+ACC-2454,Driftwood Software Global,Mid-Market,Enterprise,2027-04-01
+ACC-2455,Oakhurst Foods Global,Mid-Market,Enterprise,2027-04-01
+ACC-2456,Ashgrove Networks Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2459,Westmoor Mobility Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2461,Foxhall Labs Group,Mid-Market,Enterprise,2027-04-01
+ACC-2462,Upland Foods Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2670,Larkspur Logistics Technologies,Mid-Market,Enterprise,2027-04-01
+ACC-2671,Quarry Retail Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2672,Dunmore Health Global,Mid-Market,Enterprise,2027-04-01
+ACC-2679,Eastgate Logistics Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2685,Inglewood Logistics Global,Mid-Market,Enterprise,2027-04-01
+ACC-2690,Kingsley Software Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2697,Harlow Health Global,Mid-Market,Enterprise,2027-04-01
+ACC-2699,Harlow Energy Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2701,Corvid Financial Associates,Mid-Market,Enterprise,2027-04-01
+ACC-2708,Eastgate Health Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2712,Westmoor Retail Group,Mid-Market,Enterprise,2027-04-01
+ACC-2718,Garnet Partners Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2720,Granite Systems Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2729,Lakemont Systems Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2732,Mosswood Mobility Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2733,Cinder Retail Global,Mid-Market,Enterprise,2027-04-01
+ACC-2735,Bellmont Foods International,Mid-Market,Enterprise,2027-04-01
+ACC-2740,Pemberton Pharma Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2742,Northvale Systems Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2744,Stonebridge Software Global,Mid-Market,Enterprise,2027-04-01
+ACC-2747,Harlow Systems International,Mid-Market,Enterprise,2027-04-01
+ACC-2748,Valmont Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-2749,Cinder Capital Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-2756,Eastgate Foods Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2757,Northvale Partners Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2984,Westmoor Industries Global,Mid-Market,Enterprise,2027-04-01
+ACC-2988,Foxhall Retail Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-2993,Foxhall Foods Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2996,Kestrel Mobility Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2997,Upland Labs Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-2999,Valmont Partners Worldwide,Mid-Market,Enterprise,2027-04-01
+ACC-3001,Westmoor Partners International,Mid-Market,Enterprise,2027-04-01
+ACC-3011,Upland Pharma Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-3021,Kestrel Logistics Group,Mid-Market,Enterprise,2027-04-01
+ACC-3023,Zephyr Health Technologies,Mid-Market,Enterprise,2027-04-01
+ACC-3024,Oakhurst Software Global,Mid-Market,Enterprise,2027-04-01
+ACC-3035,Dunmore Retail Global,Mid-Market,Enterprise,2027-04-01
+ACC-3041,Alder Logistics International,Mid-Market,Enterprise,2027-04-01
+ACC-3051,Quarry Systems Solutions,Mid-Market,Enterprise,2027-04-01
+ACC-3243,Fenwick Industries Global,Mid-Market,Enterprise,2027-04-01
+ACC-3248,Zephyr Health Associates,Mid-Market,Enterprise,2027-04-01
+ACC-3249,Westmoor Mobility Group,Mid-Market,Enterprise,2027-04-01
+ACC-3252,Nettle Financial Global,Mid-Market,Enterprise,2027-04-01
+ACC-3253,Stonebridge Retail Group,Mid-Market,Enterprise,2027-04-01
+ACC-3254,Elmcrest Logistics Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-3255,Eastgate Mobility Enterprises,Mid-Market,Enterprise,2027-04-01
+ACC-3258,Cinder Mobility International,Mid-Market,Enterprise,2027-04-01
+ACC-3273,Garnet Pharma Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-3282,Stonebridge Labs Global,Mid-Market,Enterprise,2027-04-01
+ACC-3285,Fenwick Foods International,Mid-Market,Enterprise,2027-04-01
+ACC-3289,Valmont Foods Solutions,Mid-Market,Enterprise,2027-04-01
+ACC-3290,Upland Mobility Holdings,Mid-Market,Enterprise,2027-04-01
+ACC-3294,Inglewood Energy Technologies,Mid-Market,Enterprise,2027-04-01
+ACC-3307,Mosswood Pharma Technologies,Mid-Market,Enterprise,2027-04-01
